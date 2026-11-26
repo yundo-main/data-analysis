@@ -1,0 +1,13 @@
+100_teacher/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
+
+# 데이터·모델 파일 (문서에 경로만 안내, 커밋 제외)
+*.csv
+*.xlsx
+*.pkl
+*.pt

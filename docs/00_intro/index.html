@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme" content="teal-zones">
+<title>Step 0: 사전 준비 · 데이터 과학 &amp; 머신러닝</title>
+<style>/* 테마: teal-zones — 상단 탭형, 라이트/다크 자동. 외부 폰트 미사용 */
+:root{
+  color-scheme:light dark;
+  --bg:#f5f7f8;--card:#ffffff;--ink:#15212b;--muted:#5a6a76;--line:#d7dfe4;--grid:#e8eef1;
+  --accent:#0e6e78;--accent-soft:#dff0f1;
+  --c1:#7a5a14;--c1s:#f6eedb;--c2:#4b4f9e;--c2s:#e7e8f7;--c3:#0e6e78;--c3s:#dff0f1;--c4:#9c3d5a;--c4s:#f7e3ea;--c5:#3f6b2a;--c5s:#e5f0dc;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0f161b;--card:#16212a;--ink:#e3eaee;--muted:#93a4af;--line:#2a3842;--grid:#1b2831;
+  --accent:#5cc3cc;--accent-soft:#163a3f;
+  --c1:#e0b65c;--c1s:#33290f;--c2:#a4a8f0;--c2s:#24264a;--c3:#5cc3cc;--c3s:#163a3f;--c4:#ec8eab;--c4s:#3e1c28;--c5:#9fd17f;--c5s:#1f3317;
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);line-height:1.7;font-size:1rem;
+  font-family:'IBM Plex Sans KR',-apple-system,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;
+  background-color:var(--bg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:32px 32px}
+a{color:var(--accent)}
+code,pre{font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.bar{display:none}
+
+/* 홈(제목 띠) */
+header.top{background:var(--card);border-bottom:1px solid var(--line);padding:2.4rem 0 2rem}
+header.top .in{max-width:1120px;margin:0 auto;padding:0 16px}
+header.top .eyebrow{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.8125rem;letter-spacing:.08em;color:var(--accent)}
+header.top h1{margin:.3rem 0 0;font-size:clamp(1.625rem,4.2vw,2.6rem);line-height:1.3;letter-spacing:-.01em}
+header.top .tag{margin:.5rem 0 0;color:var(--muted)}
+
+/* 탭 막대 (스크롤바는 숨기고 가로 스크롤은 유지) */
+nav.tabs{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line)}
+nav.tabs .in{max-width:1120px;margin:0 auto;padding:0 16px;display:flex;align-items:stretch;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.tabs .in::-webkit-scrollbar{display:none}
+nav.tabs .home{flex:none;display:flex;align-items:center;padding:0 12px 0 0;margin-right:6px;font-weight:700;font-size:.8125rem;text-decoration:none;color:var(--muted);border-right:1px solid var(--line)}
+nav.tabs ol{list-style:none;margin:0;padding:0;display:flex;gap:2px}
+nav.tabs li a{display:block;white-space:nowrap;padding:.8rem .9rem;font-size:.9rem;font-weight:600;text-decoration:none;color:var(--muted);border-bottom:2px solid transparent}
+nav.tabs li a:hover{color:var(--ink)}
+nav.tabs li a.on{color:var(--accent);background:var(--accent-soft);border-bottom-color:var(--accent)}
+
+/* 탭 본문: JS가 켜지면 한 섹션만 표시 */
+main{padding:1.6rem 0 3rem}
+.js section.card{display:none}
+.js section.card.on{display:block}
+section.card{margin:0 0 1.5rem}
+section.card>h2{margin:0 0 1.1rem;padding-bottom:.55rem;border-bottom:2px solid var(--ink);font-size:1.625rem;line-height:1.35}
+section.card h3{margin:1.8rem 0 .6rem;font-size:1.25rem}
+section.card h4{margin:1.3rem 0 .4rem;font-size:1rem}
+p,li{font-size:1rem}
+.key{background:var(--accent-soft);border-left:6px solid var(--accent);border-radius:0 10px 10px 0;padding:.7rem 1rem;margin:1rem 0}
+.key b{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.8125rem;color:var(--accent);margin-right:.5rem}
+blockquote{margin:1rem 0;padding:.4rem 1rem;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c1);border-radius:10px;color:var(--muted)}
+blockquote>:first-child{margin-top:.3rem}blockquote>:last-child{margin-bottom:.3rem}
+code{font-size:.875em;background:var(--grid);padding:.1em .4em;border-radius:5px}
+.codebox{position:relative;margin:1rem 0}
+.codebox pre{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem;overflow:auto;font-size:.8125rem;line-height:1.6}
+.codebox pre code{background:none;padding:0;font-size:inherit}
+.copybtn{position:absolute;top:8px;right:8px;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.75rem;padding:2px 9px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--muted);cursor:pointer}
+.copybtn:hover{color:var(--accent);border-color:var(--accent)}
+.lang{position:absolute;top:10px;right:64px;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.6875rem;color:var(--muted)}
+.tbl{overflow-x:auto;margin:1rem 0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:.55rem .8rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--grid);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+details.fold{margin:1rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 1rem}
+details.fold summary{cursor:pointer;padding:.7rem 0;font-weight:600;color:var(--accent)}
+li.task{list-style:none;margin-left:-1.3rem}li.task input{margin-right:.5rem;accent-color:var(--accent)}
+img{max-width:100%;border-radius:10px}
+
+/* 탭 하단 이전·다음 */
+.tabnav{display:flex;justify-content:space-between;gap:12px;margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.tabnav button{flex:0 1 auto;font:inherit;font-size:.9rem;font-weight:600;padding:.55rem 1.1rem;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.tabnav button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.tabnav button:disabled{opacity:.4;cursor:default}
+
+/* 단계 간 이동 */
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:1rem 0 0}
+.pager a{display:block;padding:.8rem 1rem;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.pager a:hover{border-color:var(--accent)}
+.pager small{display:block;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.75rem;color:var(--muted)}
+.pager .next{text-align:right}
+
+/* 포털 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:1.4rem}
+.step{position:relative;display:block;padding:1rem 1.1rem 1rem 1.5rem;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;overflow:hidden}
+.step::before{content:'';position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--sc,var(--c3))}
+.step:hover{border-color:var(--sc,var(--c3))}
+.step .no{display:inline-block;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.75rem;padding:.1rem .6rem;border-radius:999px;color:var(--sc,var(--c3));background:var(--scs,var(--c3s))}
+.step h2{margin:.5rem 0 .2rem;font-size:1.25rem}
+.step p{margin:.2rem 0;color:var(--muted);font-size:.9rem}
+.step .tech{margin-top:.4rem;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.75rem;color:var(--muted)}
+.step:nth-child(5n+1){--sc:var(--c1);--scs:var(--c1s)}.step:nth-child(5n+2){--sc:var(--c2);--scs:var(--c2s)}
+.step:nth-child(5n+3){--sc:var(--c3);--scs:var(--c3s)}.step:nth-child(5n+4){--sc:var(--c4);--scs:var(--c4s)}
+.step:nth-child(5n+5){--sc:var(--c5);--scs:var(--c5s)}
+
+@media(max-width:640px){section.card>h2{font-size:1.25rem}.pager{grid-template-columns:1fr}.tabnav button{flex:1}}
+
+/* 드롭다운 묶음 */
+nav.tabs .grp{position:relative}
+nav.tabs .gbtn{display:block;white-space:nowrap;padding:.8rem .9rem;font:inherit;font-size:.9rem;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;cursor:pointer}
+nav.tabs .gbtn:hover{color:var(--ink)}
+nav.tabs .gbtn.on{color:var(--accent);background:var(--accent-soft);border-bottom-color:var(--accent)}
+nav.tabs .gbtn .car{font-size:.7rem;margin-left:.15rem}
+nav.tabs .menu{display:none;list-style:none;margin:0;padding:6px;min-width:220px;max-width:min(420px,calc(100vw - 16px));background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.18);z-index:30}
+nav.tabs .menu.open{display:block;position:fixed}
+nav.tabs .menu li a{white-space:normal;padding:.5rem .8rem;border-bottom:0;border-radius:7px;font-weight:500}
+nav.tabs .menu li a:hover{background:var(--grid);color:var(--ink)}
+nav.tabs .menu li a.on{background:var(--accent-soft);color:var(--accent);font-weight:700}
+
+/* 영역 드롭다운: 사전준비 ▾ | 일반 스테이지 ▾ | 복습 ▾ */
+nav.tabs ol.zones{display:flex;align-items:stretch;gap:2px}
+nav.tabs .zone .gbtn{display:flex;flex-wrap:wrap;align-items:center;gap:0 .15rem;min-width:9.5rem;text-align:left;padding:.55rem 1rem .5rem}
+nav.tabs .zone .gbtn .zn::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--zc,var(--accent));margin-right:.45rem}
+nav.tabs .zone .gbtn .cur{flex-basis:100%;max-width:15rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.75rem;font-weight:500;color:var(--muted);min-height:1.1em}
+nav.tabs .zone .gbtn.on{border-bottom-color:var(--zc,var(--accent))}
+nav.tabs .z-pre{--zc:var(--c1)}nav.tabs .z-main{--zc:var(--c3)}nav.tabs .z-post{--zc:var(--c2)}
+nav.tabs .menu .mh{padding:.5rem .8rem .2rem;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.6875rem;letter-spacing:.06em;color:var(--muted)}
+nav.tabs .menu .mh:not(:first-child){margin-top:.3rem;border-top:1px solid var(--line)}
+
+/* 레이아웃 정리: 배너는 모눈 배경이 보이게, 탭 막대·본문은 패널로 구분 */
+header.top{background:transparent;border-bottom:0;padding:2.4rem 0 1.5rem}
+header.top .in{display:block}
+header.top h1{margin-top:.35rem}
+nav.tabs{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(0,0,0,.02)}
+nav.tabs .in{align-items:center}
+nav.tabs .home{align-self:stretch}
+main.wrap{padding-top:1.4rem;padding-bottom:3rem}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.6rem 1.8rem 1.4rem;margin:0 0 1.2rem}
+section.card>h2{border-bottom-color:var(--accent)}
+.pager{margin-top:0}
+@media(max-width:640px){header.top{padding:1.6rem 0 1rem}section.card{padding:1.1rem 1rem}}
+
+/* 탭 막대도 모눈 배경: 모눈을 화면에 고정해 배너·탭 막대·본문이 같은 격자로 이어지게 함 */
+body,nav.tabs{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;background-attachment:fixed}
+nav.tabs{box-shadow:none}
+nav.tabs .zone .gbtn{background:transparent}
+nav.tabs .zone .gbtn.on{background:var(--accent-soft)}
+
+/* 용어 정리·퀴즈·자격증 태그 (모든 테마 공통 규약: .glossary .quiz .opts .exp .qscore .tagfilter .chip) */
+.chip{display:inline-block;margin:0 .2rem .1rem 0;padding:.05rem .55rem;border-radius:999px;font-size:.72rem;font-weight:700;line-height:1.5;color:var(--accent);background:var(--accent-soft);vertical-align:middle;white-space:nowrap}
+.tagfilter{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 1rem}
+.tagfilter button{font:inherit;font-size:.82rem;font-weight:600;padding:.25rem .8rem;border:1px solid var(--line);border-radius:999px;background:var(--panel,var(--card));color:var(--muted);cursor:pointer}
+.tagfilter button:hover{border-color:var(--accent);color:var(--accent)}
+.tagfilter button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.glossary td:first-child{white-space:nowrap}
+.card{counter-reset:q}
+.quiz{counter-increment:q;margin:.9rem 0;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:12px;background:var(--panel,var(--card))}
+.quiz .q{margin:0 0 .6rem;font-weight:700}
+.quiz .q::before{content:"Q" counter(q) ". ";color:var(--accent)}
+.quiz .opts{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.quiz .opts button{display:block;width:100%;text-align:left;font:inherit;font-size:.92rem;padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;background:transparent;color:inherit;cursor:pointer}
+.quiz:not(.done) .opts button:hover{border-color:var(--accent);background:var(--accent-soft)}
+.quiz .opts button.ok{border-color:#2f7d3a;background:rgba(47,125,58,.14);font-weight:700}
+.quiz .opts button.bad{border-color:#b3372f;background:rgba(179,55,47,.14)}
+.quiz.done .opts button{cursor:default}
+.quiz .exp{display:none;margin-top:.7rem;padding:.6rem .8rem;border-left:4px solid var(--accent);border-radius:0 8px 8px 0;background:var(--accent-soft);font-size:.9rem}
+.quiz.done .exp{display:block}
+.qscore{display:flex;align-items:center;gap:.8rem;margin:.2rem 0 .6rem;font-weight:700;color:var(--accent)}
+.qscore .qreset{font:inherit;font-size:.8rem;font-weight:600;padding:.2rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--panel,var(--card));color:var(--muted);cursor:pointer}
+.qscore .qreset:hover{border-color:var(--accent);color:var(--accent)}
+
+/* SVG 도식 (인라인): 글자는 본문 색, 강조는 테마 변수 사용 */
+figure.diagram{margin:1.1rem 0;text-align:center}
+figure.diagram svg{max-width:100%;height:auto;color:var(--ink)}
+figure.diagram figcaption{margin-top:.4rem;font-size:.82rem;color:var(--muted)}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="top"><div class="in"><div class="eyebrow">STEP 00</div><h1>Step 0: 사전 준비</h1></div></header>
+<nav class="tabs" id="tabs"><div class="in"><a class="home" href="../index.html">← 데이터 과학 &amp; 머신러닝</a><ol class="zones"><li class="zone grp z-pre"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">사전준비</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c1">개요</a></li><li><a href="#c2">전체 로드맵 상의 진입 단계</a></li></ul></li><li class="zone grp z-main"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">일반 스테이지</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c3">1. 필수 기초 수학 및 이론 (진입 장벽 낮추기)</a></li><li><a href="#c4">2. 개발 환경 구축 및 기본 도구 (실습 필수 도구)</a></li><li><a href="#c5">3. 데이터 과학의 기본 개념적 흐름 (Data Flow)</a></li><li><a href="#c6">4. 진입을 위한 첫 번째 실습 액션플랜</a></li><li><a href="#c7">4. 클라우드 Native MLOps &amp; LLMOps 인프라</a></li><li><a href="#c8">5. 과정 완수 후 도전하는 실전 심화 프로젝트</a></li><li><a href="#c9">6. 사용자에게 추천되는 커리어 지향점</a></li></ul></li><li class="zone grp z-post"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">복습</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#glossary">용어 정리</a></li><li><a href="#quiz">퀴즈</a></li></ul></li></ol></div></nav>
+<main class="wrap">
+<section class="card" id="c1"><h2>개요</h2><p>본 문서는 <b>Data Science &amp; Machine Learning</b> 과정의 본격적인 코딩 실습에 들어가기 전에, 반드시 알고 있어야 할 <b>선수 지식(Pre-requisites), 프로그래밍 환경 세팅, 그리고 핵심 이론 기초</b>를 다루는 가이드라인입니다.</p></section><section class="card" id="c2"><h2>전체 로드맵 상의 진입 단계</h2><p>본 프로젝트는 <b>ML의 기본을 이해해야 MLOps 인프라를 구축하고 운영할 수 있다</b>는 철학을 따릅니다. 따라서 본 실습 이전에 이 사전 가이드를 완료하는 것이 첫 단추입니다.</p>
+<div class="codebox"><span class="lang">text</span><pre><code>[사전 가이드: 본 문서] ──→ Step 1 ──→ Step 2 ──→ Step 3 ──→ Step 4 (인프라 브릿지)
+  (수학/SQL/Git/환경셋업)    (EDA 분석)    (ML 기초)     (DL 입문)     (MLflow 실험관리)</code></pre><button class="copybtn" type="button">복사</button></div></section><section class="card" id="c3"><h2>1. 필수 기초 수학 및 이론 (진입 장벽 낮추기)</h2><p>이 과정의 구현 코드를 이해하기 위해 머릿속에 담고 있어야 하는 최소한의 직관적 지식 지도입니다.</p>
+<h3>① 기초 통계학</h3>
+<ul><li><b>대표값:</b> 평균(Mean), 분산(Variance), 표준편차(Standard Deviation)의 정의와 데이터 분포의 퍼짐 정도를 나타내는 방식.</li><li><b>확률 분포:</b> 정규 분포(Normal Distribution)의 직관적 개념 및 데이터 전처리 시 왜 필요한지에 대한 기초.</li><li><b>회귀와 분류의 개념:</b> 연속된 수치 예측(회귀)과 범주형 정답 구분(분류)의 문제 정의 차이.</li></ul>
+<h3>② 기초 선형대수</h3>
+<ul><li><b>벡터와 행렬:</b> 데이터셋이 왜 행렬(DataFrame)로 표현되는지, 1D/2D 행렬 차원(Shape)의 의미 이해.</li><li><b>차원 축소의 직관:</b> 다차원 데이터를 왜 낮추어야 하는지(시각화 및 효율성 목적)에 대한 간단한 이해.</li></ul>
+<h3>③ 기초 미적분</h3>
+<ul><li><b>기울기(Gradient):</b> 함수의 특정 지점에서 변화율을 나타내는 기초 개념.</li><li><b>경사하강법(Gradient Descent):</b> 기울기가 낮은 곳(오차가 최소화되는 지점)으로 가중치를 조금씩 이동하여 모델을 최적화한다는 작동 원리의 직관적 이해.</li></ul></section><section class="card" id="c4"><h2>2. 개발 환경 구축 및 기본 도구 (실습 필수 도구)</h2><p>실습을 본격 시작하기 전에 로컬 PC 혹은 WSL 환경에 마련되어야 하는 기본 인프라 도구 세트입니다.</p>
+<h3>① 가상환경 (venv) 및 패키지 관리</h3>
+<p>Python 프로젝트는 전역 패키지 꼬임을 방지하기 위해 반드시 가상환경 안에서 실행해야 합니다.</p>
+<div class="codebox"><span class="lang">bash</span><pre><code># 1. 가상환경 생성 (인프라 환경과 동일하게 분리)
+python -m venv ~/mlops-venv
+
+# 2. 가상환경 활성화 (Windows Command Prompt / WSL Bash)
+# - WSL/Linux:
+source ~/mlops-venv/bin/activate
+# - Windows PowerShell:
+# . ~/mlops-venv/Scripts/Activate.ps1
+
+# 3. 필수 패키지 설치
+pip install --upgrade pip
+pip install numpy pandas matplotlib seaborn scikit-learn torch mlflow</code></pre><button class="copybtn" type="button">복사</button></div>
+<h3>② Git &amp; Bash 기초</h3>
+<ul><li><b>Bash 쉘 명령어:</b> <code>cd</code>, <code>ls</code>, <code>mkdir</code>, <code>pwd</code> 등 기본 디렉터리 제어 명령어 숙지.</li><li><b>Git:</b> 소스코드 형상 관리를 위한 <code>git init</code>, <code>git add</code>, <code>git commit</code> 개념 정리.</li></ul>
+<h3>③ 데이터베이스 기초 (SQL)</h3>
+<p>Step 4의 PostgreSQL 연동을 위해 필요한 기본 쿼리 문법입니다.</p>
+<ul><li><b>기본 쿼리:</b> <code>SELECT</code>, <code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code> 문의 구조.</li><li><b>데이터 타입:</b> 정형 테이블에서 사용하는 수치형(INT, FLOAT), 문자형(VARCHAR), 날짜형(TIMESTAMP) 개념.</li></ul></section><section class="card" id="c5"><h2>3. 데이터 과학의 기본 개념적 흐름 (Data Flow)</h2><p>데이터 과학 프로젝트가 진행되는 일련의 추상적 단계를 이해하고 Step 1에 임합니다.</p>
+<div class="codebox"><span class="lang">text</span><pre><code>Raw Data (원본 데이터 수집)
+   │
+   ▼
+ETL &amp; Cleaning (결측치 채우기, 이상치 제거) ──→ Step 1의 주요 내용
+   │
+   ▼
+Feature Engineering (모델 학습에 적합한 데이터 변환 및 파생변수 생성)
+   │
+   ▼
+Model Training (머신러닝 및 딥러닝 알고리즘에 대입) ──→ Step 2, 3의 주요 내용
+   │
+   ▼
+Evaluation (모델의 성능 지표 분석 및 검증)
+   │
+   ▼
+Deployment &amp; Ops (실시간 서빙 및 실험 결과 DB 연동) ──→ Step 4의 주요 내용</code></pre><button class="copybtn" type="button">복사</button></div></section><section class="card" id="c6"><h2>4. 진입을 위한 첫 번째 실습 액션플랜</h2><p>사전 준비를 마치셨다면 바로 <b><a href="../01_data_analysis/index.html">Step 1: 데이터 분석 기초</a></b>를 열고 아래 항목부터 시작하세요!</p>
+<ol><li>가상환경을 활성화하고 <code>01_data_analysis/readme.md</code> 상단에 명시된 환경 설정 명령어 실행.</li><li><code>01_data_analysis/src</code> 디렉터리에 <code>numpy_basics.py</code>를 작성하며 다차원 행렬 구조를 로컬에서 직접 테스트.</li><li>시각화 대시보드를 생성하여 로컬 데이터가 성공적으로 정제(Cleaning)되는 과정 관찰.</li></ol>
+<p>�� 동적으로 바인딩하여 생성하는 기술.</p>
+<ol><li><b>GraphRAG:</b> 단순 텍스트 조각 검색을 넘어 Neo4j 등의 Graph DB로 개체-관계(Entity-Relation) 지식 그래프를 구성하여 깊이 있는 추론을 수행하는 차세대 RAG 아키텍처.</li><li><b>AI Agent (Multi-Agent Orchestration):</b> LLM이 스스로 판단하여 도구(Tool)를 사용하고, 여러 에이전트가 역할을 나누어 협업하여 복잡한 태스크를 자율 수행하는 최종 애플리케이션 형태.</li></ol></section><section class="card" id="c7"><h2>4. 클라우드 Native MLOps &amp; LLMOps 인프라</h2><p>구현된 모델을 실제 24시간 중단 없이 대규모 사용자에게 안정적으로 서빙하기 위한 플랫폼 엔지니어링 영역입니다.</p>
+<div class="codebox"><span class="lang">text</span><pre><code>Docker (컨테이너화)
+      ↓
+Kubernetes (오케스트레이션 / K8s 클러스터 운영)
+      ↓
+CI/CD &amp; GitOps (GitHub Actions + ArgoCD 자동 배포)
+      ↓
+MLflow Model Registry &amp; Model Serving (FastAPI 비동기 API 서빙)
+      ↓
+AI Observability &amp; Monitoring (Grafana + Prometheus 로그 모니터링)</code></pre><button class="copybtn" type="button">복사</button></div>
+<ul><li><b>GPU Orchestration:</b> 여러 컨테이너가 물리 GPU 장비를 효율적으로 공유하고 스케줄링(K8s GPU 셰어링 등)하는 기술.</li><li><b>LLMOps Observability:</b> LLM 호출 비용(Token 수), 지연 시간(Latency), 사용자 프롬프트 이상 탐지(AI Guardrail) 및 출력 검증.</li></ul></section><section class="card" id="c8"><h2>5. 과정 완수 후 도전하는 실전 심화 프로젝트</h2><p>Step 1~4를 완료한 지식을 무기로 삼아 진행하는 엔터프라이즈급 아키텍처 기반 실전 프로젝트 제안입니다.</p>
+<ul><li><b>RAG 기반 엔터프라이즈 지식 검색 플랫폼</b><ul><li>PDF, 노션 등 다양한 문서를 임베딩하여 Vector DB에 저장하고, Neo4j Graph DB와 하이브리드로 엮어 복잡한 내부 문서를 지능적으로 답변하는 고도화 엔진.</li></ul></li><li><b>Kubernetes 모니터링 및 자율 조치 AI 에이전트</b><ul><li>Kubernetes 클러스터의 메트릭과 로그를 수집하여 이상 상태를 실시간 탐지하고, CrewAI/LangGraph 멀티 에이전트가 스스로 원인을 파악한 뒤 인프라 복구 명령어를 자동으로 제안하는 AIOps 플랫폼.</li></ul></li><li><b>실시간 로그 이상 탐지 파이프라인 (MLOps 인프라 연계)</b><ul><li>대량의 서버 로그를 Apache Kafka로 수집하고 Spark 분산 처리 엔진으로 ETL 한 뒤, 실시간으로 이상치를 탐지해 Slack/이메일 알람을 송출하는 MLOps 인프라 프로젝트.</li></ul></li></ul></section><section class="card" id="c9"><h2>6. 사용자에게 추천되는 커리어 지향점</h2><div class="codebox"><span class="lang">text</span><pre><code>Data Engineering (데이터 수집/처리 파이프라인)
+         +
+MLOps (모델 학습/실험/배포 플랫폼)
+         +
+LLMOps (LLM 서빙, RAG, Agent 모니터링 인프라)</code></pre><button class="copybtn" type="button">복사</button></div>
+<p>이 과정의 ML/DL 지식을 바탕으로 단순 모델러가 아닌, <b>AI 시스템 전반의 인프라와 데이터 파이프라인을 자동화하고 관리하는 '플랫폼 엔지니어'</b> 혹은 <b>'MLOps/LLMOps 엔지니어'</b>로서의 성장은 매우 강력한 희소성과 기술적 우위를 가져다 줍니다.</p>
+<ul><li><b>최우선 실무 역량:</b> 최신 모델의 미세조정(Fine-Tuning)보다도, <b>"데이터의 수집-전처리-학습-평가-배포"</b> 전 과정을 유기적으로 엮고 모니터링하는 <b>파이프라인 자동화 설계 및 재현성 확보</b>에 집중하십시오.</li></ul></section><section class="card" id="glossary"><h2>용어 정리</h2><p class="key"><b>핵심</b> 용어는 정의 한 줄과 실무 예로 익힌다.</p>
+<blockquote><p>자격증 표시는 해당 시험의 출제 영역과 관련된 주제라는 뜻입니다. 실제 출제 범위와 기출 여부는 시행처 공고를 확인하세요.</p></blockquote>
+<div class="tbl glossary"><table><tr><th>용어</th><th>설명</th><th>자격증</th></tr><tr data-tags="ADsP 빅분기"><td><b>평균(Mean)</b></td><td>데이터 값을 모두 더해 개수로 나눈 대표값</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>분산(Variance)</b></td><td>각 값과 평균의 차이를 제곱해 평균낸 값. 데이터가 흩어진 정도</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>표준편차(Standard Deviation)</b></td><td>분산의 제곱근. 원래 단위로 흩어진 정도를 나타냄</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>정규분포(Normal Distribution)</b></td><td>평균을 중심으로 좌우 대칭인 종 모양의 확률분포</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>회귀(Regression)</b></td><td>연속적인 수치를 예측하는 문제. 예: 내일의 대여 건수</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>분류(Classification)</b></td><td>정해진 범주 중 하나를 맞히는 문제. 예: 스팸 메일 여부</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>차원 축소(Dimensionality Reduction)</b></td><td>변수 수를 줄이면서 핵심 정보를 최대한 유지하는 기법. 시각화·효율 목적</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="빅분기"><td><b>경사하강법(Gradient Descent)</b></td><td>기울기를 따라 가중치를 조금씩 옮기며 오차를 줄이는 최적화 방법</td><td><span class="chip">빅분기</span></td></tr><tr data-tags="정처기"><td><b>형상 관리(Git)</b></td><td>소스 코드의 변경 이력을 저장하고 되돌릴 수 있게 관리하는 방식</td><td><span class="chip">정처기</span></td></tr><tr data-tags="정처기"><td><b>SQL</b></td><td>관계형 데이터베이스에 질의·조작하는 표준 언어</td><td><span class="chip">정처기</span></td></tr><tr data-tags=""><td><b>가상환경(venv)</b></td><td>프로젝트마다 패키지를 분리해 충돌을 막는 파이썬 실행 환경</td><td></td></tr></table></div></section><section class="card" id="quiz"><h2>퀴즈</h2><div class="qscore"><span class="qs"></span><button type="button" class="qreset">다시 풀기</button></div><p class="key"><b>핵심</b> 보기를 고르면 정답과 해설이 바로 표시됩니다.</p>
+<blockquote><p>자격증 표시는 해당 시험의 출제 영역과 관련된 주제라는 뜻입니다. 실제 출제 범위와 기출 여부는 시행처 공고를 확인하세요.</p></blockquote>
+<div class="quiz" data-tags="ADsP 빅분기" data-ans="0"><p class="q">분산의 제곱근으로, 데이터가 평균에서 흩어진 정도를 원래 단위로 나타내는 값은? <span class="chip">ADsP</span><span class="chip">빅분기</span></p><ul class="opts"><li><button type="button">표준편차</button></li><li><button type="button">중앙값</button></li><li><button type="button">상관계수</button></li><li><button type="button">평균</button></li></ul><div class="exp"><b>해설</b> 표준편차는 분산의 제곱근입니다. 분산은 제곱 단위라 해석이 어려워 제곱근으로 단위를 맞춥니다.</div></div>
+<div class="quiz" data-tags="ADsP 빅분기" data-ans="1"><p class="q">내일의 자전거 대여 건수를 예측하는 문제의 유형은? <span class="chip">ADsP</span><span class="chip">빅분기</span></p><ul class="opts"><li><button type="button">연관 규칙</button></li><li><button type="button">회귀</button></li><li><button type="button">군집</button></li><li><button type="button">분류</button></li></ul><div class="exp"><b>해설</b> 연속적인 수치를 예측하므로 회귀입니다. 범주를 맞히면 분류입니다.</div></div>
+<div class="quiz" data-tags="ADsP 빅분기" data-ans="2"><p class="q">메일이 스팸인지 아닌지 판별하는 문제의 유형은? <span class="chip">ADsP</span><span class="chip">빅분기</span></p><ul class="opts"><li><button type="button">시계열 예측</button></li><li><button type="button">회귀</button></li><li><button type="button">분류</button></li><li><button type="button">차원 축소</button></li></ul><div class="exp"><b>해설</b> 정해진 범주(스팸/정상) 중 하나를 고르므로 분류입니다.</div></div>
+<div class="quiz" data-tags="ADsP 빅분기" data-ans="3"><p class="q">정규분포에 대한 설명으로 옳은 것은? <span class="chip">ADsP</span><span class="chip">빅분기</span></p><ul class="opts"><li><button type="button">평균과 중앙값이 항상 다른 분포</button></li><li><button type="button">왼쪽으로 크게 치우친 분포</button></li><li><button type="button">값이 모두 같은 분포</button></li><li><button type="button">평균을 중심으로 좌우 대칭인 종 모양 분포</button></li></ul><div class="exp"><b>해설</b> 정규분포는 평균을 중심으로 좌우 대칭이며 평균·중앙값·최빈값이 일치합니다.</div></div>
+<div class="quiz" data-tags="빅분기" data-ans="0"><p class="q">경사하강법에서 가중치를 갱신하는 방향은? <span class="chip">빅분기</span></p><ul class="opts"><li><button type="button">기울기의 반대 방향(오차가 줄어드는 방향)</button></li><li><button type="button">무작위 방향</button></li><li><button type="button">항상 양의 방향</button></li><li><button type="button">오차가 커지는 방향</button></li></ul><div class="exp"><b>해설</b> 오차(손실)의 기울기 반대 방향으로 조금씩 이동해 오차를 줄입니다.</div></div>
+<div class="quiz" data-tags="정처기" data-ans="1"><p class="q">Git에서 현재까지의 변경 내용을 이력으로 저장하는 명령은? <span class="chip">정처기</span></p><ul class="opts"><li><button type="button">git clone</button></li><li><button type="button">git commit</button></li><li><button type="button">git init</button></li><li><button type="button">git status</button></li></ul><div class="exp"><b>해설</b> git commit이 변경 내용을 이력(커밋)으로 저장합니다. add는 저장 대상 준비, status는 상태 확인입니다.</div></div></section>
+<div class="pager"><span></span><a class="next" href="../01_data_analysis/index.html"><small>다음 →</small>Step 1 데이터 분석 기초</a></div>
+</main>
+<script>(function(){
+document.querySelectorAll('.copybtn').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function ok(){b.textContent='복사됨';setTimeout(function(){b.textContent='복사'},1200)}
+if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok,function(){})}else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(_){}a.remove()}})});
+var key='chk:'+location.pathname;var boxes=[].slice.call(document.querySelectorAll('li.task input'));
+try{var s=JSON.parse(localStorage.getItem(key)||'[]');boxes.forEach(function(b,i){if(s[i]!==undefined)b.checked=s[i]})}catch(_){}
+boxes.forEach(function(b){b.addEventListener('change',function(){try{localStorage.setItem(key,JSON.stringify(boxes.map(function(x){return x.checked})))}catch(_){}})});
+})();
+
+/* 퀴즈 · 자격증 태그 필터 */
+(function(){
+function score(card){var sc=card&&card.querySelector('.qs');if(!sc)return;var qs=card.querySelectorAll('.quiz'),done=0,ok=0;
+  qs.forEach(function(q){if(q.getAttribute('data-done')){done++;if(q.getAttribute('data-ok'))ok++}});
+  sc.textContent='풀이 '+done+' / '+qs.length+' · 정답 '+ok}
+document.querySelectorAll('.quiz').forEach(function(q){
+  var ans=q.getAttribute('data-ans'),bs=[].slice.call(q.querySelectorAll('.opts button'));
+  bs.forEach(function(b,i){b.addEventListener('click',function(){
+    if(q.getAttribute('data-done'))return;
+    q.setAttribute('data-done','1');var right=ans!==null&&String(i)===ans;
+    if(right)q.setAttribute('data-ok','1');
+    b.classList.add(right?'ok':'bad');
+    if(!right&&ans!==null&&bs[+ans])bs[+ans].classList.add('ok');
+    q.classList.add('done');score(q.closest('.card'))})})});
+document.querySelectorAll('.qreset').forEach(function(r){r.addEventListener('click',function(){
+  var card=r.closest('.card');
+  card.querySelectorAll('.quiz').forEach(function(q){q.removeAttribute('data-done');q.removeAttribute('data-ok');q.classList.remove('done');
+    q.querySelectorAll('.opts button').forEach(function(b){b.classList.remove('ok','bad')})});
+  score(card)})});
+document.querySelectorAll('.card').forEach(function(card){score(card);
+  var items=[].slice.call(card.querySelectorAll('[data-tags]')),set={};
+  items.forEach(function(it){(it.getAttribute('data-tags')||'').split(' ').forEach(function(t){if(t)set[t]=1})});
+  var tags=Object.keys(set);if(!tags.length)return;
+  var bar=document.createElement('div');bar.className='tagfilter';
+  function mk(label,tag){var b=document.createElement('button');b.type='button';b.textContent=label;
+    b.addEventListener('click',function(){[].slice.call(bar.children).forEach(function(x){x.classList.toggle('on',x===b)});
+      items.forEach(function(it){var has=!tag||(' '+it.getAttribute('data-tags')+' ').indexOf(' '+tag+' ')>=0;it.style.display=has?'':'none'})});return b}
+  var all=mk('전체 보기',null);all.classList.add('on');bar.appendChild(all);
+  tags.forEach(function(t){bar.appendChild(mk(t,t))});
+  var h=card.querySelector('h2');if(h)h.insertAdjacentElement('afterend',bar)});
+})();
+</script>
+<script>(function(){
+var nav=document.getElementById('tabs');
+var links=[].slice.call(document.querySelectorAll('nav.tabs a[href^="#"]'));
+var secs=[].slice.call(document.querySelectorAll('section.card'));
+if(!links.length||!secs.length)return;
+var byId={};links.forEach(function(a){byId[a.getAttribute('href').slice(1)]=a});
+var gbtns=[].slice.call(document.querySelectorAll('nav.tabs .gbtn'));
+var cur=-1;
+function idx(h){for(var i=0;i<secs.length;i++){if('#'+secs[i].id===h)return i}return 0}
+function closeMenus(){gbtns.forEach(function(b){b.setAttribute('aria-expanded','false');b.nextElementSibling.classList.remove('open')})}
+function show(i,push){
+  if(i<0||i>=secs.length)return;
+  cur=i;var id=secs[i].id;
+  secs.forEach(function(s,k){s.classList.toggle('on',k===i)});
+  links.forEach(function(a){a.classList.toggle('on',a===byId[id])});
+  gbtns.forEach(function(b){b.classList.toggle('on',!!(byId[id]&&b.nextElementSibling.contains(byId[id])))});
+  gbtns.forEach(function(b){var c=b.querySelector('.cur');if(c){var inside=b.nextElementSibling.contains(byId[id]);c.textContent=inside?byId[id].textContent:''}});
+  var el=byId[id].closest('.grp');el=el?el.querySelector('.gbtn'):byId[id];
+  var box=el.closest('.in');if(box){var er=el.getBoundingClientRect(),br=box.getBoundingClientRect();box.scrollLeft+=er.left-br.left-box.clientWidth/3}
+  if(push){try{history.replaceState(null,'','#'+id)}catch(_){location.hash=id}}
+  var top=nav.offsetTop;if(window.scrollY>top)window.scrollTo(0,top);
+}
+secs.forEach(function(s,k){
+  var bar=document.createElement('div');bar.className='tabnav';
+  var p=document.createElement('button');p.type='button';p.textContent='← 이전 탭';p.disabled=k===0;
+  var n=document.createElement('button');n.type='button';n.textContent='다음 탭 →';n.disabled=k===secs.length-1;
+  p.onclick=function(){show(k-1,true)};n.onclick=function(){show(k+1,true)};
+  bar.appendChild(p);bar.appendChild(n);s.appendChild(bar);
+});
+links.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var k=idx(a.getAttribute('href'));closeMenus();show(k,true)})});
+gbtns.forEach(function(b){b.addEventListener('click',function(e){
+  e.stopPropagation();var m=b.nextElementSibling,open=m.classList.contains('open');closeMenus();
+  if(!open){var r=b.getBoundingClientRect();m.classList.add('open');
+    var w=m.offsetWidth;m.style.top=r.bottom+'px';m.style.left=Math.max(8,Math.min(r.left,window.innerWidth-w-8))+'px';
+    b.setAttribute('aria-expanded','true')}})});
+document.addEventListener('click',closeMenus);
+window.addEventListener('resize',closeMenus);
+nav.querySelector('.in').addEventListener('scroll',closeMenus);
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){closeMenus();return}
+  if(/INPUT|TEXTAREA/.test(e.target.tagName))return;
+  if(e.key==='ArrowRight'){show(cur+1,true);e.preventDefault()}
+  if(e.key==='ArrowLeft'){show(cur-1,true);e.preventDefault()}
+});
+window.addEventListener('hashchange',function(){show(idx(location.hash),false)});
+show(location.hash?idx(location.hash):0,false);
+})();
+</script>
+</body>
+</html>

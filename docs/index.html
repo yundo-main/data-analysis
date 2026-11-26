@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme" content="teal-zones">
+<title>데이터 과학 &amp; 머신러닝</title>
+<style>/* 테마: teal-zones — 상단 탭형, 라이트/다크 자동. 외부 폰트 미사용 */
+:root{
+  color-scheme:light dark;
+  --bg:#f5f7f8;--card:#ffffff;--ink:#15212b;--muted:#5a6a76;--line:#d7dfe4;--grid:#e8eef1;
+  --accent:#0e6e78;--accent-soft:#dff0f1;
+  --c1:#7a5a14;--c1s:#f6eedb;--c2:#4b4f9e;--c2s:#e7e8f7;--c3:#0e6e78;--c3s:#dff0f1;--c4:#9c3d5a;--c4s:#f7e3ea;--c5:#3f6b2a;--c5s:#e5f0dc;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0f161b;--card:#16212a;--ink:#e3eaee;--muted:#93a4af;--line:#2a3842;--grid:#1b2831;
+  --accent:#5cc3cc;--accent-soft:#163a3f;
+  --c1:#e0b65c;--c1s:#33290f;--c2:#a4a8f0;--c2s:#24264a;--c3:#5cc3cc;--c3s:#163a3f;--c4:#ec8eab;--c4s:#3e1c28;--c5:#9fd17f;--c5s:#1f3317;
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);line-height:1.7;font-size:1rem;
+  font-family:'IBM Plex Sans KR',-apple-system,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;
+  background-color:var(--bg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:32px 32px}
+a{color:var(--accent)}
+code,pre{font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.bar{display:none}
+
+/* 홈(제목 띠) */
+header.top{background:var(--card);border-bottom:1px solid var(--line);padding:2.4rem 0 2rem}
+header.top .in{max-width:1120px;margin:0 auto;padding:0 16px}
+header.top .eyebrow{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.8125rem;letter-spacing:.08em;color:var(--accent)}
+header.top h1{margin:.3rem 0 0;font-size:clamp(1.625rem,4.2vw,2.6rem);line-height:1.3;letter-spacing:-.01em}
+header.top .tag{margin:.5rem 0 0;color:var(--muted)}
+
+/* 탭 막대 (스크롤바는 숨기고 가로 스크롤은 유지) */
+nav.tabs{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line)}
+nav.tabs .in{max-width:1120px;margin:0 auto;padding:0 16px;display:flex;align-items:stretch;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.tabs .in::-webkit-scrollbar{display:none}
+nav.tabs .home{flex:none;display:flex;align-items:center;padding:0 12px 0 0;margin-right:6px;font-weight:700;font-size:.8125rem;text-decoration:none;color:var(--muted);border-right:1px solid var(--line)}
+nav.tabs ol{list-style:none;margin:0;padding:0;display:flex;gap:2px}
+nav.tabs li a{display:block;white-space:nowrap;padding:.8rem .9rem;font-size:.9rem;font-weight:600;text-decoration:none;color:var(--muted);border-bottom:2px solid transparent}
+nav.tabs li a:hover{color:var(--ink)}
+nav.tabs li a.on{color:var(--accent);background:var(--accent-soft);border-bottom-color:var(--accent)}
+
+/* 탭 본문: JS가 켜지면 한 섹션만 표시 */
+main{padding:1.6rem 0 3rem}
+.js section.card{display:none}
+.js section.card.on{display:block}
+section.card{margin:0 0 1.5rem}
+section.card>h2{margin:0 0 1.1rem;padding-bottom:.55rem;border-bottom:2px solid var(--ink);font-size:1.625rem;line-height:1.35}
+section.card h3{margin:1.8rem 0 .6rem;font-size:1.25rem}
+section.card h4{margin:1.3rem 0 .4rem;font-size:1rem}
+p,li{font-size:1rem}
+.key{background:var(--accent-soft);border-left:6px solid var(--accent);border-radius:0 10px 10px 0;padding:.7rem 1rem;margin:1rem 0}
+.key b{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.8125rem;color:var(--accent);margin-right:.5rem}
+blockquote{margin:1rem 0;padding:.4rem 1rem;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c1);border-radius:10px;color:var(--muted)}
+blockquote>:first-child{margin-top:.3rem}blockquote>:last-child{margin-bottom:.3rem}
+code{font-size:.875em;background:var(--grid);padding:.1em .4em;border-radius:5px}
+.codebox{position:relative;margin:1rem 0}
+.codebox pre{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem;overflow:auto;font-size:.8125rem;line-height:1.6}
+.codebox pre code{background:none;padding:0;font-size:inherit}
+.copybtn{position:absolute;top:8px;right:8px;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.75rem;padding:2px 9px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--muted);cursor:pointer}
+.copybtn:hover{color:var(--accent);border-color:var(--accent)}
+.lang{position:absolute;top:10px;right:64px;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.6875rem;color:var(--muted)}
+.tbl{overflow-x:auto;margin:1rem 0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:.55rem .8rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--grid);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+details.fold{margin:1rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 1rem}
+details.fold summary{cursor:pointer;padding:.7rem 0;font-weight:600;color:var(--accent)}
+li.task{list-style:none;margin-left:-1.3rem}li.task input{margin-right:.5rem;accent-color:var(--accent)}
+img{max-width:100%;border-radius:10px}
+
+/* 탭 하단 이전·다음 */
+.tabnav{display:flex;justify-content:space-between;gap:12px;margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.tabnav button{flex:0 1 auto;font:inherit;font-size:.9rem;font-weight:600;padding:.55rem 1.1rem;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+.tabnav button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.tabnav button:disabled{opacity:.4;cursor:default}
+
+/* 단계 간 이동 */
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:1rem 0 0}
+.pager a{display:block;padding:.8rem 1rem;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.pager a:hover{border-color:var(--accent)}
+.pager small{display:block;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.75rem;color:var(--muted)}
+.pager .next{text-align:right}
+
+/* 포털 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:1.4rem}
+.step{position:relative;display:block;padding:1rem 1.1rem 1rem 1.5rem;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;overflow:hidden}
+.step::before{content:'';position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--sc,var(--c3))}
+.step:hover{border-color:var(--sc,var(--c3))}
+.step .no{display:inline-block;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.75rem;padding:.1rem .6rem;border-radius:999px;color:var(--sc,var(--c3));background:var(--scs,var(--c3s))}
+.step h2{margin:.5rem 0 .2rem;font-size:1.25rem}
+.step p{margin:.2rem 0;color:var(--muted);font-size:.9rem}
+.step .tech{margin-top:.4rem;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.75rem;color:var(--muted)}
+.step:nth-child(5n+1){--sc:var(--c1);--scs:var(--c1s)}.step:nth-child(5n+2){--sc:var(--c2);--scs:var(--c2s)}
+.step:nth-child(5n+3){--sc:var(--c3);--scs:var(--c3s)}.step:nth-child(5n+4){--sc:var(--c4);--scs:var(--c4s)}
+.step:nth-child(5n+5){--sc:var(--c5);--scs:var(--c5s)}
+
+@media(max-width:640px){section.card>h2{font-size:1.25rem}.pager{grid-template-columns:1fr}.tabnav button{flex:1}}
+
+/* 드롭다운 묶음 */
+nav.tabs .grp{position:relative}
+nav.tabs .gbtn{display:block;white-space:nowrap;padding:.8rem .9rem;font:inherit;font-size:.9rem;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;cursor:pointer}
+nav.tabs .gbtn:hover{color:var(--ink)}
+nav.tabs .gbtn.on{color:var(--accent);background:var(--accent-soft);border-bottom-color:var(--accent)}
+nav.tabs .gbtn .car{font-size:.7rem;margin-left:.15rem}
+nav.tabs .menu{display:none;list-style:none;margin:0;padding:6px;min-width:220px;max-width:min(420px,calc(100vw - 16px));background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.18);z-index:30}
+nav.tabs .menu.open{display:block;position:fixed}
+nav.tabs .menu li a{white-space:normal;padding:.5rem .8rem;border-bottom:0;border-radius:7px;font-weight:500}
+nav.tabs .menu li a:hover{background:var(--grid);color:var(--ink)}
+nav.tabs .menu li a.on{background:var(--accent-soft);color:var(--accent);font-weight:700}
+
+/* 영역 드롭다운: 사전준비 ▾ | 일반 스테이지 ▾ | 복습 ▾ */
+nav.tabs ol.zones{display:flex;align-items:stretch;gap:2px}
+nav.tabs .zone .gbtn{display:flex;flex-wrap:wrap;align-items:center;gap:0 .15rem;min-width:9.5rem;text-align:left;padding:.55rem 1rem .5rem}
+nav.tabs .zone .gbtn .zn::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--zc,var(--accent));margin-right:.45rem}
+nav.tabs .zone .gbtn .cur{flex-basis:100%;max-width:15rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.75rem;font-weight:500;color:var(--muted);min-height:1.1em}
+nav.tabs .zone .gbtn.on{border-bottom-color:var(--zc,var(--accent))}
+nav.tabs .z-pre{--zc:var(--c1)}nav.tabs .z-main{--zc:var(--c3)}nav.tabs .z-post{--zc:var(--c2)}
+nav.tabs .menu .mh{padding:.5rem .8rem .2rem;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:.6875rem;letter-spacing:.06em;color:var(--muted)}
+nav.tabs .menu .mh:not(:first-child){margin-top:.3rem;border-top:1px solid var(--line)}
+
+/* 레이아웃 정리: 배너는 모눈 배경이 보이게, 탭 막대·본문은 패널로 구분 */
+header.top{background:transparent;border-bottom:0;padding:2.4rem 0 1.5rem}
+header.top .in{display:block}
+header.top h1{margin-top:.35rem}
+nav.tabs{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(0,0,0,.02)}
+nav.tabs .in{align-items:center}
+nav.tabs .home{align-self:stretch}
+main.wrap{padding-top:1.4rem;padding-bottom:3rem}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.6rem 1.8rem 1.4rem;margin:0 0 1.2rem}
+section.card>h2{border-bottom-color:var(--accent)}
+.pager{margin-top:0}
+@media(max-width:640px){header.top{padding:1.6rem 0 1rem}section.card{padding:1.1rem 1rem}}
+
+/* 탭 막대도 모눈 배경: 모눈을 화면에 고정해 배너·탭 막대·본문이 같은 격자로 이어지게 함 */
+body,nav.tabs{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;background-attachment:fixed}
+nav.tabs{box-shadow:none}
+nav.tabs .zone .gbtn{background:transparent}
+nav.tabs .zone .gbtn.on{background:var(--accent-soft)}
+
+/* 용어 정리·퀴즈·자격증 태그 (모든 테마 공통 규약: .glossary .quiz .opts .exp .qscore .tagfilter .chip) */
+.chip{display:inline-block;margin:0 .2rem .1rem 0;padding:.05rem .55rem;border-radius:999px;font-size:.72rem;font-weight:700;line-height:1.5;color:var(--accent);background:var(--accent-soft);vertical-align:middle;white-space:nowrap}
+.tagfilter{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 1rem}
+.tagfilter button{font:inherit;font-size:.82rem;font-weight:600;padding:.25rem .8rem;border:1px solid var(--line);border-radius:999px;background:var(--panel,var(--card));color:var(--muted);cursor:pointer}
+.tagfilter button:hover{border-color:var(--accent);color:var(--accent)}
+.tagfilter button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.glossary td:first-child{white-space:nowrap}
+.card{counter-reset:q}
+.quiz{counter-increment:q;margin:.9rem 0;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:12px;background:var(--panel,var(--card))}
+.quiz .q{margin:0 0 .6rem;font-weight:700}
+.quiz .q::before{content:"Q" counter(q) ". ";color:var(--accent)}
+.quiz .opts{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.quiz .opts button{display:block;width:100%;text-align:left;font:inherit;font-size:.92rem;padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;background:transparent;color:inherit;cursor:pointer}
+.quiz:not(.done) .opts button:hover{border-color:var(--accent);background:var(--accent-soft)}
+.quiz .opts button.ok{border-color:#2f7d3a;background:rgba(47,125,58,.14);font-weight:700}
+.quiz .opts button.bad{border-color:#b3372f;background:rgba(179,55,47,.14)}
+.quiz.done .opts button{cursor:default}
+.quiz .exp{display:none;margin-top:.7rem;padding:.6rem .8rem;border-left:4px solid var(--accent);border-radius:0 8px 8px 0;background:var(--accent-soft);font-size:.9rem}
+.quiz.done .exp{display:block}
+.qscore{display:flex;align-items:center;gap:.8rem;margin:.2rem 0 .6rem;font-weight:700;color:var(--accent)}
+.qscore .qreset{font:inherit;font-size:.8rem;font-weight:600;padding:.2rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--panel,var(--card));color:var(--muted);cursor:pointer}
+.qscore .qreset:hover{border-color:var(--accent);color:var(--accent)}
+
+/* SVG 도식 (인라인): 글자는 본문 색, 강조는 테마 변수 사용 */
+figure.diagram{margin:1.1rem 0;text-align:center}
+figure.diagram svg{max-width:100%;height:auto;color:var(--ink)}
+figure.diagram figcaption{margin-top:.4rem;font-size:.82rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><div class="eyebrow">DATA SCIENCE &amp; MACHINE LEARNING</div><h1>데이터 과학 &amp; 머신러닝</h1><p class="tag">ML을 이해해야 MLOps를 운영할 수 있다</p></div></header>
+<main class="wrap"><div class="grid"><a class="step" href="00_intro/index.html"><div class="no">STEP 00</div><h2>사전 준비</h2><p>통계·선형대수 직관, 개발 환경, Git·SQL 기초</p><div class="tech">venv · Git · SQL</div></a><a class="step" href="01_data_analysis/index.html"><div class="no">STEP 01</div><h2>데이터 분석 기초</h2><p>NumPy·Pandas로 정제하고 시각화해 EDA 수행</p><div class="tech">NumPy · Pandas · Seaborn</div></a><a class="step" href="02_classical_ml/index.html"><div class="no">STEP 02</div><h2>머신러닝 기초</h2><p>분류·회귀·클러스터링, Pipeline, 교차검증·튜닝</p><div class="tech">scikit-learn</div></a><a class="step" href="03_deep_learning/index.html"><div class="no">STEP 03</div><h2>딥러닝 입문</h2><p>Tensor·nn.Module·DataLoader, 학습 루프 직접 구현</p><div class="tech">PyTorch</div></a><a class="step" href="04_experiment_tracking/index.html"><div class="no">STEP 04</div><h2>실험 관리 &amp; MLOps 브릿지</h2><p>MLflow로 실험 추적, 인프라(DB) 브릿지</p><div class="tech">MLflow · SQLAlchemy</div></a><a class="step" href="05_time_series_forecasting/index.html"><div class="no">STEP 05</div><h2>종합 프로젝트</h2><p>따릉이 수요 예측: ML·LSTM·FastAPI 서빙</p><div class="tech">RandomForest · LSTM · FastAPI</div></a></div></main>
+<script>(function(){
+document.querySelectorAll('.copybtn').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function ok(){b.textContent='복사됨';setTimeout(function(){b.textContent='복사'},1200)}
+if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok,function(){})}else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(_){}a.remove()}})});
+var key='chk:'+location.pathname;var boxes=[].slice.call(document.querySelectorAll('li.task input'));
+try{var s=JSON.parse(localStorage.getItem(key)||'[]');boxes.forEach(function(b,i){if(s[i]!==undefined)b.checked=s[i]})}catch(_){}
+boxes.forEach(function(b){b.addEventListener('change',function(){try{localStorage.setItem(key,JSON.stringify(boxes.map(function(x){return x.checked})))}catch(_){}})});
+})();
+
+/* 퀴즈 · 자격증 태그 필터 */
+(function(){
+function score(card){var sc=card&&card.querySelector('.qs');if(!sc)return;var qs=card.querySelectorAll('.quiz'),done=0,ok=0;
+  qs.forEach(function(q){if(q.getAttribute('data-done')){done++;if(q.getAttribute('data-ok'))ok++}});
+  sc.textContent='풀이 '+done+' / '+qs.length+' · 정답 '+ok}
+document.querySelectorAll('.quiz').forEach(function(q){
+  var ans=q.getAttribute('data-ans'),bs=[].slice.call(q.querySelectorAll('.opts button'));
+  bs.forEach(function(b,i){b.addEventListener('click',function(){
+    if(q.getAttribute('data-done'))return;
+    q.setAttribute('data-done','1');var right=ans!==null&&String(i)===ans;
+    if(right)q.setAttribute('data-ok','1');
+    b.classList.add(right?'ok':'bad');
+    if(!right&&ans!==null&&bs[+ans])bs[+ans].classList.add('ok');
+    q.classList.add('done');score(q.closest('.card'))})})});
+document.querySelectorAll('.qreset').forEach(function(r){r.addEventListener('click',function(){
+  var card=r.closest('.card');
+  card.querySelectorAll('.quiz').forEach(function(q){q.removeAttribute('data-done');q.removeAttribute('data-ok');q.classList.remove('done');
+    q.querySelectorAll('.opts button').forEach(function(b){b.classList.remove('ok','bad')})});
+  score(card)})});
+document.querySelectorAll('.card').forEach(function(card){score(card);
+  var items=[].slice.call(card.querySelectorAll('[data-tags]')),set={};
+  items.forEach(function(it){(it.getAttribute('data-tags')||'').split(' ').forEach(function(t){if(t)set[t]=1})});
+  var tags=Object.keys(set);if(!tags.length)return;
+  var bar=document.createElement('div');bar.className='tagfilter';
+  function mk(label,tag){var b=document.createElement('button');b.type='button';b.textContent=label;
+    b.addEventListener('click',function(){[].slice.call(bar.children).forEach(function(x){x.classList.toggle('on',x===b)});
+      items.forEach(function(it){var has=!tag||(' '+it.getAttribute('data-tags')+' ').indexOf(' '+tag+' ')>=0;it.style.display=has?'':'none'})});return b}
+  var all=mk('전체 보기',null);all.classList.add('on');bar.appendChild(all);
+  tags.forEach(function(t){bar.appendChild(mk(t,t))});
+  var h=card.querySelector('h2');if(h)h.insertAdjacentElement('afterend',bar)});
+})();
+</script>
+</body>
+</html>

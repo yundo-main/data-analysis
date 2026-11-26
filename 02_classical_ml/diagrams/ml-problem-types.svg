@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="inherit" font-size="15">
+  <title>머신러닝 문제 유형 분류</title>
+  <desc>머신러닝은 정답이 있는 지도학습(분류, 회귀)과 정답이 없는 비지도학습(클러스터링)으로 나뉜다.</desc>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="currentColor" opacity=".55"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.6" marker-end="url(#ar)">
+    <path d="M400 56V78H200V100"/>
+    <path d="M400 56V78H600V100"/>
+    <path d="M200 156V178H105V200"/>
+    <path d="M200 156V178H300V200"/>
+    <path d="M600 156V200"/>
+  </g>
+  <g stroke-width="1.6">
+    <rect x="320" y="14" width="160" height="42" rx="10" fill="var(--accent-soft,#eff6ff)" stroke="var(--accent,#2563eb)"/>
+    <rect x="90" y="100" width="220" height="56" rx="10" fill="var(--accent-soft,#eff6ff)" stroke="var(--accent,#2563eb)"/>
+    <rect x="490" y="100" width="220" height="56" rx="10" fill="rgba(124,58,237,.10)" stroke="#7c3aed"/>
+    <rect x="20" y="200" width="170" height="104" rx="10" fill="rgba(47,125,58,.10)" stroke="#2f7d3a"/>
+    <rect x="215" y="200" width="170" height="104" rx="10" fill="rgba(47,125,58,.10)" stroke="#2f7d3a"/>
+    <rect x="490" y="200" width="220" height="104" rx="10" fill="rgba(124,58,237,.10)" stroke="#7c3aed"/>
+  </g>
+  <g fill="currentColor" text-anchor="middle">
+    <text x="400" y="41" font-weight="700" font-size="17">머신러닝</text>
+    <text x="200" y="124" font-weight="700">지도학습</text><text x="200" y="146" font-size="13" opacity=".75">정답(레이블)이 있는 데이터</text>
+    <text x="600" y="124" font-weight="700">비지도학습</text><text x="600" y="146" font-size="13" opacity=".75">정답 없이 패턴 발견</text>
+    <text x="105" y="226" font-weight="700">분류</text><text x="105" y="246" font-size="13" opacity=".75">출력이 범주</text>
+    <text x="105" y="272" font-size="12.5">스팸 메일인가?</text><text x="105" y="292" font-size="12.5">모델 등급 A/B/C/D</text>
+    <text x="300" y="226" font-weight="700">회귀</text><text x="300" y="246" font-size="13" opacity=".75">출력이 연속 수치</text>
+    <text x="300" y="272" font-size="12.5">정확도 예측 (0~1)</text><text x="300" y="292" font-size="12.5">내일의 주가</text>
+    <text x="600" y="226" font-weight="700">클러스터링</text><text x="600" y="246" font-size="13" opacity=".75">유사한 데이터 그룹화</text>
+    <text x="600" y="272" font-size="12.5">비슷한 실험 조건 묶기</text><text x="600" y="292" font-size="12.5">사용자 행동 패턴 분류</text>
+  </g>
+</svg>
