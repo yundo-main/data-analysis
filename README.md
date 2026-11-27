@@ -33,10 +33,10 @@ seaborn            Pipeline          모델 저장           인프라 브릿지
 |------|------|-----------|--------|
 | [Step 0](./00_intro/readme.md) | 사전 준비 | 통계·선형대수 직관, venv, Git, SQL | 환경 구성 |
 | [Step 1](./01_data_analysis/readme.md) | 데이터 분석 기초 | NumPy, Pandas, Matplotlib, Seaborn | EDA 리포트 |
-| [Step 2](./02_classical_ml/readme.md) | 머신러닝 기초 | Scikit-learn, Pipeline | 학습된 분류/회귀 모델 |
-| [Step 3](./03_deep_learning/readme.md) | 딥러닝 입문 | PyTorch, DataLoader | 신경망 학습 루프 |
-| [Step 4](./04_experiment_tracking/readme.md) | 실험 관리 & MLOps 브릿지 | MLflow, PostgreSQL 연동 | 실험 추적 시스템 |
-| [Step 5](./05_time_series_forecasting/README.md) | 종합 실전 프로젝트 | RF, LSTM, FastAPI | 수요 예측 API 서비스 |
+| [Step 2](./02_stats_cleaning/readme.md) | 통계 기반 데이터 정제 | Pandas, 기술통계, 시각화, 샘플링 | 정제된 데이터셋 |
+| [Step 3](./03_hypothesis/readme.md) | 가설 검정 | p-value, 카이제곱, t-검정, A/B 테스트 | 검정 리포트 |
+| [Step 4](./04_dashboard/readme.md) | 대시보드 & 시각화 | 대시보드 설계, 차트, 지도 대시보드 | 대시보드 |
+| [Step 2~5 (ML)](./100_ML/) | 머신러닝 기초~종합 프로젝트 | sklearn, PyTorch, MLflow, FastAPI | `100_ML/`로 분리 준비 중 |
 
 ---
 
