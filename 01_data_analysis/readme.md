@@ -442,7 +442,6 @@ def run_eda(df: pd.DataFrame, target_col: str = None) -> dict:
 
     return report
 
-
 if __name__ == "__main__":
     df = pd.read_csv("01_data_analysis/src/experiments_clean.csv")
     report = run_eda(df, target_col="accuracy")
