@@ -177,7 +177,7 @@ figure.diagram figcaption{margin-top:.4rem;font-size:.82rem;color:var(--muted)}
 </head>
 <body>
 <header class="top"><div class="in"><div class="eyebrow">STEP 03</div><h1>Step 3: 가설 역량</h1></div></header>
-<nav class="tabs" id="tabs"><div class="in"><a class="home" href="../index.html">← 데이터 분석</a><ol class="zones"><li class="zone grp z-main"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">일반 스테이지</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c1">개요</a></li><li><a href="#c2">구성</a></li><li class="mh">Stage 1~4</li><li><a href="#stage1">Stage 1 · 가설검정 기초 — &quot;우연&quot;과 &quot;진짜 효과&quot; 구분하기</a></li><li><a href="#stage2">Stage 2 · p-value와 의사결정의 리스크 관리</a></li><li><a href="#stage3">Stage 3 · 카이제곱검정 — 그룹 간 반응과 선호도 차이 분석</a></li><li><a href="#stage4">Stage 4 · 엑셀 교차분석 실습 &amp; 마케팅 데이터 검정</a></li><li class="mh">Stage 5~8</li><li><a href="#stage5">Stage 5 · 구글시트로 하는 t-검정 실습 — 마케팅 이메일 A/B</a></li><li><a href="#stage6">Stage 6 · 5교시 · A/B 테스트 설계 — 지표 정의 및 표본 크기 산정</a></li><li><a href="#stage7">Stage 7 · 6교시 · A/B 테스트 실행과 현업에서 빠지는 5가지 함정</a></li><li><a href="#stage8">Stage 8 · 3교시 (보충) · t-검정 완전 정복 &amp; 검정력 깊이 보기</a></li></ul></li></ol></div></nav>
+<nav class="tabs" id="tabs"><div class="in"><a class="home" href="../index.html">← 데이터 분석</a><ol class="zones"><li class="zone grp z-main"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">일반 스테이지</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c1">개요</a></li><li><a href="#c2">구성</a></li><li class="mh">Stage 1~4</li><li><a href="#stage1">Stage 1 · 가설검정 기초 — &quot;우연&quot;과 &quot;진짜 효과&quot; 구분하기</a></li><li><a href="#stage2">Stage 2 · p-value와 의사결정의 리스크 관리</a></li><li><a href="#stage3">Stage 3 · 카이제곱검정 — 그룹 간 반응과 선호도 차이 분석</a></li><li><a href="#stage4">Stage 4 · 엑셀 교차분석 실습 &amp; 마케팅 데이터 검정</a></li><li class="mh">Stage 5~8</li><li><a href="#stage5">Stage 5 · 구글시트로 하는 t-검정 실습 — 마케팅 이메일 A/B</a></li><li><a href="#stage6">Stage 6 · A/B 테스트 설계 — 지표 정의 및 표본 크기 산정</a></li><li><a href="#stage7">Stage 7 · A/B 테스트 실행과 현업에서 빠지는 5가지 함정</a></li><li><a href="#stage8">Stage 8 · t-검정 완전 정복 &amp; 검정력 깊이 보기 (보충)</a></li></ul></li></ol></div></nav>
 <main class="wrap">
 <section class="card" id="c1"><h2>개요</h2><p>가설검정의 기초부터 p-value, 카이제곱, t-검정, 교차분석, A/B 테스트 설계·실행까지 — "우연"과 "진짜 효과"를 구분하는 실무 검정을 다룹니다.</p></section><section class="card" id="c2"><h2>구성</h2><ul><li>Stage 1 — 가설검정 기초: 우연과 진짜 효과 구분하기</li><li>Stage 2 — p-value와 의사결정의 리스크 관리</li><li>Stage 3 — 카이제곱검정: 그룹 간 반응·선호도 차이 분석</li><li>Stage 4 — 엑셀 교차분석 실습 &amp; 마케팅 데이터 검정</li><li>Stage 5 — 구글시트 t-검정 실습: 마케팅 이메일 A/B</li><li>Stage 6 — A/B 테스트 설계: 지표 정의·표본 크기</li><li>Stage 7 — A/B 테스트 실행과 현업의 5가지 함정</li><li>Stage 8 — (보충) t-검정 완전 정복 &amp; 검정력</li></ul></section><section class="card" id="stage1"><h2>Stage 1 · 가설검정 기초 — &quot;우연&quot;과 &quot;진짜 효과&quot; 구분하기</h2><h3>개요</h3>
 <h2>1교시 · 가설검정 기초 — "우연"과 "진짜 효과" 구분하기</h2>
@@ -828,7 +828,7 @@ Student (비교):  =T.TEST(FILTER(data!E2:E, data!B2:B=&quot;A&quot;),
 <p><b>연습 3-1</b> — 두 그룹의 <b>크기가 같고 분산도 비슷하면</b> Welch와 Student의 p-value는 거의 <b>동일</b>해집니다. 이 데이터는 크기(800 vs 600)와 분산이 달라서 둘이 갈렸어요. 그래서 애초에 Welch를 쓰면 어느 상황에서도 안전합니다.</p>
 <p><b>스스로 점검하기</b></p>
 <ol><li><code>=AVERAGEIF(data!B:B, "A", data!E:E)</code></li><li><code>type=2</code>는 등분산(Student's t, 두 분산이 같다고 가정), <code>type=3</code>은 이분산(Welch's t, 분산이 달라도 됨).</li><li>두 그룹의 표준편차(24,382 vs 28,724)와 표본 크기(800 vs 600)가 모두 다릅니다. 이런 이분산·불균형 상황에서는 등분산 가정(Student)이 위험하고 Welch가 안전합니다.</li><li>"두 제목의 인당 구매금액이 진짜로는 같다고 가정할 때, 관측된 만큼 차이가 우연히 날 확률이 0.97%"라는 뜻. 매우 낮으므로 우연이 아니라 진짜 차이로 보고 <b>B 적용</b>을 권고합니다.</li><li>오픈율은 '평균'이 아니라 '비율(Y/N)'이기 때문입니다. 비율 비교는 <b>비율 z-검정</b>이나 <b>카이제곱 검정</b>을 씁니다.</li></ol>
-<p><i>수고하셨습니다! 이제 코드 없이 구글시트만으로도 A/B 테스트의 t-검정을 직접 돌리고 해석할 수 있습니다. 스프레드시트는 실무에서 가장 빠른 검정 도구 중 하나예요.</i></p></section><section class="card" id="stage6"><h2>Stage 6 · 5교시 · A/B 테스트 설계 — 지표 정의 및 표본 크기 산정</h2><h3>개요</h3>
+<p><i>수고하셨습니다! 이제 코드 없이 구글시트만으로도 A/B 테스트의 t-검정을 직접 돌리고 해석할 수 있습니다. 스프레드시트는 실무에서 가장 빠른 검정 도구 중 하나예요.</i></p></section><section class="card" id="stage6"><h2>Stage 6 · A/B 테스트 설계 — 지표 정의 및 표본 크기 산정</h2><h3>개요</h3>
 <h2>5교시 · A/B 테스트 설계 — 지표 정의 및 표본 크기 산정</h2>
 <blockquote><p><b>이 교안 사용법</b></p></blockquote>
 <p>오전(1~4교시)에 가설검정의 원리와 엑셀 분석법을 익혔다면, 이제 <b>온라인 비즈니스의 꽃, A/B 테스트</b>로 들어갑니다. 이번 시간의 핵심은 실험을 <b>시작하기 전에</b> 반드시 해야 할 두 가지입니다. ① <b>무엇으로 승패를 가릴지(지표·OEC)</b> 정하고, ② <b>몇 명에게 얼마나 오래 돌릴지(표본 크기·기간)</b> 계산하는 것. 웹 무료 계산기(Evan Miller)를 함께 열어두고 따라 하면 좋습니다. 각 장 끝의 <b> 잠깐 정리</b>와 마지막 <b>복습 문제</b>를 꼭 활용하세요.</p>
@@ -961,7 +961,7 @@ Student (비교):  =T.TEST(FILTER(data!E2:E, data!B2:B=&quot;A&quot;),
 <blockquote><p><b>기억하세요:</b> 화려한 실험 도구보다 중요한 건 <b>시작 전의 설계</b>입니다.</p></blockquote>
 <p>"무엇으로 이길지"와 "얼마나 필요한지"를 먼저 정하는 사람 — 그가 실험에서 이깁니다.</p>
 <blockquote></blockquote>
-<p><i>본 자료는 모듈 3 · 5교시(A/B 테스트 설계) 수강생 학습용 교안입니다. 표본 크기 예시 수치는 유의수준 5%·검정력 80% 기준으로 산출했으며, 계산기 버전에 따라 소폭 다를 수 있습니다.</i></p></section><section class="card" id="stage7"><h2>Stage 7 · 6교시 · A/B 테스트 실행과 현업에서 빠지는 5가지 함정</h2><h3>개요</h3>
+<p><i>본 자료는 모듈 3 · 5교시(A/B 테스트 설계) 수강생 학습용 교안입니다. 표본 크기 예시 수치는 유의수준 5%·검정력 80% 기준으로 산출했으며, 계산기 버전에 따라 소폭 다를 수 있습니다.</i></p></section><section class="card" id="stage7"><h2>Stage 7 · A/B 테스트 실행과 현업에서 빠지는 5가지 함정</h2><h3>개요</h3>
 <h2>6교시 · A/B 테스트 실행과 현업에서 빠지는 5가지 함정</h2>
 <blockquote><p><b>이 교안 사용법</b></p></blockquote>
 <p>5교시에서 A/B 테스트를 잘 '설계'했더라도, <b>실행 과정에서 데이터를 잘못 다루면 $p$-value가 완전히 왜곡</b>됩니다. 이번 시간에는 현업 기획자·마케터의 80% 이상이 자기도 모르게 빠지는 <b>5가지 대표 함정</b>과, 그것을 막는 안전장치를 배웁니다. <b>함께 제공되는 도구</b>: <code>SRM_판정기.xlsx</code> — A/B 방문자 수만 넣으면 트래픽 오류(SRM)를 자동 판정하는 재사용 도구 각 장 끝의 <b> 잠깐 정리</b>와 마지막 <b>복습 문제·체크리스트</b>를 꼭 활용하세요.</p>
@@ -1099,7 +1099,7 @@ Student (비교):  =T.TEST(FILTER(data!E2:E, data!B2:B=&quot;A&quot;),
 <blockquote><p><b>기억하세요:</b> 데이터 분석에서 가장 위험한 건 '틀린 답'이 아니라, <b>틀렸는데 맞다고 확신하는 것</b>입니다.</p></blockquote>
 <p>의심하고, 검정하고, 쪼개 보세요. 그것이 회사를 잘못된 결정으로부터 지키는 안전장치입니다.</p>
 <blockquote></blockquote>
-<p><i>본 자료는 모듈 3 · 6교시(A/B 테스트 실행과 5가지 함정) 수강생 학습용 교안입니다. <code>SRM_판정기.xlsx</code>와 함께 사용하세요.</i></p></section><section class="card" id="stage8"><h2>Stage 8 · 3교시 (보충) · t-검정 완전 정복 &amp; 검정력 깊이 보기</h2><h3>개요</h3>
+<p><i>본 자료는 모듈 3 · 6교시(A/B 테스트 실행과 5가지 함정) 수강생 학습용 교안입니다. <code>SRM_판정기.xlsx</code>와 함께 사용하세요.</i></p></section><section class="card" id="stage8"><h2>Stage 8 · t-검정 완전 정복 &amp; 검정력 깊이 보기 (보충)</h2><h3>개요</h3>
 <h2>3교시 (보충) · t-검정 완전 정복 &amp; 검정력 깊이 보기</h2>
 <p><b>로그데이터 기반 가설검정 &amp; A/B 테스트</b> 과정 — 수강생 보충 교안 (구글시트판)</p>
 <p>이 자료는 <b>3교시(가설검정의 원리)의 심화 보충</b>을, 코드 대신 <b>구글시트(스프레드시트)</b>로 다루는 버전입니다. 4교시(구글시트 t-검정 실습)와 짝을 이뤄, 실무에서 스프레드시트만으로 <b>더 깊이 파고들 두 주제</b>를 손으로 직접 확인합니다.</p>
