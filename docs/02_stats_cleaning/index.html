@@ -177,193 +177,9 @@ figure.diagram figcaption{margin-top:.4rem;font-size:.82rem;color:var(--muted)}
 </head>
 <body>
 <header class="top"><div class="in"><div class="eyebrow">STEP 02</div><h1>Step 2: 통계 기반의 데이터 정제</h1></div></header>
-<nav class="tabs" id="tabs"><div class="in"><a class="home" href="../index.html">← 데이터 분석</a><ol class="zones"><li class="zone grp z-main"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">일반 스테이지</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c1">개요</a></li><li><a href="#c2">구성</a></li><li><a href="#stage1">Stage 1 · 데이터 사이언티스트를 위한 기초 파이썬</a></li><li><a href="#stage10">Stage 10 · 정리 교안</a></li><li class="mh">Stage 1~5</li><li><a href="#stage2">Stage 2 · 데이터 사이언티스트 핵심역량이란 무엇인가</a></li><li><a href="#stage3">Stage 3 · 판다스 기초 + 데이터 첫 진단</a></li><li><a href="#stage4">Stage 4 · 기술통계로 데이터 파악  이상치 탐지</a></li><li><a href="#stage5">Stage 5 · 분위 프로파일로 변수 구조 읽기</a></li><li class="mh">Stage 6~10</li><li><a href="#stage6">Stage 6 · 분포 시각화: 데이터를 눈으로 읽는 법</a></li><li><a href="#stage7">Stage 7 · 표본설계 · 추정 · 실무 샘플링</a></li><li><a href="#stage8">Stage 8 · [같이 실습] 데이터셋 정제하기</a></li><li><a href="#stage9">Stage 9 · 지저분한 데이터를 분석 가능한 데이터로 — 실습 지시서</a></li></ul></li></ol></div></nav>
+<nav class="tabs" id="tabs"><div class="in"><a class="home" href="../index.html">← 데이터 분석</a><ol class="zones"><li class="zone grp z-main"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">일반 스테이지</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c1">개요</a></li><li><a href="#c2">구성</a></li><li class="mh">Stage 1~5</li><li><a href="#stage1">Stage 1 · 데이터 사이언티스트 핵심역량이란 무엇인가</a></li><li><a href="#stage2">Stage 2 · 판다스 기초 + 데이터 첫 진단</a></li><li><a href="#stage3">Stage 3 · 기술통계로 데이터 파악  이상치 탐지</a></li><li><a href="#stage4">Stage 4 · 분위 프로파일로 변수 구조 읽기</a></li><li><a href="#stage5">Stage 5 · 분포 시각화: 데이터를 눈으로 읽는 법</a></li><li class="mh">Stage 6~9</li><li><a href="#stage6">Stage 6 · 표본설계 · 추정 · 실무 샘플링</a></li><li><a href="#stage7">Stage 7 · [같이 실습] 데이터셋 정제하기</a></li><li><a href="#stage8">Stage 8 · 지저분한 데이터를 분석 가능한 데이터로 — 실습 지시서</a></li><li><a href="#stage9">Stage 9 · 정리 교안</a></li></ul></li></ol></div></nav>
 <main class="wrap">
-<section class="card" id="c1"><h2>개요</h2><p>기초 파이썬부터 판다스 진단, 기술통계, 시각화, 샘플링, 종합 정제 실습까지 — 통계적 근거로 데이터를 정제하는 감각을 익힙니다.</p></section><section class="card" id="c2"><h2>구성</h2><ul><li>Stage 1 — 데이터 사이언티스트를 위한 기초 파이썬</li><li>Stage 2 — 데이터 사이언티스트 핵심역량이란 무엇인가</li><li>Stage 3 — 판다스 기초 + 데이터 첫 진단</li><li>Stage 4 — 기술통계로 데이터 파악 → 이상치 탐지</li><li>Stage 5 — 분위 프로파일로 변수 구조 읽기 (심화)</li><li>Stage 6 — 분포 시각화: 데이터를 눈으로 읽는 법</li><li>Stage 7 — 표본설계 · 추정 · 실무 샘플링</li><li>Stage 8 — [같이 실습] 데이터셋 정제하기</li><li>Stage 9 — [자율 실습] 지저분한 데이터를 분석 가능한 데이터로</li><li>Stage 10 — 정리 교안</li></ul></section><section class="card" id="stage1"><h2>Stage 1 · 데이터 사이언티스트를 위한 기초 파이썬</h2><h3>개요</h3>
-<h2>데이터 사이언티스트를 위한 기초 파이썬</h2>
-<h4>— 전처리·분석에 들어가기 전 꼭 필요한 파이썬 뼈대</h4>
-<blockquote><p><b>과정</b> 데이터 사이언티스트 핵심 역량 — 실무 합성데이터로 배우는 통계·머신러닝 분석 실전</p></blockquote>
-<p><b>위치</b> 선수 기초(Day 0) · <b>형태</b> 개념 정리 + 실습 노트북 연계 <b>핵심 메시지</b> "화려한 분석은 결국 몇 가지 파이썬 기본기 위에 서 있다. 자료구조·문법·판다스·전처리 구문 — 이 넷이면 Day 1이 수월해진다."</p>
-<blockquote></blockquote>
-<p>이 문서는 함께 제공되는 실습 노트북(<code>Day0_데이터사이언티스트를_위한_기초파이썬.ipynb</code>)의 개념 해설서입니다. 코드는 노트북에서 <b>직접 실행</b>하며 익히세요.</p>
-<div class="tbl"><table><tr><th>파트</th><th>내용</th></tr><tr><td><b>1. 자료구조</b></td><td>리스트 · 튜플 · 딕셔너리 · 집합</td></tr><tr><td><b>2. 문법 기본</b></td><td>변수·자료형 · 조건문 · 반복문 · 함수 · 클래스</td></tr><tr><td><b>3. 판다스</b></td><td>Series·DataFrame · 선택 · 집계</td></tr><tr><td><b>4. 람다 &amp; 전처리 구문</b></td><td>lambda · apply · 컴프리헨션 · 문자열/결측 처리</td></tr></table></div>
-<h3>파트 1 · 파이썬 자료구조</h3>
-<p>데이터를 담는 그릇은 크게 네 가지입니다. 각각 "언제 쓰는가"가 다릅니다.</p>
-<div class="tbl"><table><tr><th>자료구조</th><th>기호</th><th>한 줄 특징</th><th>순서</th><th>변경 가능</th><th>중복 허용</th></tr><tr><td><b>리스트</b> list</td><td><code>[ ]</code></td><td>가장 많이 쓰는 순차 목록</td><td>O</td><td>O</td><td>O</td></tr><tr><td><b>튜플</b> tuple</td><td><code>( )</code></td><td>바뀌면 안 되는 값 묶음</td><td>O</td><td>X</td><td>O</td></tr><tr><td><b>딕셔너리</b> dict</td><td><code>{키:값}</code></td><td>이름표(키)로 값 찾기</td><td>O(3.7+)</td><td>O</td><td>키 X</td></tr><tr><td><b>집합</b> set</td><td><code>{ }</code></td><td>중복 제거·집합 연산</td><td>X</td><td>O</td><td>X</td></tr></table></div>
-<h4>1-1. 리스트(list)</h4>
-<p>가장 자주 쓰는 자료구조입니다. 여러 값을 순서대로 담고, 인덱스(위치 번호)로 꺼냅니다. 인덱스는 0부터 시작하고, 음수는 뒤에서부터를 뜻합니다. <b>슬라이싱</b> <code>[시작:끝]</code>은 끝을 포함하지 않는다는 점을 꼭 기억하세요.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>nums = [10, 20, 30, 40, 50]
-nums[0]      # 10  (첫 번째)
-nums[-1]     # 50  (마지막)
-nums[1:4]    # [20, 30, 40]  (끝 미포함)
-nums[::2]    # [10, 30, 50]  (2칸씩)</code></pre><button class="copybtn" type="button">복사</button></div>
-<p>자주 쓰는 메서드는 <code>append</code>(뒤에 추가), <code>insert</code>(위치 지정 추가), <code>remove</code>(값으로 삭제), <code>sorted</code>(정렬), 그리고 <code>in</code>(포함 여부)입니다. 데이터 분석에서 리스트는 "여러 컬럼명 묶기", "결과 모으기" 등에 끝없이 쓰입니다.</p>
-<h4>1-2. 튜플(tuple)</h4>
-<p>리스트와 비슷하지만 <b>한 번 만들면 바꿀 수 없습니다.</b> 좌표 <code>(위도, 경도)</code>처럼 값이 바뀌면 안 되는 묶음, 그리고 함수가 여러 값을 돌려줄 때 튜플이 됩니다. <b>언패킹</b>(여러 변수에 한 번에 나눠 담기)은 실무에서 매우 자주 씁니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>point = (37.5, 127.0)
-lat, lon = point        # 언패킹</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>1-3. 딕셔너리(dict)</h4>
-<p><b>키(key)로 값(value)을 즉시 찾는</b> 구조입니다. <code>{"이름": "홍길동", "나이": 34}</code>처럼 이름표를 붙여 저장합니다. 전처리에서 <b>표기 통일 매핑</b>(<code>{"M": "남", "F": "여"}</code>)에 그대로 쓰이고, 판다스의 <code>map()</code>과 짝을 이룹니다. 값을 꺼낼 때 <code>dict[key]</code>는 키가 없으면 오류가 나지만, <code>dict.get(key)</code>는 <code>None</code>을 돌려줘 안전합니다.</p>
-<h4>1-4. 집합(set)</h4>
-<p><b>중복을 자동으로 없애고</b>, 교집합·합집합·차집합 같은 집합 연산을 지원합니다. <code>len(set(리스트))</code>로 고유값 개수를 셀 수 있어, "고유 고객 수"처럼 중복 확인에 유용합니다.</p>
-<h3>파트 2 · 변수 · 조건문 · 반복문 · 함수 · 클래스</h3>
-<h4>2-1. 변수와 자료형</h4>
-<p>파이썬은 변수의 타입을 자동으로 정합니다. 문자열(<code>str</code>), 정수(<code>int</code>), 실수(<code>float</code>), 참/거짓(<code>bool</code>)이 기본입니다. 문자열 안에 값을 끼워 넣을 때는 <b>f-string</b> <code>f"{변수}"</code>이 가장 편하고 많이 쓰입니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>name, age = &quot;홍길동&quot;, 34
-print(f&quot;{name}님은 {age}세, 내년엔 {age + 1}세&quot;)</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>2-2. 조건문 (if / elif / else)</h4>
-<p>조건에 따라 다른 코드를 실행합니다. 파이썬은 <b>들여쓰기(보통 공백 4칸)로 블록을 구분</b>한다는 점이 특징입니다. 한 줄로 값을 정할 땐 <b>삼항 연산자</b> <code>A if 조건 else B</code>가 편리하며, 전처리에서 라벨을 만들 때 자주 씁니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>grade = &quot;A&quot; if score &gt;= 90 else &quot;B&quot; if score &gt;= 80 else &quot;F&quot;
-status = &quot;성인&quot; if age &gt;= 19 else &quot;미성년&quot;</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>2-3. 반복문 (for / while)</h4>
-<p>반복 작업의 핵심입니다. <code>range(n)</code>은 0부터 n-1까지, <code>enumerate</code>는 인덱스와 값을 함께, <code>zip</code>은 여러 리스트를 짝지어 돌립니다. 이 셋은 실무에서 거의 매일 쓰는 도구입니다. <code>while</code>은 조건이 참인 동안 계속 반복합니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>for idx, fruit in enumerate([&quot;사과&quot;, &quot;바나나&quot;]):   # 0 사과 / 1 바나나
-    ...
-for name, age in zip(names, ages):                # 두 리스트를 짝지어
-    ...</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>2-4. 함수 (def)</h4>
-<p>반복되는 작업을 이름 붙여 묶고 재사용합니다. <b>기본값 인자</b>(<code>greeting="안녕"</code>)로 선택적 입력을 만들고, <code>return a, b</code>로 여러 값을 튜플로 돌려줄 수 있습니다. 개수가 정해지지 않은 입력은 <code><i>args</code>(위치 인자를 튜플로), <code></i>*kwargs</code>(키워드 인자를 딕셔너리로)로 받습니다. 6차시에서 정제 과정을 <code>def clean_dataset(df): ...</code>로 묶었던 것이 좋은 예입니다.</p>
-<h4>2-5. 클래스 (class)</h4>
-<p><b>데이터(속성)와 기능(메서드)을 하나로 묶는</b> 틀입니다. <code>__init__</code>은 객체를 만들 때 자동 실행되는 생성자로, <code>self</code>를 통해 속성을 저장합니다. 데이터 분석 입문 단계에서 클래스를 직접 많이 만들지는 않지만, 사이킷런의 <code>LogisticRegression()</code>, 판다스의 <code>DataFrame()</code>처럼 <b>우리가 쓰는 도구가 전부 클래스</b>이므로 개념은 알아둬야 합니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>class Customer:
-    def __init__(self, name, purchase):
-        self.name = name
-        self.purchase = purchase
-    def is_vip(self):
-        return self.purchase &gt;= 1_000_000</code></pre><button class="copybtn" type="button">복사</button></div>
-<h3>파트 3 · 판다스(pandas)</h3>
-<p>표 데이터를 다루는 핵심 라이브러리입니다. <b>DataFrame</b>은 표 전체(2차원), <b>Series</b>는 열 하나(1차원)입니다. 딕셔너리로 손쉽게 DataFrame을 만들 수 있습니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>df = pd.DataFrame({&quot;이름&quot;: [...], &quot;나이&quot;: [...], &quot;구매액&quot;: [...]})</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>첫인상 파악</h4>
-<p><code>df.shape</code>(행·열 크기), <code>df.dtypes</code>(자료형), <code>df.describe()</code>(요약 통계), <code>df.info()</code>(결측·타입 한눈에)로 데이터의 윤곽을 잡습니다. 2차시에서 배운 진단 도구들이 여기 있습니다.</p>
-<h4>선택 — 열 · 행 · 조건</h4>
-<p>열은 <code>df["컬럼"]</code>(1개) 또는 <code>df[["A","B"]]</code>(여러 개)로, 행은 위치 기반 <code>iloc</code>와 라벨 기반 <code>loc</code>로 고릅니다. 가장 많이 쓰는 것은 <b>불리언 인덱싱</b>입니다 — 조건을 주면 True/False가 나오고, 그것으로 행을 필터합니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>df[df[&quot;구매액&quot;] &gt;= 800_000]                       # 조건 필터
-df[(df[&quot;지역&quot;] == &quot;서울&quot;) &amp; (df[&quot;재구매&quot;] == 1)]   # 여러 조건은 &amp;, | 로</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>집계 — groupby</h4>
-<p>"지역별 평균 구매액", "연령대별 재구매율" 같은 <b>집단 통계</b>의 핵심입니다. <code>groupby(기준).agg(...)</code>로 묶어 계산하고, <code>value_counts()</code>로 범주 빈도를 셉니다. 이 집계는 4차시의 분석뿐 아니라 가명정보의 <b>summary 데이터화</b>에도 그대로 쓰입니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>df.groupby(&quot;지역&quot;).agg(인원=(&quot;이름&quot;,&quot;count&quot;),
-                       평균구매액=(&quot;구매액&quot;,&quot;mean&quot;)).reset_index()</code></pre><button class="copybtn" type="button">복사</button></div>
-<h3>파트 4 · 람다 &amp; 전처리에 자주 쓰는 구문</h3>
-<p>실무 전처리 코드의 대부분이 이 파트에 모여 있습니다.</p>
-<h4>4-1. 람다(lambda)</h4>
-<p><code>lambda x: x <b> 2</code>처럼 </b>이름 없는 한 줄 함수**입니다. <code>def</code>를 쓸 만큼 크지 않은 짧은 로직에 쓰며, 정렬 기준(<code>sorted(..., key=lambda p: p[1])</code>)이나 판다스 <code>apply</code>와 함께 씁니다.</p>
-<h4>4-2. map / filter</h4>
-<p><code>map</code>은 각 원소를 변환하고, <code>filter</code>는 조건에 맞는 것만 걸러냅니다. 다만 파이썬에서는 아래의 컴프리헨션을 더 자주 씁니다.</p>
-<h4>4-3. 컴프리헨션 (comprehension)</h4>
-<p>리스트·딕셔너리를 <b>한 줄로</b> 만드는 파이썬다운 문법입니다. <code>[x**2 for x in range(5)]</code>처럼 반복+변환을, <code>[x for x in data if 조건]</code>처럼 필터까지 한 번에 표현합니다. 전처리에서 매핑 딕셔너리를 만들거나 값을 일괄 변환할 때 매우 유용합니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>squares = [x**2 for x in range(1, 6)]
-evens   = [x for x in range(10) if x % 2 == 0]</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>4-4. 판다스 apply / map</h4>
-<p>전처리의 주력 도구입니다. <code>Series.map({...})</code>는 값을 딕셔너리로 치환하고(표기 통일·인코딩), <code>Series.apply(lambda x: ...)</code>는 각 값에 함수를 적용합니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>df[&quot;성별코드&quot;] = df[&quot;성별&quot;].map({&quot;남&quot;: 0, &quot;여&quot;: 1})
-df[&quot;등급&quot;]     = df[&quot;구매액&quot;].apply(lambda x: &quot;VIP&quot; if x &gt;= 1_000_000 else &quot;일반&quot;)</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>4-5. 문자열 처리 (.str)</h4>
-<p><code>"230,310원"</code> 같은 지저분한 텍스트를 숫자로 바꾸는 전처리의 단골입니다. <code>Series.str.replace()</code>, <code>.strip()</code>(공백 제거), <code>.upper()</code>(대문자), <code>.contains()</code>(포함 검사) 등을 연결해 씁니다. 7차시의 금액·지역·전화번호 정제가 전부 이 도구로 이뤄졌습니다.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>s.str.replace(&quot;,&quot;, &quot;&quot;).str.replace(&quot;원&quot;, &quot;&quot;)   #  pd.to_numeric 로 숫자화</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>4-6. 결측·타입·조건 처리</h4>
-<p>전처리의 마무리 도구들입니다. <code>isna()</code>로 결측을 확인하고, <code>fillna()</code>로 채우거나 <code>dropna()</code>로 제거합니다. <code>astype()</code>으로 타입을 바꾸고, <code>np.where(조건, 참값, 거짓값)</code>으로 조건부 컬럼을 만듭니다. 범위 밖 이상치는 <code>df.loc[조건, 컬럼] = np.nan</code>으로 처리합니다.</p>
-<h4>4-7. 전처리 필수 함수 요약</h4>
-<div class="tbl"><table><tr><th>함수</th><th>용도</th></tr><tr><td><code>pd.to_numeric(s, errors="coerce")</code></td><td>숫자화(오류는 NaN)</td></tr><tr><td><code>pd.to_datetime(s, errors="coerce")</code></td><td>날짜화</td></tr><tr><td><code>s.astype(int)</code></td><td>타입 변환</td></tr><tr><td><code>s.map({...})</code> / <code>s.replace({...})</code></td><td>값 치환·표기 통일</td></tr><tr><td><code>s.apply(lambda x: ...)</code></td><td>각 값에 함수 적용</td></tr><tr><td><code>df.fillna(...)</code> / <code>df.dropna()</code></td><td>결측 채우기 / 제거</td></tr><tr><td><code>df.drop_duplicates()</code></td><td>중복 제거</td></tr><tr><td><code>pd.cut(s, bins, labels=...)</code></td><td>구간 범주화(연령대 등)</td></tr><tr><td><code>df.groupby(...).agg(...)</code></td><td>집단 통계</td></tr><tr><td><code>s.value_counts()</code></td><td>범주 빈도</td></tr><tr><td><code>s.str.replace/strip/contains</code></td><td>문자열 처리</td></tr></table></div>
-<h3>마무리 — 4줄 요약</h3>
-<ol><li><b>자료구조</b> — list(순차) · dict(매핑) · set(중복제거) · tuple(불변)을 상황에 맞게 고른다.</li><li><b>문법</b> — 조건문·반복문·함수·클래스로 로직을 구성한다. <code>enumerate</code>·<code>zip</code>·f-string은 필수 습관.</li><li><b>판다스</b> — DataFrame/Series, 불리언 인덱싱, <code>groupby().agg()</code>가 분석의 뼈대다.</li><li><b>전처리 구문</b> — <code>lambda</code>+<code>apply</code>/<code>map</code>, 컴프리헨션, <code>.str</code>, <code>to_numeric</code>, <code>fillna</code>가 정제 코드의 90%다.</li></ol>
-<blockquote><p>이 기초 위에서 Day 1의 전처리·통계 차시가 훨씬 수월해집니다. 막히면 실습 노트북으로 돌아와 셀을 직접 실행하며 복습하세요.</p></blockquote></section><section class="card" id="stage10"><h2>Stage 10 · 정리 교안</h2><h3>개요</h3>
-<h2>8차시 — 정리 교안</h2>
-<h4>— "지저분한 데이터에서 신뢰할 수 있는 결론까지", 하루의 여정을 한 장으로</h4>
-<blockquote><p><b>과정</b> 데이터 사이언티스트 핵심 역량 — 실무 합성데이터로 배우는 통계·머신러닝 분석 실전</p></blockquote>
-<p><b>위치</b> Day 1 · 8차시 (정리·평가) · <b>소요</b> 60분 · <b>형태</b> 리뷰 강의 + 25문항 평가 <b>핵심 메시지</b> "1~5차시는 따로 배운 다섯 개의 기술이 아니다. <b>진단  정제  변환  추론</b>이라는 하나의 흐름이다. 오늘은 그 흐름을 다시 꿰고, 어디서 무엇을 왜 했는지 스스로 설명할 수 있는지 점검한다."</p>
-<blockquote></blockquote>
-<h3>0. 오늘의 목표</h3>
-<ol><li>1~5차시를 <b>하나의 파이프라인</b>으로 다시 연결한다.</li><li>각 차시의 <b>핵심 개념·도구·판단 기준</b>을 한 문장으로 말할 수 있다.</li><li><b>자주 하는 실수</b>를 총정리하고, <b>핵심 코드 치트시트</b>를 손에 쥔다.</li><li><b>25문항 평가</b>로 스스로 얼마나 이해했는지 확인한다.</li></ol>
-<h3>1. 전체 여정 — 다섯 차시를 하나의 흐름으로</h3>
-<div class="codebox"><pre><code>[1차시]              [2차시]           [3차시]            [4차시]           [5차시]
-왜 전처리인가       코드로 진단       숫자로 이상치     눈으로 확인      표본으로 추론
-(에러로 체감)        (info·isna)       (통계·IQR)         (시각화)          (SE·CLT·CI)
-     │                   │                 │                  │                 │
-  &quot;안 돼!&quot;           &quot;여기 하자&quot;       &quot;여기까지 정상&quot;     &quot;이렇게 생김&quot;     &quot;이만큼 믿는다&quot;</code></pre><button class="copybtn" type="button">복사</button></div>
-<p>한 문장으로 요약하면: <b>하자 데이터를 그대로 넣으면 터진다는 걸 몸으로 느끼고(1)  무엇이 문제인지 코드로 진단하고(2)  정상과 이상의 경계를 숫자로 긋고(3)  그림으로 확인하고(4)  일부 표본으로 전체를 신뢰도 있게 추정하는(5)</b> 여정입니다.</p>
-<p>이는 데이터 사이언티스트 4대 핵심역량 — <b>파악  정제  변환  완성</b> — 중 앞의 '파악'과 '이해'에 해당하며, 6·7차시(정제 실습)와 2일차(추론·모델링)의 토대가 됩니다.</p>
-<h3>2. 차시별 핵심 요약</h3>
-<h4>1차시 · 왜 전처리인가 — 에러로 체감하기</h4>
-<p>하자 데이터를 로지스틱 회귀에 그대로 넣으면 <b>세 번 터집니다.</b></p>
-<div class="tbl"><table><tr><th>에러</th><th>진짜 원인</th></tr><tr><td><code>could not convert string to float: '남'</code></td><td>범주형(글자) 데이터</td></tr><tr><td><code>Input X contains NaN</code></td><td>결측치</td></tr><tr><td><code>could not convert string to float: '230,310원'</code></td><td>자료형이 글자(object)</td></tr></table></div>
-<ul><li><b>핵심:</b> 모델은 <b>숫자만</b> 먹는다. 데이터 사이언티스트 시간의 <b>70~80%는 모델링이 아니라 데이터 정리</b>에 들어간다.</li><li><b>트레이스백 읽는 법:</b> 빨간 덩어리는 <b>맨 아랫줄부터</b>. <code>에러종류: 설명</code> — 그 설명이 해결의 실마리.</li></ul>
-<h4>2차시 · 판다스 기초 + 데이터 첫 진단</h4>
-<p>눈으로 본 이상함을 <b>코드로 된 증거</b>로 바꾼다. 진단 도구 4종:</p>
-<div class="tbl"><table><tr><th>도구</th><th>찾는 것</th></tr><tr><td><code>df.info()</code></td><td>결측(Non-Null) + 자료형(Dtype) 한 번에</td></tr><tr><td><code>df.isna().sum()</code></td><td>컬럼별 결측 개수</td></tr><tr><td><code>df.duplicated().sum()</code></td><td>중복 행</td></tr><tr><td><code>df["c"].value_counts()</code></td><td>범주 표기 불일치(남/F, 서울/SEOUL)</td></tr></table></div>
-<ul><li><b>핵심:</b> 새 데이터를 받으면 무조건 <code>info()</code>  <code>describe()</code>  <code>value_counts()</code> 순서로 진단. <b>하자가 없는 컬럼을 확인하는 것도 진단.</b></li></ul>
-<h4>3차시 · 기술통계  이상치 탐지 (IQR)</h4>
-<p>'정상은 어디까지인가'를 <b>공식</b>으로 긋는다.</p>
-<ul><li><b>평균 vs 중앙값:</b> 평균은 이상치에 흔들리고(999 8개가 4353), 중앙값·사분위수는 버틴다.</li><li><b>표준편차 폭발:</b> 편차를 <b>제곱</b>하므로 이상치 하나가 정상값 수천 개에 맞먹는다.</li><li><b>IQR 규칙:</b> 정상 범위 = <code>[Q1 − 1.5·IQR, Q3 + 1.5·IQR]</code>, IQR = Q3 − Q1.</li><li><b>결정적 반전:</b> IQR은 이상치 <b>후보</b>를 알려줄 뿐. 나이 999는 오류라 제거하지만, 체류시간 60분·매출 90만원은 <b>진짜 VIP라 보존</b>한다. <b>판단은 사람의 몫.</b></li><li><b>(심화) 분위 프로파일:</b> min·q01·…·q99·max 16분위로 보면 센티넬(±999999)·zero-inflated·검열·로그필요 등 <b>9가지 구조의 지문</b>이 드러난다.</li></ul>
-<h4>4차시 · 분포 시각화</h4>
-<p>숫자로 안 것을 <b>눈으로</b> 확인한다. 그래프는 <b>변수 개수 × 종류 × 질문</b>으로 고른다.</p>
-<div class="tbl"><table><tr><th>상황</th><th>그래프</th></tr><tr><td>숫자 1개</td><td>히스토그램·박스플롯·바이올린·ECDF</td></tr><tr><td>범주 1개</td><td>빈도 막대</td></tr><tr><td>숫자숫자</td><td>산점도(겹치면 hexbin)</td></tr><tr><td>범주숫자</td><td>그룹 박스/바이올린</td></tr><tr><td>여러 변수</td><td>상관 히트맵·pairplot</td></tr></table></div>
-<ul><li><b>핵심:</b> 히스토그램=모양(치우침), 박스플롯=사분위·이상치, 산점도=관계, 히트맵=여러 변수 관계.</li><li><b>주의:</b> 상관계수는 <b>직선 관계만</b> 재고 <b>인과가 아니다.</b> 우편향 데이터는 <b>로그</b>로 펴서 본다.</li></ul>
-<h4>5차시 · 표본설계 · 추정 · 실무 샘플링</h4>
-<p>일부(표본)로 전체(모집단)를 추정한다.</p>
-<ul><li><b>편향:</b> 표본이 모집단을 대표 못 하면 결론이 체계적으로 틀린다. <b>크기로는 못 고친다</b>(무작위성=정확도, 크기=정밀도).</li><li><b>표준오차 SE = σ/√n:</b> 표본 4배  SE 절반(√n 수확체감).</li><li><b>신뢰구간:</b> <code>x̄ ± 1.96·SE</code>. "같은 방식 반복 시 95%가 참값 포함"(확률은 절차에 붙는다).</li><li><b>표본크기 결정:</b> 원하는 오차범위에서 거꾸로 계산(여론조사 ~1,000명·±3%p).</li><li><b>CLT:</b> 모집단이 치우쳐도 <b>표본평균 분포는 정규</b>  모든 추론(신뢰구간·검정·A/B)의 토대.</li><li><b>(실무) 부트스트랩·층화 split·불균형 샘플링:</b> 공식 없는 CI, 대표성 있는 train/test 분할, 소수 클래스 균형.</li></ul>
-<h3>3. 통합 개념맵 — 하자에서 결론까지</h3>
-<div class="codebox"><pre><code>지저분한 데이터
-   │  ① 진단  (2차시: info·isna·duplicated·value_counts / 3차시 심화: 분위 프로파일)
-   ▼
-&#x27;하자 지도&#x27;  ── 결측 · 이상치 · 자료형 · 표기불일치 · 중복 · 특이구조
-   │  ② 이해  (3차시: 통계·IQR로 정상/이상 경계 / 4차시: 시각화로 모양 확인)
-   ▼
-&#x27;무엇을 어떻게 고칠지 결정&#x27;  ── 오류는 제거, 진짜값은 보존, 치우침은 로그
-   │  ③ 정제·변환  (5~7차시에서 실행)
-   ▼
-분석 가능한 깨끗한 데이터
-   │  ④ 추론  (5차시: 표본·SE·신뢰구간·CLT)
-   ▼
-신뢰할 수 있는 결론 (± 오차)  2일차 가설검정·A/B·모델링</code></pre><button class="copybtn" type="button">복사</button></div>
-<p><b>관통하는 3원칙:</b></p>
-<ol><li><b>진단 없이 정제 없다.</b> 무엇이 문제인지 먼저 코드로 확인한다.</li><li><b>같은 '이상한 값'도 구조가 다르면 처리가 다르다.</b> 센티넬은 제거, zero-inflated의 0은 보존, 검열은 지표화.</li><li><b>추정에는 항상 불확실성이 따른다.</b> 점추정이 아니라 신뢰구간으로 말한다.</li></ol>
-<h3>4. 자주 하는 실수 총정리</h3>
-<div class="tbl"><table><tr><th>차시</th><th>실수</th><th>바로잡기</th></tr><tr><td>1</td><td>에러를 겁내고 안 읽음</td><td>맨 아랫줄부터 읽으면 원인이 보인다</td></tr><tr><td>2</td><td><code>describe()</code>만 보고 "이상 없음" 판단</td><td>범주형은 <code>value_counts()</code>, 결측은 <code>isna()</code>로 별도 확인</td></tr><tr><td>3</td><td>이상치를 무조건 삭제</td><td>오류인지 진짜 극단값(VIP)인지 판단 먼저</td></tr><tr><td>3</td><td>이상치 있는데 평균·표준편차 신뢰</td><td>중앙값·IQR 등 이상치에 강한 통계 사용</td></tr><tr><td>4</td><td>히스토그램 bins 하나로 판단</td><td>20·40·80 바꿔보고, 우편향은 로그로</td></tr><tr><td>4</td><td>상관계수만 믿음</td><td>곡선 관계·가짜 상관은 산점도로 교차 확인, 상관≠인과</td></tr><tr><td>5</td><td>편향을 표본 크기로 해결하려 함</td><td>편향은 무작위 설계로만 잡힌다</td></tr><tr><td>5</td><td>점추정만 보고</td><td>항상 신뢰구간(범위)과 함께 보고</td></tr><tr><td>5</td><td>신뢰구간을 "참값이 있을 확률"로 오해</td><td>확률은 값이 아니라 절차에 붙는다</td></tr><tr><td>5</td><td>split에 <code>stratify</code> 미사용 / 리샘플링을 test에도</td><td><code>stratify=y</code>, 리샘플링은 train에만</td></tr></table></div>
-<h3>5. 핵심 코드 치트시트 (1~5차시 총정리)</h3>
-<div class="codebox"><span class="lang">python</span><pre><code>import pandas as pd, numpy as np
-from scipy import stats
-
-# ── 진단 (2차시) ──
-df.shape; df.info(); df.describe()
-df.isna().sum()                     # 결측
-df.duplicated().sum()               # 중복
-df[&quot;c&quot;].value_counts()              # 표기 불일치
-
-# ── 기술통계·이상치 (3차시) ──
-df[&quot;c&quot;].median()                    # 이상치에 강한 대푯값
-q1, q3 = df[&quot;c&quot;].quantile([.25, .75]); iqr = q3 - q1
-상한, 하한 = q3 + 1.5*iqr, q1 - 1.5*iqr
-이상치 = df[(df[&quot;c&quot;] &gt; 상한) | (df[&quot;c&quot;] &lt; 하한)]
-# (심화) 분위 프로파일
-df.select_dtypes(&quot;number&quot;).quantile([0,.01,.05,.25,.5,.75,.95,.99,1]).T
-
-# ── 시각화 (4차시) ──
-df[&quot;c&quot;].hist(bins=40)               # 히스토그램
-df.boxplot(column=&quot;c&quot;)              # 박스플롯
-df.plot.scatter(x=&quot;A&quot;, y=&quot;B&quot;, alpha=.2)   # 산점도
-import seaborn as sns; sns.heatmap(df.corr(numeric_only=True), annot=True, cmap=&quot;RdBu_r&quot;, vmin=-1, vmax=1)
-np.log1p(df[&quot;c&quot;])                   # 우편향  로그
-
-# ── 표본·추정 (5차시) ──
-df.sample(n, random_state=42)       # 무작위 표본
-se = s.std(ddof=1)/np.sqrt(len(s))  # 표준오차
-ci = stats.t.interval(0.95, len(s)-1, loc=s.mean(), scale=se)   # 신뢰구간
-n = (1.96*sigma/E)**2               # 표본크기 결정
-boot = [np.random.choice(s, len(s), replace=True).mean() for _ in range(5000)]  # 부트스트랩
-from sklearn.model_selection import train_test_split
-train, test = train_test_split(df, test_size=.2, stratify=df[&quot;y&quot;], random_state=42)</code></pre><button class="copybtn" type="button">복사</button></div>
-<h3>6. 자가 점검 — 이 질문에 답할 수 있는가?</h3>
-<ul><li class="task"><label><input type="checkbox"> <span>하자 데이터를 모델에 넣으면 나는 <b>에러 3종</b>과 각 원인을 말할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span><code>info()</code>·<code>isna()</code>·<code>duplicated()</code>·<code>value_counts()</code>가 각각 무엇을 진단하는지 안다.</span></label></li><li class="task"><label><input type="checkbox"> <span>평균과 중앙값 중 이상치에 강한 것과 그 이유를 설명할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span>IQR 규칙으로 이상치 경계를 계산하고, <b>삭제할지 판단</b>할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span>히스토그램·박스플롯·산점도·히트맵이 각각 무엇을 보는지 안다.</span></label></li><li class="task"><label><input type="checkbox"> <span>우편향 데이터를 왜·어떻게 로그 변환하는지 안다.</span></label></li><li class="task"><label><input type="checkbox"> <span>표본 편향이 크기로 안 줄어드는 이유를 설명할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span>SE = σ/√n, 신뢰구간의 올바른 해석, CLT의 의미를 말할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span>표본크기를 오차범위에서 거꾸로 계산할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span>(심화) 분위 프로파일로 9가지 구조를 판별하고, 부트스트랩·stratify split을 쓸 수 있다.</span></label></li></ul>
-<h3>7. 평가 안내 — 25문항 4지선다</h3>
-<p>오늘의 이해도를 <b>25문항 객관식</b>으로 점검합니다(차시별 5문항). 함께 제공되는 <b>Google Apps Script(<code>Day1_정리평가_25문항.gs</code>)</b> 를 실행하면 채점 기능이 있는 Google Form 퀴즈가 자동 생성됩니다.</p>
-<ul><li>실행 방법: <a href="https://script.google.com/">script.google.com</a>  새 프로젝트  <code>.gs</code> 내용 붙여넣기  <code>createQuizForm</code> 실행  로그에 뜬 폼 URL 열기.</li><li>각 문항 4점, 총 100점. 정답·오답 피드백이 포함되어 있습니다.</li></ul>
-<blockquote><p><b>강사 메시지:</b> "정답을 맞히는 것보다, <b>왜 그 답인지</b>를 설명할 수 있는지가 중요합니다. 틀린 문항은 해당 차시로 돌아가 복습하세요."</p></blockquote>
-<h3>마무리 — Day 1 한 줄 결론</h3>
-<blockquote><p><b>"쓸 수 없는 데이터를, 신뢰할 수 있는 결론으로."</b></p></blockquote>
-<p>진단으로 문제를 찾고, 통계와 그림으로 정상과 이상을 가르고, 표본으로 전체를 추정한다 — 이 다섯 걸음이 모든 데이터 분석의 출발점이다.</p>
-<blockquote></blockquote>
-<p><b>다음 여정:</b> 6·7차시에서 이 진단을 바탕으로 <b>직접 정제</b>하고, 2일차에는 오늘의 표본·CLT 위에서 <b>가설검정·A/B 테스트·모델링</b>으로 나아간다.</p></section><section class="card" id="stage2"><h2>Stage 2 · 데이터 사이언티스트 핵심역량이란 무엇인가</h2><h3>개요</h3>
+<section class="card" id="c1"><h2>개요</h2><p>기초 파이썬부터 판다스 진단, 기술통계, 시각화, 샘플링, 종합 정제 실습까지 — 통계적 근거로 데이터를 정제하는 감각을 익힙니다.</p></section><section class="card" id="c2"><h2>구성</h2><ul><li>Stage 1 — 데이터 사이언티스트 핵심역량이란 무엇인가</li><li>Stage 2 — 판다스 기초 + 데이터 첫 진단</li><li>Stage 3 — 기술통계로 데이터 파악 → 이상치 탐지</li><li>Stage 4 — 분위 프로파일로 변수 구조 읽기 (심화)</li><li>Stage 5 — 분포 시각화: 데이터를 눈으로 읽는 법</li><li>Stage 6 — 표본설계 · 추정 · 실무 샘플링</li><li>Stage 7 — [같이 실습] 데이터셋 정제하기</li><li>Stage 8 — [자율 실습] 지저분한 데이터를 분석 가능한 데이터로</li><li>Stage 9 — 정리 교안</li></ul></section><section class="card" id="stage1"><h2>Stage 1 · 데이터 사이언티스트 핵심역량이란 무엇인가</h2><h3>개요</h3>
 <h2>1차시 · 데이터 사이언티스트 핵심역량이란 무엇인가</h2>
 <h4>— "왜 전처리인가"를 직접 터지는 에러로 체험하기</h4>
 <blockquote><p><b>본 차시는 8시간(Day 1) 과정의 문을 여는 시간입니다.</b></p></blockquote>
@@ -577,7 +393,7 @@ LogisticRegression().fit(X, y)</code></pre><button class="copybtn" type="button"
 <p><b>Q. 그냥 처음부터 깨끗한 데이터를 쓰면 안 되나요?</b> A. 현실에는 깨끗한 데이터가 거의 없습니다. 회사에서 받는 데이터, 웹에서 수집한 데이터, 설문 응답 데이터 — 대부분 하자투성이입니다. 오히려 "깨끗한 데이터"를 만드는 것이 우리 일입니다.</p>
 <p><b>Q. 결측치를 그냥 0으로 채우면 안 되나요?</b> A. 좋은 질문입니다. 나이를 0으로 채우면 "0살 고객"이 생겨서 평균이 왜곡됩니다. 결측치를 어떻게 채우는지가 중요한 기술이고, 5차시에서 제대로 배웁니다.</p>
 <p><b>Q. 로지스틱 회귀가 뭔가요?</b> A. 오늘은 몰라도 됩니다. "데이터를 넣으면 0/1을 예측하는 기본 모델" 정도로만 이해하세요. 우리 과정의 초점은 모델이 아니라 <b>데이터를 준비하는 과정</b>입니다.</p>
-<p><b>Q. 왜 하필 재구매 예측인가요?</b> A. 이커머스에서 가장 현실적이고 돈이 되는 문제이기 때문입니다. "이 고객이 다시 살까?"를 알면 마케팅 비용을 효율적으로 쓸 수 있습니다.</p></section><section class="card" id="stage3"><h2>Stage 3 · 판다스 기초 + 데이터 첫 진단</h2><h3>개요</h3>
+<p><b>Q. 왜 하필 재구매 예측인가요?</b> A. 이커머스에서 가장 현실적이고 돈이 되는 문제이기 때문입니다. "이 고객이 다시 살까?"를 알면 마케팅 비용을 효율적으로 쓸 수 있습니다.</p></section><section class="card" id="stage2"><h2>Stage 2 · 판다스 기초 + 데이터 첫 진단</h2><h3>개요</h3>
 <h2>2차시 · 판다스 기초 + 데이터 첫 진단</h2>
 <h4>— 눈으로 본 이상함을, 코드로 정확히 잡아내기</h4>
 <blockquote><p><b>1차시에서는</b> 하자 데이터를 모델에 넣어 “분석이 안되는 "을 봤고, 표를 눈으로 훑으며 이상한 값들을 어렴풋이 느꼈습니다.</p></blockquote>
@@ -837,7 +653,7 @@ df[&#x27;col&#x27;]                # 컬럼 1개 (Series)
 df[[&#x27;A&#x27;, &#x27;B&#x27;]]           # 컬럼 여러 개 (DataFrame)
 df.iloc[0]               # 위치로 행 선택
 df.loc[0, &#x27;col&#x27;]         # 라벨로 값 선택
-df[df[&#x27;col&#x27;] &gt; 100]      # 조건으로 행 필터 </code></pre><button class="copybtn" type="button">복사</button></div></section><section class="card" id="stage4"><h2>Stage 4 · 기술통계로 데이터 파악  이상치 탐지</h2><h3>개요</h3>
+df[df[&#x27;col&#x27;] &gt; 100]      # 조건으로 행 필터 </code></pre><button class="copybtn" type="button">복사</button></div></section><section class="card" id="stage3"><h2>Stage 3 · 기술통계로 데이터 파악  이상치 탐지</h2><h3>개요</h3>
 <h2>3차시 · 기술통계로 데이터 파악  이상치 탐지</h2>
 <h4>— "정상은 어디까지인가"를 숫자로 선 긋기</h4>
 <blockquote><p><b>2차시에서는</b> <code>describe()</code>로 나이의 <code>max</code>가 999인 걸 <b>눈치챘습니다.3차시에서는</b> 그 눈치를 <b>공식</b>으로 바꿉니다. 평균·중앙값·사분위수가 정확히 뭔지 배우고, <b>IQR 규칙</b>으로 "어디까지가 정상이고 어디부터가 이상치인지" 경계선을 수학적으로 긋습니다.</p></blockquote>
@@ -1039,7 +855,7 @@ iqr = q3 - q1
 상한 = q3 + 1.5 * iqr
 하한 = q1 - 1.5 * iqr
 이상치 = df[(df[&#x27;col&#x27;] &gt; 상한) | (df[&#x27;col&#x27;] &lt; 하한)]</code></pre><button class="copybtn" type="button">복사</button></div>
-<blockquote><p><b>기억할 것:</b> IQR은 이상치 <b>후보</b>를 찾아줄 뿐. 지울지 말지는 <b>"오류인가, 진짜 값인가"</b>를 판단해서 결정한다.</p></blockquote></section><section class="card" id="stage5"><h2>Stage 5 · 분위 프로파일로 변수 구조 읽기</h2><h3>개요</h3>
+<blockquote><p><b>기억할 것:</b> IQR은 이상치 <b>후보</b>를 찾아줄 뿐. 지울지 말지는 <b>"오류인가, 진짜 값인가"</b>를 판단해서 결정한다.</p></blockquote></section><section class="card" id="stage4"><h2>Stage 4 · 분위 프로파일로 변수 구조 읽기</h2><h3>개요</h3>
 <h2>3차시 심화 — 분위 프로파일로 변수 구조 읽기</h2>
 <h4>— 16개 분위수 하나로 데이터의 '지문'을 읽는다</h4>
 <blockquote><p><b>과정</b> 데이터 사이언티스트 핵심 역량 — 실무 합성데이터로 배우는 통계·머신러닝 분석 실전</p></blockquote>
@@ -1102,7 +918,7 @@ df[&quot;대출금액_log&quot;] = np.where(df[&quot;대출금액&quot;] &gt; 0,
 <div class="tbl"><table><tr><th>#</th><th>구조</th><th>프로파일 signature</th><th>처리 방법</th></tr><tr><td>1</td><td>센티넬 코드</td><td>min/max = ±999999</td><td>정상범위 밖  NaN</td></tr><tr><td>2</td><td>Zero-inflated</td><td>q00~q85=0, mean≫median</td><td>여부(0/1) + 금액(양수만 로그) 분리</td></tr><tr><td>3</td><td>정규분포</td><td>대칭·균등 간격</td><td>표준화(필요 시)</td></tr><tr><td>4</td><td>이진+오염</td><td>q99·max에 2,9 등</td><td>0/1 외 값  NaN/규칙</td></tr><tr><td>5</td><td>문자 숫자</td><td>프로파일에서 누락(object)</td><td>쉼표 제거  to_numeric</td></tr><tr><td>6</td><td>라운드 스파이크</td><td>분위가 10단위에 딱 떨어짐</td><td>구간/순서형으로</td></tr><tr><td>7</td><td>결측</td><td>n &lt; 전체 행수</td><td>중앙값/지표 대치</td></tr><tr><td>8</td><td>로그 필요</td><td>max/median 수백 배</td><td>log1p 변환(보고 시 역변환)</td></tr><tr><td>9</td><td>검열/천장</td><td>q85~max 동일값</td><td>상한도달 지표 보존</td></tr></table></div>
 <h3>마무리</h3>
 <ol><li><b>분위 프로파일(16분위 + mean + n)</b> 한 장이면 변수의 구조가 대부분 드러난다.</li><li>각 구조는 프로파일에 <b>고유한 지문</b>을 남긴다 — 양 끝은 센티넬·검열·이상치, 중간은 뭉침·치우침.</li><li><b>판별이 처리를 결정한다.</b> 같은 "이상해 보이는 값"도 센티넬이면 제거, zero-inflated의 0이면 보존, 검열이면 지표화 — 처리가 완전히 다르다.</li><li>도구는 3차시(사분위·IQR)의 확장일 뿐이지만, 관점은 훨씬 넓어진다. <b>새 데이터를 만나면 가장 먼저 분위 프로파일을 찍는 습관</b>을 들이자.</li></ol>
-<blockquote><p>함께 제공되는 실습 노트북(<code>Day1_3차시심화_실습_분위프로파일.ipynb</code>)에서 각 구조를 직접 판별·처리하며 익히세요.</p></blockquote></section><section class="card" id="stage6"><h2>Stage 6 · 분포 시각화: 데이터를 눈으로 읽는 법</h2><h3>개요</h3>
+<blockquote><p>함께 제공되는 실습 노트북(<code>Day1_3차시심화_실습_분위프로파일.ipynb</code>)에서 각 구조를 직접 판별·처리하며 익히세요.</p></blockquote></section><section class="card" id="stage5"><h2>Stage 5 · 분포 시각화: 데이터를 눈으로 읽는 법</h2><h3>개요</h3>
 <h2>4차시 — 분포 시각화: 데이터를 눈으로 읽는 법</h2>
 <h4>— "어떤 데이터를, 어떤 그래프로, 무엇을 보는가"</h4>
 <blockquote><p><b>과정</b> 데이터 사이언티스트 핵심 역량 — 실무 합성데이터로 배우는 통계·머신러닝 분석 실전</p></blockquote>
@@ -1231,7 +1047,7 @@ plt.tight_layout(); plt.show()</code></pre><button class="copybtn" type="button"
 <blockquote><p><b>읽는 법 4줄:</b> ①히스토그램에서 봉우리·꼬리 방향(치우침)을 본다. ②박스/바이올린에서 사분위와 이상치·모양을 본다. ③산점도·그룹박스에서 관계를 본다. ④히트맵에서 타깃과 관련 깊은 변수를 찾는다. <b>그리고 언제나 3차시 심화의 분위 프로파일과 짝지어 본다.</b></p></blockquote>
 <h3>마무리</h3>
 <ol><li>그래프 선택은 <b>변수 개수(1/2/다) × 종류(숫자/범주) × 질문</b>으로 결정된다.</li><li>한 숫자 변수는 <b>히스토그램 + 박스플롯</b>이 기본, 여기에 바이올린·ECDF를 더하면 모양·이상치·분위를 다 본다.</li><li>관계는 <b>산점도(숫자숫자)·그룹박스(범주숫자)·히트맵(여러 변수)</b> 으로 본다. 겹침·곡선·가짜 상관에 주의.</li><li>3차시 심화의 <b>9가지 구조는 그래프에서 고유한 모양</b>으로 드러난다 — 검열은 상한 뭉침, 라운드 스파이크는 빗살, 로그 필요는 왼쪽 뭉침.</li><li><b>분위 프로파일(숫자)과 시각화(그림)를 함께</b> 보는 습관이, 데이터를 빠르고 정확하게 읽는 지름길이다.</li></ol>
-<blockquote><p>함께 제공되는 실습 노트북에서 각 그래프를 직접 그리고 "무엇이 보이는지" 확인하세요.</p></blockquote></section><section class="card" id="stage7"><h2>Stage 7 · 표본설계 · 추정 · 실무 샘플링</h2><h3>개요</h3>
+<blockquote><p>함께 제공되는 실습 노트북에서 각 그래프를 직접 그리고 "무엇이 보이는지" 확인하세요.</p></blockquote></section><section class="card" id="stage6"><h2>Stage 6 · 표본설계 · 추정 · 실무 샘플링</h2><h3>개요</h3>
 <h2>5차시 교안 — 표본설계 · 추정 · 실무 샘플링</h2>
 <h4>— "일부로 전체를 말하는 법", 그리고 현업에서 매일 쓰는 도구들</h4>
 <blockquote><p><b>과정</b> 데이터 사이언티스트 핵심 역량 — 실무 합성데이터로 배우는 통계·머신러닝 분석 실전</p></blockquote>
@@ -1411,7 +1227,7 @@ under = pd.concat([major.sample(len(minor)), minor])
 over  = pd.concat([major, minor.sample(len(major), replace=True)])</code></pre><button class="copybtn" type="button">복사</button></div>
 <h3>마무리 — 5줄 요약</h3>
 <ol><li>우리는 늘 <b>표본으로 모수를 추정</b>한다. 모수는 고정, 표본평균은 흔들린다.</li><li><b>편향은 크기로 못 고친다</b> — 무작위성=정확도, 표본크기=정밀도.</li><li><b>신뢰구간</b>으로 "평균 ± 오차"를 보고하라. 확률은 값이 아니라 절차에 붙는다.</li><li><b>표본크기</b>는 원하는 오차범위에서 거꾸로 계산한다(√n 수확체감).</li><li><b>CLT</b>가 이 모든 추론의 토대이고, <b>부트스트랩·층화 split·불균형 샘플링</b>은 매일 쓰는 실무 도구다.  2일차 가설검정·A/B 테스트로 직결.</li></ol>
-<blockquote><p>함께 제공되는 실습 노트북에서 신뢰구간·표본크기·부트스트랩·split을 직접 계산하며 익히세요.</p></blockquote></section><section class="card" id="stage8"><h2>Stage 8 · [같이 실습] 데이터셋 정제하기</h2><h3>개요</h3>
+<blockquote><p>함께 제공되는 실습 노트북에서 신뢰구간·표본크기·부트스트랩·split을 직접 계산하며 익히세요.</p></blockquote></section><section class="card" id="stage7"><h2>Stage 7 · [같이 실습] 데이터셋 정제하기</h2><h3>개요</h3>
 <h2>6차시 교안 — [같이 실습] 데이터셋 정제하기</h2>
 <blockquote><p><b>과정</b> 데이터 사이언티스트 핵심 역량 — 실무 합성데이터로 배우는 통계·머신러닝 분석 실전</p></blockquote>
 <p><b>일차 / 차시</b> Day 1 · 6차시  ·  <b>소요</b> 60분  ·  <b>형태</b> 가이드 실습(강사 시연  학습자 따라하기·빈칸) <b>준비물</b> 1~5차시 노트북  ·  <b>입력</b> <code>ecommerce_customers.csv</code>  ·  <b>산출물</b> <code>ecommerce_customers_clean.csv</code><b>비고</b> v2 실습 차시 — 1~5차시에서 배운 정제 기법을 <b>모두 반영</b>해, 지저분한 원본을 <b>분석 가능한 깨끗한 데이터셋으로</b> 만드는 것이 오늘의 목표. <b>7차시 자율 실습</b>의 리허설.</p>
@@ -1540,7 +1356,7 @@ df[&quot;age_group&quot;] = pd.cut(df[&quot;age&quot;], [0,29,39,49,120],
                          labels=[&quot;20대이하&quot;,&quot;30대&quot;,&quot;40대&quot;,&quot;50대이상&quot;])
 
 df.to_csv(&quot;ecommerce_customers_clean.csv&quot;, index=False, encoding=&quot;utf-8-sig&quot;)</code></pre><button class="copybtn" type="button">복사</button></div>
-<p><i>이 실습의 모든 체크포인트는 <code>ecommerce_customers.csv</code>에서 실행·검증했으며, 산출물 <code>ecommerce_customers_clean.csv</code>(2,000행 × 17열)를 생성합니다.</i></p></section><section class="card" id="stage9"><h2>Stage 9 · 지저분한 데이터를 분석 가능한 데이터로 — 실습 지시서</h2><h3>개요</h3>
+<p><i>이 실습의 모든 체크포인트는 <code>ecommerce_customers.csv</code>에서 실행·검증했으며, 산출물 <code>ecommerce_customers_clean.csv</code>(2,000행 × 17열)를 생성합니다.</i></p></section><section class="card" id="stage8"><h2>Stage 8 · 지저분한 데이터를 분석 가능한 데이터로 — 실습 지시서</h2><h3>개요</h3>
 <h2>7차시 [자율 실습] 지저분한 데이터를 분석 가능한 데이터로 — 실습 지시서</h2>
 <blockquote><p><b>과정</b> 데이터 사이언티스트 핵심 역량 — 실무 합성데이터로 배우는 통계·머신러닝 분석 실전</p></blockquote>
 <p><b>일차 / 차시</b> Day 1 · 7차시  ·  <b>소요</b> 60분  ·  <b>형태</b> 자율 실습(개인/팀) <b>입력 데이터</b> <code>messy_customer_orders_raw.csv</code> (1,252행 × 12열)  ·  <b>산출물</b> <code>messy_orders_clean.csv</code> + 정제 리포트</p>
@@ -1573,7 +1389,103 @@ df.to_csv(&quot;ecommerce_customers_clean.csv&quot;, index=False, encoding=&quot
 <blockquote><p>이 표는 “정도”를 확인하는 용도입니다. 처리 기준(대치 여부, 이상치 경계 등)에 따라 숫자는 달라질 수 있으며, <b>근거가 타당하면 정답</b>입니다.</p></blockquote>
 <h3>제출</h3>
 <p>정제된 CSV + 노트북 + 리포트. <b>정답보다 ‘판단과 근거’</b>를 봅니다. 막힌 부분은 어떻게 접근했는지 함께 적어 주세요.</p>
-<p><i>이 실습의 기준 정답과 해설은 강사용 <b>정답 노트북</b>(<code>Day1_S7_자율실습_정답해설</code>)에 있습니다. 6차시 교안 <code>Day1_S6_v2_교안_데이터셋_정제하기.md</code>의 5단계 체크리스트가 그대로 무기가 됩니다.</i></p></section>
+<p><i>이 실습의 기준 정답과 해설은 강사용 <b>정답 노트북</b>(<code>Day1_S7_자율실습_정답해설</code>)에 있습니다. 6차시 교안 <code>Day1_S6_v2_교안_데이터셋_정제하기.md</code>의 5단계 체크리스트가 그대로 무기가 됩니다.</i></p></section><section class="card" id="stage9"><h2>Stage 9 · 정리 교안</h2><h3>개요</h3>
+<h2>8차시 — 정리 교안</h2>
+<h4>— "지저분한 데이터에서 신뢰할 수 있는 결론까지", 하루의 여정을 한 장으로</h4>
+<blockquote><p><b>과정</b> 데이터 사이언티스트 핵심 역량 — 실무 합성데이터로 배우는 통계·머신러닝 분석 실전</p></blockquote>
+<p><b>위치</b> Day 1 · 8차시 (정리·평가) · <b>소요</b> 60분 · <b>형태</b> 리뷰 강의 + 25문항 평가 <b>핵심 메시지</b> "1~5차시는 따로 배운 다섯 개의 기술이 아니다. <b>진단  정제  변환  추론</b>이라는 하나의 흐름이다. 오늘은 그 흐름을 다시 꿰고, 어디서 무엇을 왜 했는지 스스로 설명할 수 있는지 점검한다."</p>
+<blockquote></blockquote>
+<h3>0. 오늘의 목표</h3>
+<ol><li>1~5차시를 <b>하나의 파이프라인</b>으로 다시 연결한다.</li><li>각 차시의 <b>핵심 개념·도구·판단 기준</b>을 한 문장으로 말할 수 있다.</li><li><b>자주 하는 실수</b>를 총정리하고, <b>핵심 코드 치트시트</b>를 손에 쥔다.</li><li><b>25문항 평가</b>로 스스로 얼마나 이해했는지 확인한다.</li></ol>
+<h3>1. 전체 여정 — 다섯 차시를 하나의 흐름으로</h3>
+<div class="codebox"><pre><code>[1차시]              [2차시]           [3차시]            [4차시]           [5차시]
+왜 전처리인가       코드로 진단       숫자로 이상치     눈으로 확인      표본으로 추론
+(에러로 체감)        (info·isna)       (통계·IQR)         (시각화)          (SE·CLT·CI)
+     │                   │                 │                  │                 │
+  &quot;안 돼!&quot;           &quot;여기 하자&quot;       &quot;여기까지 정상&quot;     &quot;이렇게 생김&quot;     &quot;이만큼 믿는다&quot;</code></pre><button class="copybtn" type="button">복사</button></div>
+<p>한 문장으로 요약하면: <b>하자 데이터를 그대로 넣으면 터진다는 걸 몸으로 느끼고(1)  무엇이 문제인지 코드로 진단하고(2)  정상과 이상의 경계를 숫자로 긋고(3)  그림으로 확인하고(4)  일부 표본으로 전체를 신뢰도 있게 추정하는(5)</b> 여정입니다.</p>
+<p>이는 데이터 사이언티스트 4대 핵심역량 — <b>파악  정제  변환  완성</b> — 중 앞의 '파악'과 '이해'에 해당하며, 6·7차시(정제 실습)와 2일차(추론·모델링)의 토대가 됩니다.</p>
+<h3>2. 차시별 핵심 요약</h3>
+<h4>1차시 · 왜 전처리인가 — 에러로 체감하기</h4>
+<p>하자 데이터를 로지스틱 회귀에 그대로 넣으면 <b>세 번 터집니다.</b></p>
+<div class="tbl"><table><tr><th>에러</th><th>진짜 원인</th></tr><tr><td><code>could not convert string to float: '남'</code></td><td>범주형(글자) 데이터</td></tr><tr><td><code>Input X contains NaN</code></td><td>결측치</td></tr><tr><td><code>could not convert string to float: '230,310원'</code></td><td>자료형이 글자(object)</td></tr></table></div>
+<ul><li><b>핵심:</b> 모델은 <b>숫자만</b> 먹는다. 데이터 사이언티스트 시간의 <b>70~80%는 모델링이 아니라 데이터 정리</b>에 들어간다.</li><li><b>트레이스백 읽는 법:</b> 빨간 덩어리는 <b>맨 아랫줄부터</b>. <code>에러종류: 설명</code> — 그 설명이 해결의 실마리.</li></ul>
+<h4>2차시 · 판다스 기초 + 데이터 첫 진단</h4>
+<p>눈으로 본 이상함을 <b>코드로 된 증거</b>로 바꾼다. 진단 도구 4종:</p>
+<div class="tbl"><table><tr><th>도구</th><th>찾는 것</th></tr><tr><td><code>df.info()</code></td><td>결측(Non-Null) + 자료형(Dtype) 한 번에</td></tr><tr><td><code>df.isna().sum()</code></td><td>컬럼별 결측 개수</td></tr><tr><td><code>df.duplicated().sum()</code></td><td>중복 행</td></tr><tr><td><code>df["c"].value_counts()</code></td><td>범주 표기 불일치(남/F, 서울/SEOUL)</td></tr></table></div>
+<ul><li><b>핵심:</b> 새 데이터를 받으면 무조건 <code>info()</code>  <code>describe()</code>  <code>value_counts()</code> 순서로 진단. <b>하자가 없는 컬럼을 확인하는 것도 진단.</b></li></ul>
+<h4>3차시 · 기술통계  이상치 탐지 (IQR)</h4>
+<p>'정상은 어디까지인가'를 <b>공식</b>으로 긋는다.</p>
+<ul><li><b>평균 vs 중앙값:</b> 평균은 이상치에 흔들리고(999 8개가 4353), 중앙값·사분위수는 버틴다.</li><li><b>표준편차 폭발:</b> 편차를 <b>제곱</b>하므로 이상치 하나가 정상값 수천 개에 맞먹는다.</li><li><b>IQR 규칙:</b> 정상 범위 = <code>[Q1 − 1.5·IQR, Q3 + 1.5·IQR]</code>, IQR = Q3 − Q1.</li><li><b>결정적 반전:</b> IQR은 이상치 <b>후보</b>를 알려줄 뿐. 나이 999는 오류라 제거하지만, 체류시간 60분·매출 90만원은 <b>진짜 VIP라 보존</b>한다. <b>판단은 사람의 몫.</b></li><li><b>(심화) 분위 프로파일:</b> min·q01·…·q99·max 16분위로 보면 센티넬(±999999)·zero-inflated·검열·로그필요 등 <b>9가지 구조의 지문</b>이 드러난다.</li></ul>
+<h4>4차시 · 분포 시각화</h4>
+<p>숫자로 안 것을 <b>눈으로</b> 확인한다. 그래프는 <b>변수 개수 × 종류 × 질문</b>으로 고른다.</p>
+<div class="tbl"><table><tr><th>상황</th><th>그래프</th></tr><tr><td>숫자 1개</td><td>히스토그램·박스플롯·바이올린·ECDF</td></tr><tr><td>범주 1개</td><td>빈도 막대</td></tr><tr><td>숫자숫자</td><td>산점도(겹치면 hexbin)</td></tr><tr><td>범주숫자</td><td>그룹 박스/바이올린</td></tr><tr><td>여러 변수</td><td>상관 히트맵·pairplot</td></tr></table></div>
+<ul><li><b>핵심:</b> 히스토그램=모양(치우침), 박스플롯=사분위·이상치, 산점도=관계, 히트맵=여러 변수 관계.</li><li><b>주의:</b> 상관계수는 <b>직선 관계만</b> 재고 <b>인과가 아니다.</b> 우편향 데이터는 <b>로그</b>로 펴서 본다.</li></ul>
+<h4>5차시 · 표본설계 · 추정 · 실무 샘플링</h4>
+<p>일부(표본)로 전체(모집단)를 추정한다.</p>
+<ul><li><b>편향:</b> 표본이 모집단을 대표 못 하면 결론이 체계적으로 틀린다. <b>크기로는 못 고친다</b>(무작위성=정확도, 크기=정밀도).</li><li><b>표준오차 SE = σ/√n:</b> 표본 4배  SE 절반(√n 수확체감).</li><li><b>신뢰구간:</b> <code>x̄ ± 1.96·SE</code>. "같은 방식 반복 시 95%가 참값 포함"(확률은 절차에 붙는다).</li><li><b>표본크기 결정:</b> 원하는 오차범위에서 거꾸로 계산(여론조사 ~1,000명·±3%p).</li><li><b>CLT:</b> 모집단이 치우쳐도 <b>표본평균 분포는 정규</b>  모든 추론(신뢰구간·검정·A/B)의 토대.</li><li><b>(실무) 부트스트랩·층화 split·불균형 샘플링:</b> 공식 없는 CI, 대표성 있는 train/test 분할, 소수 클래스 균형.</li></ul>
+<h3>3. 통합 개념맵 — 하자에서 결론까지</h3>
+<div class="codebox"><pre><code>지저분한 데이터
+   │  ① 진단  (2차시: info·isna·duplicated·value_counts / 3차시 심화: 분위 프로파일)
+   ▼
+&#x27;하자 지도&#x27;  ── 결측 · 이상치 · 자료형 · 표기불일치 · 중복 · 특이구조
+   │  ② 이해  (3차시: 통계·IQR로 정상/이상 경계 / 4차시: 시각화로 모양 확인)
+   ▼
+&#x27;무엇을 어떻게 고칠지 결정&#x27;  ── 오류는 제거, 진짜값은 보존, 치우침은 로그
+   │  ③ 정제·변환  (5~7차시에서 실행)
+   ▼
+분석 가능한 깨끗한 데이터
+   │  ④ 추론  (5차시: 표본·SE·신뢰구간·CLT)
+   ▼
+신뢰할 수 있는 결론 (± 오차)  2일차 가설검정·A/B·모델링</code></pre><button class="copybtn" type="button">복사</button></div>
+<p><b>관통하는 3원칙:</b></p>
+<ol><li><b>진단 없이 정제 없다.</b> 무엇이 문제인지 먼저 코드로 확인한다.</li><li><b>같은 '이상한 값'도 구조가 다르면 처리가 다르다.</b> 센티넬은 제거, zero-inflated의 0은 보존, 검열은 지표화.</li><li><b>추정에는 항상 불확실성이 따른다.</b> 점추정이 아니라 신뢰구간으로 말한다.</li></ol>
+<h3>4. 자주 하는 실수 총정리</h3>
+<div class="tbl"><table><tr><th>차시</th><th>실수</th><th>바로잡기</th></tr><tr><td>1</td><td>에러를 겁내고 안 읽음</td><td>맨 아랫줄부터 읽으면 원인이 보인다</td></tr><tr><td>2</td><td><code>describe()</code>만 보고 "이상 없음" 판단</td><td>범주형은 <code>value_counts()</code>, 결측은 <code>isna()</code>로 별도 확인</td></tr><tr><td>3</td><td>이상치를 무조건 삭제</td><td>오류인지 진짜 극단값(VIP)인지 판단 먼저</td></tr><tr><td>3</td><td>이상치 있는데 평균·표준편차 신뢰</td><td>중앙값·IQR 등 이상치에 강한 통계 사용</td></tr><tr><td>4</td><td>히스토그램 bins 하나로 판단</td><td>20·40·80 바꿔보고, 우편향은 로그로</td></tr><tr><td>4</td><td>상관계수만 믿음</td><td>곡선 관계·가짜 상관은 산점도로 교차 확인, 상관≠인과</td></tr><tr><td>5</td><td>편향을 표본 크기로 해결하려 함</td><td>편향은 무작위 설계로만 잡힌다</td></tr><tr><td>5</td><td>점추정만 보고</td><td>항상 신뢰구간(범위)과 함께 보고</td></tr><tr><td>5</td><td>신뢰구간을 "참값이 있을 확률"로 오해</td><td>확률은 값이 아니라 절차에 붙는다</td></tr><tr><td>5</td><td>split에 <code>stratify</code> 미사용 / 리샘플링을 test에도</td><td><code>stratify=y</code>, 리샘플링은 train에만</td></tr></table></div>
+<h3>5. 핵심 코드 치트시트 (1~5차시 총정리)</h3>
+<div class="codebox"><span class="lang">python</span><pre><code>import pandas as pd, numpy as np
+from scipy import stats
+
+# ── 진단 (2차시) ──
+df.shape; df.info(); df.describe()
+df.isna().sum()                     # 결측
+df.duplicated().sum()               # 중복
+df[&quot;c&quot;].value_counts()              # 표기 불일치
+
+# ── 기술통계·이상치 (3차시) ──
+df[&quot;c&quot;].median()                    # 이상치에 강한 대푯값
+q1, q3 = df[&quot;c&quot;].quantile([.25, .75]); iqr = q3 - q1
+상한, 하한 = q3 + 1.5*iqr, q1 - 1.5*iqr
+이상치 = df[(df[&quot;c&quot;] &gt; 상한) | (df[&quot;c&quot;] &lt; 하한)]
+# (심화) 분위 프로파일
+df.select_dtypes(&quot;number&quot;).quantile([0,.01,.05,.25,.5,.75,.95,.99,1]).T
+
+# ── 시각화 (4차시) ──
+df[&quot;c&quot;].hist(bins=40)               # 히스토그램
+df.boxplot(column=&quot;c&quot;)              # 박스플롯
+df.plot.scatter(x=&quot;A&quot;, y=&quot;B&quot;, alpha=.2)   # 산점도
+import seaborn as sns; sns.heatmap(df.corr(numeric_only=True), annot=True, cmap=&quot;RdBu_r&quot;, vmin=-1, vmax=1)
+np.log1p(df[&quot;c&quot;])                   # 우편향  로그
+
+# ── 표본·추정 (5차시) ──
+df.sample(n, random_state=42)       # 무작위 표본
+se = s.std(ddof=1)/np.sqrt(len(s))  # 표준오차
+ci = stats.t.interval(0.95, len(s)-1, loc=s.mean(), scale=se)   # 신뢰구간
+n = (1.96*sigma/E)**2               # 표본크기 결정
+boot = [np.random.choice(s, len(s), replace=True).mean() for _ in range(5000)]  # 부트스트랩
+from sklearn.model_selection import train_test_split
+train, test = train_test_split(df, test_size=.2, stratify=df[&quot;y&quot;], random_state=42)</code></pre><button class="copybtn" type="button">복사</button></div>
+<h3>6. 자가 점검 — 이 질문에 답할 수 있는가?</h3>
+<ul><li class="task"><label><input type="checkbox"> <span>하자 데이터를 모델에 넣으면 나는 <b>에러 3종</b>과 각 원인을 말할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span><code>info()</code>·<code>isna()</code>·<code>duplicated()</code>·<code>value_counts()</code>가 각각 무엇을 진단하는지 안다.</span></label></li><li class="task"><label><input type="checkbox"> <span>평균과 중앙값 중 이상치에 강한 것과 그 이유를 설명할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span>IQR 규칙으로 이상치 경계를 계산하고, <b>삭제할지 판단</b>할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span>히스토그램·박스플롯·산점도·히트맵이 각각 무엇을 보는지 안다.</span></label></li><li class="task"><label><input type="checkbox"> <span>우편향 데이터를 왜·어떻게 로그 변환하는지 안다.</span></label></li><li class="task"><label><input type="checkbox"> <span>표본 편향이 크기로 안 줄어드는 이유를 설명할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span>SE = σ/√n, 신뢰구간의 올바른 해석, CLT의 의미를 말할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span>표본크기를 오차범위에서 거꾸로 계산할 수 있다.</span></label></li><li class="task"><label><input type="checkbox"> <span>(심화) 분위 프로파일로 9가지 구조를 판별하고, 부트스트랩·stratify split을 쓸 수 있다.</span></label></li></ul>
+<h3>7. 평가 안내 — 25문항 4지선다</h3>
+<p>오늘의 이해도를 <b>25문항 객관식</b>으로 점검합니다(차시별 5문항). 함께 제공되는 <b>Google Apps Script(<code>Day1_정리평가_25문항.gs</code>)</b> 를 실행하면 채점 기능이 있는 Google Form 퀴즈가 자동 생성됩니다.</p>
+<ul><li>실행 방법: <a href="https://script.google.com/">script.google.com</a>  새 프로젝트  <code>.gs</code> 내용 붙여넣기  <code>createQuizForm</code> 실행  로그에 뜬 폼 URL 열기.</li><li>각 문항 4점, 총 100점. 정답·오답 피드백이 포함되어 있습니다.</li></ul>
+<blockquote><p><b>강사 메시지:</b> "정답을 맞히는 것보다, <b>왜 그 답인지</b>를 설명할 수 있는지가 중요합니다. 틀린 문항은 해당 차시로 돌아가 복습하세요."</p></blockquote>
+<h3>마무리 — Day 1 한 줄 결론</h3>
+<blockquote><p><b>"쓸 수 없는 데이터를, 신뢰할 수 있는 결론으로."</b></p></blockquote>
+<p>진단으로 문제를 찾고, 통계와 그림으로 정상과 이상을 가르고, 표본으로 전체를 추정한다 — 이 다섯 걸음이 모든 데이터 분석의 출발점이다.</p>
+<blockquote></blockquote>
+<p><b>다음 여정:</b> 6·7차시에서 이 진단을 바탕으로 <b>직접 정제</b>하고, 2일차에는 오늘의 표본·CLT 위에서 <b>가설검정·A/B 테스트·모델링</b>으로 나아간다.</p></section>
 <div class="pager"><a class="prev" href="../01_data_analysis/index.html"><small>← 이전</small>Step 1 데이터 분석 기초</a><a class="next" href="../03_hypothesis/index.html"><small>다음 →</small>Step 3 가설 역량</a></div>
 </main>
 <script>(function(){

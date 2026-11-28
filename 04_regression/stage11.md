@@ -1,3 +1,5 @@
+# Stage 11 · 파생변수 생성 (Feature Engineering)
+
 # 파생변수 생성 (Feature Engineering)
 
 ## 학습 목표
@@ -533,5 +535,5 @@ print(f"Correlation between Health Activity Score and DAU: {correlation:.2f}")
 
 1. 1일 / 7일 / 30일 / 60일 등 비슷한 이름의 변수명을 합칠때
 2. 누구나 아는 KPI, 지표, 논문, 학회지에서 제시한 변수를 만들때
-3. 기존에 없던 개념들을 만들어 낼때 → 팀끼리 상의가 필요
+3. 기존에 없던 개념들을 만들어 낼때  팀끼리 상의가 필요
 4. 가중치를 변경하고 싶을때

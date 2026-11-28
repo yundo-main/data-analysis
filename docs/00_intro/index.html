@@ -177,7 +177,7 @@ figure.diagram figcaption{margin-top:.4rem;font-size:.82rem;color:var(--muted)}
 </head>
 <body>
 <header class="top"><div class="in"><div class="eyebrow">STEP 00</div><h1>Step 0: 사전 준비</h1></div></header>
-<nav class="tabs" id="tabs"><div class="in"><a class="home" href="../index.html">← 데이터 분석</a><ol class="zones"><li class="zone grp z-pre"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">사전준비</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c1">개요</a></li><li><a href="#c2">전체 로드맵 상의 진입 단계</a></li></ul></li><li class="zone grp z-main"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">일반 스테이지</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c3">1. 필수 기초 수학 및 이론 (진입 장벽 낮추기)</a></li><li><a href="#c4">2. 개발 환경 구축 및 기본 도구 (실습 필수 도구)</a></li><li><a href="#c5">3. 데이터 과학의 기본 개념적 흐름 (Data Flow)</a></li><li><a href="#c6">4. 진입을 위한 첫 번째 실습 액션플랜</a></li><li><a href="#c7">4. 클라우드 Native MLOps &amp; LLMOps 인프라</a></li><li><a href="#c8">5. 과정 완수 후 도전하는 실전 심화 프로젝트</a></li><li><a href="#c9">6. 사용자에게 추천되는 커리어 지향점</a></li></ul></li><li class="zone grp z-post"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">복습</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#glossary">용어 정리</a></li><li><a href="#quiz">퀴즈</a></li></ul></li></ol></div></nav>
+<nav class="tabs" id="tabs"><div class="in"><a class="home" href="../index.html">← 데이터 분석</a><ol class="zones"><li class="zone grp z-pre"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">사전준비</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c1">개요</a></li><li><a href="#c2">전체 로드맵 상의 진입 단계</a></li></ul></li><li class="zone grp z-main"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">일반 스테이지</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c3">1. 필수 기초 수학 및 이론 (진입 장벽 낮추기)</a></li><li><a href="#c4">2. 개발 환경 구축 및 기본 도구 (실습 필수 도구)</a></li><li><a href="#c5">3. 데이터 과학의 기본 개념적 흐름 (Data Flow)</a></li><li><a href="#c6">4. 진입을 위한 첫 번째 실습 액션플랜</a></li><li><a href="#c7">4. 클라우드 Native MLOps &amp; LLMOps 인프라</a></li><li><a href="#c8">5. 과정 완수 후 도전하는 실전 심화 프로젝트</a></li><li><a href="#c9">6. 사용자에게 추천되는 커리어 지향점</a></li><li><a href="#stage1">Stage 1 · 데이터 사이언티스트를 위한 기초 파이썬</a></li></ul></li><li class="zone grp z-post"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">복습</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#glossary">용어 정리</a></li><li><a href="#quiz">퀴즈</a></li></ul></li></ol></div></nav>
 <main class="wrap">
 <section class="card" id="c1"><h2>개요</h2><p>본 문서는 <b>Data Science &amp; Machine Learning</b> 과정의 본격적인 코딩 실습에 들어가기 전에, 반드시 알고 있어야 할 <b>선수 지식(Pre-requisites), 프로그래밍 환경 세팅, 그리고 핵심 이론 기초</b>를 다루는 가이드라인입니다.</p></section><section class="card" id="c2"><h2>전체 로드맵 상의 진입 단계</h2><p>본 프로젝트는 <b>ML의 기본을 이해해야 MLOps 인프라를 구축하고 운영할 수 있다</b>는 철학을 따릅니다. 따라서 본 실습 이전에 이 사전 가이드를 완료하는 것이 첫 단추입니다.</p>
 <div class="codebox"><span class="lang">text</span><pre><code>[사전 가이드: 본 문서] ──→ Step 1 ──→ Step 2 ──→ Step 3 ──→ Step 4 (인프라 브릿지)
@@ -242,7 +242,95 @@ MLOps (모델 학습/실험/배포 플랫폼)
          +
 LLMOps (LLM 서빙, RAG, Agent 모니터링 인프라)</code></pre><button class="copybtn" type="button">복사</button></div>
 <p>이 과정의 ML/DL 지식을 바탕으로 단순 모델러가 아닌, <b>AI 시스템 전반의 인프라와 데이터 파이프라인을 자동화하고 관리하는 '플랫폼 엔지니어'</b> 혹은 <b>'MLOps/LLMOps 엔지니어'</b>로서의 성장은 매우 강력한 희소성과 기술적 우위를 가져다 줍니다.</p>
-<ul><li><b>최우선 실무 역량:</b> 최신 모델의 미세조정(Fine-Tuning)보다도, <b>"데이터의 수집-전처리-학습-평가-배포"</b> 전 과정을 유기적으로 엮고 모니터링하는 <b>파이프라인 자동화 설계 및 재현성 확보</b>에 집중하십시오.</li></ul></section><section class="card" id="glossary"><h2>용어 정리</h2><p class="key"><b>핵심</b> 용어는 정의 한 줄과 실무 예로 익힌다.</p>
+<ul><li><b>최우선 실무 역량:</b> 최신 모델의 미세조정(Fine-Tuning)보다도, <b>"데이터의 수집-전처리-학습-평가-배포"</b> 전 과정을 유기적으로 엮고 모니터링하는 <b>파이프라인 자동화 설계 및 재현성 확보</b>에 집중하십시오.</li></ul></section><section class="card" id="stage1"><h2>Stage 1 · 데이터 사이언티스트를 위한 기초 파이썬</h2><h3>개요</h3>
+<h2>데이터 사이언티스트를 위한 기초 파이썬</h2>
+<h4>— 전처리·분석에 들어가기 전 꼭 필요한 파이썬 뼈대</h4>
+<blockquote><p><b>과정</b> 데이터 사이언티스트 핵심 역량 — 실무 합성데이터로 배우는 통계·머신러닝 분석 실전</p></blockquote>
+<p><b>위치</b> 선수 기초(Day 0) · <b>형태</b> 개념 정리 + 실습 노트북 연계 <b>핵심 메시지</b> "화려한 분석은 결국 몇 가지 파이썬 기본기 위에 서 있다. 자료구조·문법·판다스·전처리 구문 — 이 넷이면 Day 1이 수월해진다."</p>
+<blockquote></blockquote>
+<p>이 문서는 함께 제공되는 실습 노트북(<code>Day0_데이터사이언티스트를_위한_기초파이썬.ipynb</code>)의 개념 해설서입니다. 코드는 노트북에서 <b>직접 실행</b>하며 익히세요.</p>
+<div class="tbl"><table><tr><th>파트</th><th>내용</th></tr><tr><td><b>1. 자료구조</b></td><td>리스트 · 튜플 · 딕셔너리 · 집합</td></tr><tr><td><b>2. 문법 기본</b></td><td>변수·자료형 · 조건문 · 반복문 · 함수 · 클래스</td></tr><tr><td><b>3. 판다스</b></td><td>Series·DataFrame · 선택 · 집계</td></tr><tr><td><b>4. 람다 &amp; 전처리 구문</b></td><td>lambda · apply · 컴프리헨션 · 문자열/결측 처리</td></tr></table></div>
+<h3>파트 1 · 파이썬 자료구조</h3>
+<p>데이터를 담는 그릇은 크게 네 가지입니다. 각각 "언제 쓰는가"가 다릅니다.</p>
+<div class="tbl"><table><tr><th>자료구조</th><th>기호</th><th>한 줄 특징</th><th>순서</th><th>변경 가능</th><th>중복 허용</th></tr><tr><td><b>리스트</b> list</td><td><code>[ ]</code></td><td>가장 많이 쓰는 순차 목록</td><td>O</td><td>O</td><td>O</td></tr><tr><td><b>튜플</b> tuple</td><td><code>( )</code></td><td>바뀌면 안 되는 값 묶음</td><td>O</td><td>X</td><td>O</td></tr><tr><td><b>딕셔너리</b> dict</td><td><code>{키:값}</code></td><td>이름표(키)로 값 찾기</td><td>O(3.7+)</td><td>O</td><td>키 X</td></tr><tr><td><b>집합</b> set</td><td><code>{ }</code></td><td>중복 제거·집합 연산</td><td>X</td><td>O</td><td>X</td></tr></table></div>
+<h4>1-1. 리스트(list)</h4>
+<p>가장 자주 쓰는 자료구조입니다. 여러 값을 순서대로 담고, 인덱스(위치 번호)로 꺼냅니다. 인덱스는 0부터 시작하고, 음수는 뒤에서부터를 뜻합니다. <b>슬라이싱</b> <code>[시작:끝]</code>은 끝을 포함하지 않는다는 점을 꼭 기억하세요.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>nums = [10, 20, 30, 40, 50]
+nums[0]      # 10  (첫 번째)
+nums[-1]     # 50  (마지막)
+nums[1:4]    # [20, 30, 40]  (끝 미포함)
+nums[::2]    # [10, 30, 50]  (2칸씩)</code></pre><button class="copybtn" type="button">복사</button></div>
+<p>자주 쓰는 메서드는 <code>append</code>(뒤에 추가), <code>insert</code>(위치 지정 추가), <code>remove</code>(값으로 삭제), <code>sorted</code>(정렬), 그리고 <code>in</code>(포함 여부)입니다. 데이터 분석에서 리스트는 "여러 컬럼명 묶기", "결과 모으기" 등에 끝없이 쓰입니다.</p>
+<h4>1-2. 튜플(tuple)</h4>
+<p>리스트와 비슷하지만 <b>한 번 만들면 바꿀 수 없습니다.</b> 좌표 <code>(위도, 경도)</code>처럼 값이 바뀌면 안 되는 묶음, 그리고 함수가 여러 값을 돌려줄 때 튜플이 됩니다. <b>언패킹</b>(여러 변수에 한 번에 나눠 담기)은 실무에서 매우 자주 씁니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>point = (37.5, 127.0)
+lat, lon = point        # 언패킹</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>1-3. 딕셔너리(dict)</h4>
+<p><b>키(key)로 값(value)을 즉시 찾는</b> 구조입니다. <code>{"이름": "홍길동", "나이": 34}</code>처럼 이름표를 붙여 저장합니다. 전처리에서 <b>표기 통일 매핑</b>(<code>{"M": "남", "F": "여"}</code>)에 그대로 쓰이고, 판다스의 <code>map()</code>과 짝을 이룹니다. 값을 꺼낼 때 <code>dict[key]</code>는 키가 없으면 오류가 나지만, <code>dict.get(key)</code>는 <code>None</code>을 돌려줘 안전합니다.</p>
+<h4>1-4. 집합(set)</h4>
+<p><b>중복을 자동으로 없애고</b>, 교집합·합집합·차집합 같은 집합 연산을 지원합니다. <code>len(set(리스트))</code>로 고유값 개수를 셀 수 있어, "고유 고객 수"처럼 중복 확인에 유용합니다.</p>
+<h3>파트 2 · 변수 · 조건문 · 반복문 · 함수 · 클래스</h3>
+<h4>2-1. 변수와 자료형</h4>
+<p>파이썬은 변수의 타입을 자동으로 정합니다. 문자열(<code>str</code>), 정수(<code>int</code>), 실수(<code>float</code>), 참/거짓(<code>bool</code>)이 기본입니다. 문자열 안에 값을 끼워 넣을 때는 <b>f-string</b> <code>f"{변수}"</code>이 가장 편하고 많이 쓰입니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>name, age = &quot;홍길동&quot;, 34
+print(f&quot;{name}님은 {age}세, 내년엔 {age + 1}세&quot;)</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>2-2. 조건문 (if / elif / else)</h4>
+<p>조건에 따라 다른 코드를 실행합니다. 파이썬은 <b>들여쓰기(보통 공백 4칸)로 블록을 구분</b>한다는 점이 특징입니다. 한 줄로 값을 정할 땐 <b>삼항 연산자</b> <code>A if 조건 else B</code>가 편리하며, 전처리에서 라벨을 만들 때 자주 씁니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>grade = &quot;A&quot; if score &gt;= 90 else &quot;B&quot; if score &gt;= 80 else &quot;F&quot;
+status = &quot;성인&quot; if age &gt;= 19 else &quot;미성년&quot;</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>2-3. 반복문 (for / while)</h4>
+<p>반복 작업의 핵심입니다. <code>range(n)</code>은 0부터 n-1까지, <code>enumerate</code>는 인덱스와 값을 함께, <code>zip</code>은 여러 리스트를 짝지어 돌립니다. 이 셋은 실무에서 거의 매일 쓰는 도구입니다. <code>while</code>은 조건이 참인 동안 계속 반복합니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>for idx, fruit in enumerate([&quot;사과&quot;, &quot;바나나&quot;]):   # 0 사과 / 1 바나나
+    ...
+for name, age in zip(names, ages):                # 두 리스트를 짝지어
+    ...</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>2-4. 함수 (def)</h4>
+<p>반복되는 작업을 이름 붙여 묶고 재사용합니다. <b>기본값 인자</b>(<code>greeting="안녕"</code>)로 선택적 입력을 만들고, <code>return a, b</code>로 여러 값을 튜플로 돌려줄 수 있습니다. 개수가 정해지지 않은 입력은 <code><i>args</code>(위치 인자를 튜플로), <code></i>*kwargs</code>(키워드 인자를 딕셔너리로)로 받습니다. 6차시에서 정제 과정을 <code>def clean_dataset(df): ...</code>로 묶었던 것이 좋은 예입니다.</p>
+<h4>2-5. 클래스 (class)</h4>
+<p><b>데이터(속성)와 기능(메서드)을 하나로 묶는</b> 틀입니다. <code>__init__</code>은 객체를 만들 때 자동 실행되는 생성자로, <code>self</code>를 통해 속성을 저장합니다. 데이터 분석 입문 단계에서 클래스를 직접 많이 만들지는 않지만, 사이킷런의 <code>LogisticRegression()</code>, 판다스의 <code>DataFrame()</code>처럼 <b>우리가 쓰는 도구가 전부 클래스</b>이므로 개념은 알아둬야 합니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>class Customer:
+    def __init__(self, name, purchase):
+        self.name = name
+        self.purchase = purchase
+    def is_vip(self):
+        return self.purchase &gt;= 1_000_000</code></pre><button class="copybtn" type="button">복사</button></div>
+<h3>파트 3 · 판다스(pandas)</h3>
+<p>표 데이터를 다루는 핵심 라이브러리입니다. <b>DataFrame</b>은 표 전체(2차원), <b>Series</b>는 열 하나(1차원)입니다. 딕셔너리로 손쉽게 DataFrame을 만들 수 있습니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>df = pd.DataFrame({&quot;이름&quot;: [...], &quot;나이&quot;: [...], &quot;구매액&quot;: [...]})</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>첫인상 파악</h4>
+<p><code>df.shape</code>(행·열 크기), <code>df.dtypes</code>(자료형), <code>df.describe()</code>(요약 통계), <code>df.info()</code>(결측·타입 한눈에)로 데이터의 윤곽을 잡습니다. 2차시에서 배운 진단 도구들이 여기 있습니다.</p>
+<h4>선택 — 열 · 행 · 조건</h4>
+<p>열은 <code>df["컬럼"]</code>(1개) 또는 <code>df[["A","B"]]</code>(여러 개)로, 행은 위치 기반 <code>iloc</code>와 라벨 기반 <code>loc</code>로 고릅니다. 가장 많이 쓰는 것은 <b>불리언 인덱싱</b>입니다 — 조건을 주면 True/False가 나오고, 그것으로 행을 필터합니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>df[df[&quot;구매액&quot;] &gt;= 800_000]                       # 조건 필터
+df[(df[&quot;지역&quot;] == &quot;서울&quot;) &amp; (df[&quot;재구매&quot;] == 1)]   # 여러 조건은 &amp;, | 로</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>집계 — groupby</h4>
+<p>"지역별 평균 구매액", "연령대별 재구매율" 같은 <b>집단 통계</b>의 핵심입니다. <code>groupby(기준).agg(...)</code>로 묶어 계산하고, <code>value_counts()</code>로 범주 빈도를 셉니다. 이 집계는 4차시의 분석뿐 아니라 가명정보의 <b>summary 데이터화</b>에도 그대로 쓰입니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>df.groupby(&quot;지역&quot;).agg(인원=(&quot;이름&quot;,&quot;count&quot;),
+                       평균구매액=(&quot;구매액&quot;,&quot;mean&quot;)).reset_index()</code></pre><button class="copybtn" type="button">복사</button></div>
+<h3>파트 4 · 람다 &amp; 전처리에 자주 쓰는 구문</h3>
+<p>실무 전처리 코드의 대부분이 이 파트에 모여 있습니다.</p>
+<h4>4-1. 람다(lambda)</h4>
+<p><code>lambda x: x <b> 2</code>처럼 </b>이름 없는 한 줄 함수**입니다. <code>def</code>를 쓸 만큼 크지 않은 짧은 로직에 쓰며, 정렬 기준(<code>sorted(..., key=lambda p: p[1])</code>)이나 판다스 <code>apply</code>와 함께 씁니다.</p>
+<h4>4-2. map / filter</h4>
+<p><code>map</code>은 각 원소를 변환하고, <code>filter</code>는 조건에 맞는 것만 걸러냅니다. 다만 파이썬에서는 아래의 컴프리헨션을 더 자주 씁니다.</p>
+<h4>4-3. 컴프리헨션 (comprehension)</h4>
+<p>리스트·딕셔너리를 <b>한 줄로</b> 만드는 파이썬다운 문법입니다. <code>[x**2 for x in range(5)]</code>처럼 반복+변환을, <code>[x for x in data if 조건]</code>처럼 필터까지 한 번에 표현합니다. 전처리에서 매핑 딕셔너리를 만들거나 값을 일괄 변환할 때 매우 유용합니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>squares = [x**2 for x in range(1, 6)]
+evens   = [x for x in range(10) if x % 2 == 0]</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>4-4. 판다스 apply / map</h4>
+<p>전처리의 주력 도구입니다. <code>Series.map({...})</code>는 값을 딕셔너리로 치환하고(표기 통일·인코딩), <code>Series.apply(lambda x: ...)</code>는 각 값에 함수를 적용합니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>df[&quot;성별코드&quot;] = df[&quot;성별&quot;].map({&quot;남&quot;: 0, &quot;여&quot;: 1})
+df[&quot;등급&quot;]     = df[&quot;구매액&quot;].apply(lambda x: &quot;VIP&quot; if x &gt;= 1_000_000 else &quot;일반&quot;)</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>4-5. 문자열 처리 (.str)</h4>
+<p><code>"230,310원"</code> 같은 지저분한 텍스트를 숫자로 바꾸는 전처리의 단골입니다. <code>Series.str.replace()</code>, <code>.strip()</code>(공백 제거), <code>.upper()</code>(대문자), <code>.contains()</code>(포함 검사) 등을 연결해 씁니다. 7차시의 금액·지역·전화번호 정제가 전부 이 도구로 이뤄졌습니다.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>s.str.replace(&quot;,&quot;, &quot;&quot;).str.replace(&quot;원&quot;, &quot;&quot;)   #  pd.to_numeric 로 숫자화</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>4-6. 결측·타입·조건 처리</h4>
+<p>전처리의 마무리 도구들입니다. <code>isna()</code>로 결측을 확인하고, <code>fillna()</code>로 채우거나 <code>dropna()</code>로 제거합니다. <code>astype()</code>으로 타입을 바꾸고, <code>np.where(조건, 참값, 거짓값)</code>으로 조건부 컬럼을 만듭니다. 범위 밖 이상치는 <code>df.loc[조건, 컬럼] = np.nan</code>으로 처리합니다.</p>
+<h4>4-7. 전처리 필수 함수 요약</h4>
+<div class="tbl"><table><tr><th>함수</th><th>용도</th></tr><tr><td><code>pd.to_numeric(s, errors="coerce")</code></td><td>숫자화(오류는 NaN)</td></tr><tr><td><code>pd.to_datetime(s, errors="coerce")</code></td><td>날짜화</td></tr><tr><td><code>s.astype(int)</code></td><td>타입 변환</td></tr><tr><td><code>s.map({...})</code> / <code>s.replace({...})</code></td><td>값 치환·표기 통일</td></tr><tr><td><code>s.apply(lambda x: ...)</code></td><td>각 값에 함수 적용</td></tr><tr><td><code>df.fillna(...)</code> / <code>df.dropna()</code></td><td>결측 채우기 / 제거</td></tr><tr><td><code>df.drop_duplicates()</code></td><td>중복 제거</td></tr><tr><td><code>pd.cut(s, bins, labels=...)</code></td><td>구간 범주화(연령대 등)</td></tr><tr><td><code>df.groupby(...).agg(...)</code></td><td>집단 통계</td></tr><tr><td><code>s.value_counts()</code></td><td>범주 빈도</td></tr><tr><td><code>s.str.replace/strip/contains</code></td><td>문자열 처리</td></tr></table></div>
+<h3>마무리 — 4줄 요약</h3>
+<ol><li><b>자료구조</b> — list(순차) · dict(매핑) · set(중복제거) · tuple(불변)을 상황에 맞게 고른다.</li><li><b>문법</b> — 조건문·반복문·함수·클래스로 로직을 구성한다. <code>enumerate</code>·<code>zip</code>·f-string은 필수 습관.</li><li><b>판다스</b> — DataFrame/Series, 불리언 인덱싱, <code>groupby().agg()</code>가 분석의 뼈대다.</li><li><b>전처리 구문</b> — <code>lambda</code>+<code>apply</code>/<code>map</code>, 컴프리헨션, <code>.str</code>, <code>to_numeric</code>, <code>fillna</code>가 정제 코드의 90%다.</li></ol>
+<blockquote><p>이 기초 위에서 Day 1의 전처리·통계 차시가 훨씬 수월해집니다. 막히면 실습 노트북으로 돌아와 셀을 직접 실행하며 복습하세요.</p></blockquote></section><section class="card" id="glossary"><h2>용어 정리</h2><p class="key"><b>핵심</b> 용어는 정의 한 줄과 실무 예로 익힌다.</p>
 <blockquote><p>자격증 표시는 해당 시험의 출제 영역과 관련된 주제라는 뜻입니다. 실제 출제 범위와 기출 여부는 시행처 공고를 확인하세요.</p></blockquote>
 <div class="tbl glossary"><table><tr><th>용어</th><th>설명</th><th>자격증</th></tr><tr data-tags="ADsP 빅분기"><td><b>평균(Mean)</b></td><td>데이터 값을 모두 더해 개수로 나눈 대표값</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>분산(Variance)</b></td><td>각 값과 평균의 차이를 제곱해 평균낸 값. 데이터가 흩어진 정도</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>표준편차(Standard Deviation)</b></td><td>분산의 제곱근. 원래 단위로 흩어진 정도를 나타냄</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>정규분포(Normal Distribution)</b></td><td>평균을 중심으로 좌우 대칭인 종 모양의 확률분포</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>회귀(Regression)</b></td><td>연속적인 수치를 예측하는 문제. 예: 내일의 대여 건수</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>분류(Classification)</b></td><td>정해진 범주 중 하나를 맞히는 문제. 예: 스팸 메일 여부</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="ADsP 빅분기"><td><b>차원 축소(Dimensionality Reduction)</b></td><td>변수 수를 줄이면서 핵심 정보를 최대한 유지하는 기법. 시각화·효율 목적</td><td><span class="chip">ADsP</span><span class="chip">빅분기</span></td></tr><tr data-tags="빅분기"><td><b>경사하강법(Gradient Descent)</b></td><td>기울기를 따라 가중치를 조금씩 옮기며 오차를 줄이는 최적화 방법</td><td><span class="chip">빅분기</span></td></tr><tr data-tags="정처기"><td><b>형상 관리(Git)</b></td><td>소스 코드의 변경 이력을 저장하고 되돌릴 수 있게 관리하는 방식</td><td><span class="chip">정처기</span></td></tr><tr data-tags="정처기"><td><b>SQL</b></td><td>관계형 데이터베이스에 질의·조작하는 표준 언어</td><td><span class="chip">정처기</span></td></tr><tr data-tags=""><td><b>가상환경(venv)</b></td><td>프로젝트마다 패키지를 분리해 충돌을 막는 파이썬 실행 환경</td><td></td></tr></table></div></section><section class="card" id="quiz"><h2>퀴즈</h2><div class="qscore"><span class="qs"></span><button type="button" class="qreset">다시 풀기</button></div><p class="key"><b>핵심</b> 보기를 고르면 정답과 해설이 바로 표시됩니다.</p>
 <blockquote><p>자격증 표시는 해당 시험의 출제 영역과 관련된 주제라는 뜻입니다. 실제 출제 범위와 기출 여부는 시행처 공고를 확인하세요.</p></blockquote>
