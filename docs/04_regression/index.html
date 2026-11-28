@@ -177,7 +177,7 @@ figure.diagram figcaption{margin-top:.4rem;font-size:.82rem;color:var(--muted)}
 </head>
 <body>
 <header class="top"><div class="in"><div class="eyebrow">STEP 04</div><h1>Step 4: 회귀 모델 구축</h1></div></header>
-<nav class="tabs" id="tabs"><div class="in"><a class="home" href="../index.html">← 데이터 분석</a><ol class="zones"><li class="zone grp z-main"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">일반 스테이지</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c1">개요</a></li><li><a href="#c2">구성</a></li><li><a href="#stage1">Stage 1 · 회귀분석, 데이터 사이언티스트의 핵심 언어</a></li><li class="mh">Stage 8~11</li><li><a href="#stage10">Stage 10 · 통계·머신러닝·딥러닝의 회귀 비교</a></li><li><a href="#stage11">Stage 11 · 파생변수 생성 (Feature Engineering)</a></li><li class="mh">Stage 1~7</li><li><a href="#stage2">Stage 2 · 오늘의 핵심 코드 — 회귀분석</a></li><li><a href="#stage3">Stage 3 · 통계적 근거로 정제하고, 파생변수 만들기</a></li><li><a href="#stage4">Stage 4 · 상관분석 &amp; 회귀 전 사전분석 (Pre-regression EDA)</a></li><li><a href="#stage5">Stage 5 · 단순 선형회귀: 원리·해석·코드·실무</a></li><li><a href="#stage6">Stage 6 · 다중 선형회귀: 통제·해석·평가·실무</a></li><li><a href="#stage7">Stage 7 · 회귀진단 &amp; 정규화</a></li><li class="mh">Stage 8~11</li><li><a href="#stage8">Stage 8 · 캡스톤 — HR People Analytics</a></li><li><a href="#stage9">Stage 9 · 셀프 실습 — 카페 일매출 예측</a></li></ul></li></ol></div></nav>
+<nav class="tabs" id="tabs"><div class="in"><a class="home" href="../index.html">← 데이터 분석</a><ol class="zones"><li class="zone grp z-main"><button type="button" class="gbtn" aria-haspopup="true" aria-expanded="false"><span class="zn">일반 스테이지</span> <span class="car">▾</span><span class="cur"></span></button><ul class="menu"><li><a href="#c1">개요</a></li><li><a href="#c2">구성</a></li><li class="mh">Stage 1~7</li><li><a href="#stage1">Stage 1 · 회귀분석, 데이터 사이언티스트의 핵심 언어</a></li><li><a href="#stage2">Stage 2 · 오늘의 핵심 코드 — 회귀분석</a></li><li><a href="#stage3">Stage 3 · 통계적 근거로 정제하고, 파생변수 만들기</a></li><li><a href="#stage4">Stage 4 · 상관분석 &amp; 회귀 전 사전분석 (Pre-regression EDA)</a></li><li><a href="#stage5">Stage 5 · 단순 선형회귀: 원리·해석·코드·실무</a></li><li><a href="#stage6">Stage 6 · 다중 선형회귀: 통제·해석·평가·실무</a></li><li><a href="#stage7">Stage 7 · 회귀진단 &amp; 정규화</a></li><li class="mh">Stage 8~11</li><li><a href="#stage8">Stage 8 · 캡스톤 — HR People Analytics</a></li><li><a href="#stage9">Stage 9 · 셀프 실습 — 카페 일매출 예측</a></li><li><a href="#stage10">Stage 10 · 통계·머신러닝·딥러닝의 회귀 비교</a></li><li><a href="#stage11">Stage 11 · 파생변수 생성 (Feature Engineering)</a></li></ul></li></ol></div></nav>
 <main class="wrap">
 <section class="card" id="c1"><h2>개요</h2><p>상관분석과 사전 EDA부터 단순·다중 선형회귀, 잔차 진단과 정규화, HR 캡스톤까지 — 통계적 근거로 회귀모형을 만들고 해석합니다. 통계·머신러닝·딥러닝의 회귀를 비교하며 분석의 다음 단계(ML)로 넘어가는 다리가 됩니다.</p></section><section class="card" id="c2"><h2>구성</h2><ul><li>Stage 1 — 회귀분석, 데이터 사이언티스트의 핵심 언어</li><li>Stage 2 — 오늘의 핵심 코드 (회귀분석)</li><li>Stage 3 — 통계적 근거로 정제하고, 파생변수 만들기</li><li>Stage 4 — 상관분석 &amp; 회귀 전 사전분석</li><li>Stage 5 — 단순 선형회귀: 원리·해석·코드·실무</li><li>Stage 6 — 다중 선형회귀: 통제·해석·평가·실무</li><li>Stage 7 — 회귀진단 &amp; 정규화</li><li>Stage 8 — 캡스톤: HR People Analytics</li><li>Stage 9 — 셀프 실습: 카페 일매출 예측</li><li>Stage 10 — 통계·ML·딥러닝의 회귀 비교</li><li>Stage 11 — 파생변수 생성 (Feature Engineering)</li></ul></section><section class="card" id="stage1"><h2>Stage 1 · 회귀분석, 데이터 사이언티스트의 핵심 언어</h2><h3>개요</h3>
 <h2>Day 3 인트로 — 회귀분석, 데이터 사이언티스트의 핵심 언어</h2>
@@ -271,319 +271,7 @@ figure.diagram figcaption{margin-top:.4rem;font-size:.82rem;color:var(--muted)}
 <ul><li><b>회귀의 기초</b> — 단순 선형회귀, 최소제곱, 계수·절편·잔차 해석</li><li><b>모델 평가</b> — R²·RMSE, 잔차 진단, 회귀의 4가지 가정</li><li><b>다중회귀</b> — 여러 변수, 통제, 다중공선성, 범주형 변수 처리</li><li><b>로지스틱 회귀</b> — 분류로의 확장, 확률·오즈비 해석</li><li><b>정규화·실무</b> — 과적합, Ridge·Lasso, 파이프라인과 해석 보고서</li></ul>
 <h3>오늘의 3줄 정리</h3>
 <ol><li>회귀분석은 <b>관계를 수식(직선)으로 옮겨</b> "무엇이·얼마나·어느 방향으로" 영향을 주는지 숫자로 답한다.</li><li>데이터 사이언티스트에게 회귀는 <b>예측·설명·통제·ML 기초·소통</b>을 한 번에 해내는 <b>핵심 언어</b>다.</li><li>Day 1(데이터)·Day 2(검정)의 자연스러운 다음 단계이며, 회귀를 이해하면 그 위 모든 머신러닝이 쉬워진다.</li></ol>
-<p><i>이 인트로의 회귀 예시(광고비매출: 기울기 2.97, 절편 47.8, R²=0.999, 광고비 120만원매출 약 404만원)는 numpy로 실제 계산·검증했습니다. Day 3 본 차시에서 데이터로 직접 회귀선을 그리고 계수를 해석합니다.</i></p></section><section class="card" id="stage10"><h2>Stage 10 · 통계·머신러닝·딥러닝의 회귀 비교</h2><h3>개요</h3>
-<h2>통계의 회귀 vs 머신러닝의 회귀 vs 딥러닝의 회귀</h2>
-<blockquote><p><b>한 줄 요약:</b> 셋 다 <b>"연속값을 예측한다"</b> 는 목표는 같지만, <b>무엇을 위해·어떻게</b> 하는지의 철학이 다릅니다.</p></blockquote>
-<p>통계는 <b>"왜"(설명)</b>, 머신러닝은 <b>"얼마나 잘 맞히나"(예측)</b>, 딥러닝은 <b>"복잡한 패턴을 스스로 학습"</b> 에 방점을 둡니다.</p>
-<blockquote></blockquote>
-<h3>0. 큰 그림 — 같은 목표, 다른 철학</h3>
-<div class="codebox"><pre><code>   같은 질문:  &quot;이 입력으로 숫자(매출·가격·수요…)를 예측하자&quot;
-
-   통계(Statistics)     &quot;왜 그런가?&quot;        계수·유의성·인과 근접, 가정 검정
-   머신러닝(ML)         &quot;얼마나 잘 맞히나?&quot;   일반화 성능(test), 교차검증, 앙상블
-   딥러닝(DL)           &quot;패턴을 스스로&quot;       신경망·표현학습, 비정형·대량 데이터</code></pre><button class="copybtn" type="button">복사</button></div>
-<p>세 가지는 <b>경쟁 관계가 아니라 도구 상자</b>입니다. 문제와 데이터에 따라 고릅니다.</p>
-<h3>1. 핵심 관점 비교 (한눈에)</h3>
-<div class="tbl"><table><tr><th>관점</th><th>통계 회귀</th><th>머신러닝 회귀</th><th>딥러닝 회귀</th></tr><tr><td><b>1차 목적</b></td><td>설명·추론(왜?)</td><td>예측 정확도</td><td>복잡·비정형 패턴 학습</td></tr><tr><td><b>대표 모델</b></td><td>OLS·GLM</td><td>선형·트리·<b>부스팅</b>·SVM</td><td>다층 신경망(MLP·CNN·RNN·Transformer)</td></tr><tr><td><b>모델 형태</b></td><td>명시적 수식 <code>y=b₀+b₁x…</code></td><td>알고리즘 다양</td><td>층을 쌓은 합성함수</td></tr><tr><td><b>가정</b></td><td>강함(선형·정규·등분산·독립)</td><td>약함(데이터로 검증)</td><td>거의 없음(대신 데이터·연산 대량)</td></tr><tr><td><b>파라미터 추정</b></td><td>닫힌 공식·최우추정(MLE)</td><td>최적화(경사하강·트리분할)</td><td><b>역전파 + 경사하강</b>(SGD/Adam)</td></tr><tr><td><b>해석가능성</b></td><td>높음(계수·p·CI)</td><td>중간(중요도·SHAP)</td><td>낮음(블랙박스)</td></tr><tr><td><b>피처 엔지니어링</b></td><td>사람이 설계</td><td>사람이 설계</td><td><b>자동 표현학습</b>(이미지·텍스트)</td></tr><tr><td><b>데이터 규모</b></td><td>소~중</td><td>중~대</td><td>대(수만~수백만)</td></tr><tr><td><b>과적합 관리</b></td><td>변수선택·AIC/BIC</td><td>정규화·CV·앙상블</td><td>드롭아웃·조기종료·정규화·증강</td></tr><tr><td><b>불확실성</b></td><td>신뢰·예측구간 <b>내장</b></td><td>부트스트랩·컨포멀</td><td>앙상블·MC드롭아웃·베이지안</td></tr><tr><td><b>대표 도구</b></td><td>statsmodels·R</td><td>scikit-learn·XGBoost</td><td>PyTorch·TensorFlow</td></tr></table></div>
-<h3>2. 하나씩 뜯어보기</h3>
-<h4>2-1. 통계의 회귀 — "왜 그런가"에 답한다</h4>
-<ul><li>목표는 <b>설명과 추론</b>. 계수(β)가 <b>얼마나·어느 방향으로</b> 영향을 주는지, 그게 <b>우연인지(p값)</b>, 범위는 어떤지(신뢰구간)를 말합니다.</li><li><b>가정을 검정</b>합니다(선형성·등분산·정규성·독립성 — 잔차 진단). 가정이 맞아야 p값·CI를 믿을 수 있으니까요.</li><li>강점: <b>해석가능성·불확실성 정량화·작은 표본</b>. 의료·경제·사회과학·A/B 분석처럼 <b>"결론의 근거"가 중요한</b> 곳.</li><li>약점: 관계가 복잡(비선형·상호작용)하면 사람이 일일이 항을 넣어야 하고, 예측 정확도는 ML/DL에 밀릴 수 있음.</li></ul>
-<h4>2-2. 머신러닝의 회귀 — "잘 맞히는 것"이 목표</h4>
-<ul><li>목표는 <b>일반화 성능</b>(처음 보는 데이터에서 잘 맞히기). 그래서 <b>train/test 분리·교차검증</b>이 기본.</li><li>모델을 <b>가정으로 고르지 않고 데이터로 고릅니다</b>(여러 모델을 CV로 비교). 선형회귀도 ML의 일원이지만, 표 데이터에선 보통 <b>그래디언트 부스팅</b>(XGBoost·LightGBM)이 강력.</li><li>강점: <b>비선형·상호작용을 알아서</b> 잡고, 정확도가 높으며, <b>특성 중요도</b>로 어느 정도 해석도 됩니다.</li><li>약점: 계수·p값 같은 <b>통계적 추론은 약함</b>. "왜"보다 "무엇을"에 강합니다.</li></ul>
-<h4>2-3. 딥러닝의 회귀 — "패턴을 스스로 학습"</h4>
-<ul><li><b>신경망</b>(선형 변환 + 비선형 활성함수를 여러 겹)으로 매우 복잡한 함수를 근사합니다.</li><li>핵심 학습법: <b>순전파  손실(MSE)  역전파로 기울기 계산  경사하강으로 가중치 갱신</b> 을 수천 번 반복.</li><li>진짜 강점은 <b>비정형 데이터</b>(이미지·텍스트·음성·센서)에서 나옵니다 — <b>피처를 사람이 안 만들고 스스로 학습</b>(표현학습). 예: 얼굴 사진  나이(숫자) 예측, 리뷰 텍스트  평점 예측.</li><li>약점: <b>데이터·연산이 많이 필요</b>하고, <b>블랙박스</b>라 해석이 어렵고, 튜닝이 까다롭습니다. 표 데이터 소규모면 부스팅이 더 낫기도 합니다.</li></ul>
-<h3>3. 연결고리  — 선형회귀는 세 세계의 공통 조상</h3>
-<p>셋은 남남이 아닙니다. <b>선형회귀 하나가 세 세계에 모두 들어 있습니다.</b></p>
-<div class="codebox"><pre><code>   통계 OLS            =  ML LinearRegression   =  은닉층·활성함수 없는 &#x27;신경망 1층&#x27;
-   (같은 모델, 다른 관점)
-
-   딥러닝 신경망  =  선형회귀를 여러 겹 쌓고(층) + 비선형(활성함수)을 끼운 것
-                    ┌─────┐  ┌─────┐  ┌─────┐
-        입력 ──▶  선형 ─▶ 비선형 ─▶ 선형 ─▶ 비선형 ─▶ … ─▶ 출력(숫자)
-                    (이 &#x27;선형&#x27; 한 칸이 바로 회귀!)</code></pre><button class="copybtn" type="button">복사</button></div>
-<blockquote><p><b>그래서 경계는 흐릿합니다.</b> "선형회귀는 통계인가 ML인가?" — 둘 다입니다. 구분은 <b>모델</b>이 아니라 <b>관점·목적·방법론</b>의 차이예요. 여러분이 회귀를 제대로 이해했다면, 이미 ML·DL의 뿌리를 이해한 것입니다.</p></blockquote>
-<h3>4. 같은 데이터로 비교 (검증된 실습 결과)</h3>
-<p>동일한 데이터(광고비·가격·계절  매출, <b>일부러 비선형·상호작용 포함</b>)를 세 방식으로 예측한 결과입니다.</p>
-<div class="tbl"><table><tr><th>방식</th><th>모델</th><th>test R²</th><th>RMSE</th><th>특징</th></tr><tr><td>통계</td><td>statsmodels OLS</td><td><b>0.811</b></td><td>50.0</td><td>광고비 계수·<b>p&lt;0.001</b>·신뢰구간 제공</td></tr><tr><td>ML</td><td>선형회귀(sklearn)</td><td>0.811</td><td>50.0</td><td>OLS와 동일(같은 모델)</td></tr><tr><td>ML</td><td><b>그래디언트 부스팅</b></td><td><b>0.966</b></td><td>21.2</td><td>비선형 자동 포착·<b>특성중요도</b>(가격 0.83)</td></tr><tr><td>DL</td><td>신경망 MLP(64,32)</td><td><b>0.972</b></td><td>19.1</td><td>최고 정확도·<b>파라미터 2,369개</b>(블랙박스)</td></tr><tr><td>DL</td><td>numpy 자작 NN</td><td>0.897</td><td>36.9</td><td>학습 손실 0.99  0.09(경사하강 시연)</td></tr></table></div>
-<blockquote><p><b>해석:</b> 데이터가 비선형이라 <b>ML/DL(0.97)이 선형(0.81)을 크게 앞섭니다.</b> 하지만 통계 OLS는 <b>"광고비 1당 매출 +0.22(p&lt;0.001)"</b> 처럼 근거를 대고, 부스팅은 <b>어떤 변수가 중요한지</b>(가격), 신경망은 <b>가장 정확하지만 2,369개 파라미터의 블랙박스</b>입니다. <b>정확도와 설명력은 종종 맞바꿈(trade-off)</b> 관계입니다.</p></blockquote>
-<h3>5. 언제 무엇을 쓰나 — 선택 가이드</h3>
-<div class="codebox"><pre><code>   &quot;왜 그런지, 근거·유의성이 중요&quot;        통계 회귀 (statsmodels)
-     예) 의료 효과, 경제 정책, A/B 분석, 소표본
-
-   &quot;표 데이터에서 정확한 예측이 최우선&quot;    머신러닝 (특히 부스팅)
-     예) 수요·가격·이탈·리스크 예측, 캐글류 정형 데이터
-
-   &quot;이미지·텍스트·음성 등 비정형 + 대량&quot;   딥러닝 (PyTorch/TF)
-     예) 사진나이, 리뷰텍스트평점, 센서수요, 시계열 예측</code></pre><button class="copybtn" type="button">복사</button></div>
-<blockquote><p><b>실무 팁:</b> 대부분 <b>통계·간단한 선형회귀를 baseline</b>으로 먼저 세우고, 필요하면 부스팅으로 정확도를 올리며, <b>비정형 데이터일 때만</b> 딥러닝으로 갑니다. "무조건 딥러닝"은 소규모 표 데이터에선 오히려 손해예요.</p></blockquote>
-<h3>6. 기본 코드 정리 (같은 문제, 세 방식)</h3>
-<h4>6-1. 통계 — statsmodels (계수·p·CI·R²)</h4>
-<div class="codebox"><span class="lang">python</span><pre><code>import statsmodels.api as sm
-X = sm.add_constant(df[[&quot;광고비&quot;,&quot;가격&quot;,&quot;계절&quot;]])
-model = sm.OLS(df[&quot;매출&quot;], X).fit()
-print(model.summary())          # 계수·표준오차·p값·신뢰구간·R² 한 번에
-model.params, model.pvalues     # 해석의 핵심</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>6-2. 머신러닝 — scikit-learn (예측·CV·중요도)</h4>
-<div class="codebox"><span class="lang">python</span><pre><code>from sklearn.model_selection import train_test_split
-from sklearn.linear_model import LinearRegression
-from sklearn.ensemble import GradientBoostingRegressor
-from sklearn.metrics import r2_score
-
-Xtr, Xte, ytr, yte = train_test_split(X, y, test_size=0.3, random_state=1)
-
-lin = LinearRegression().fit(Xtr, ytr)          # 선형(=OLS)
-gb  = GradientBoostingRegressor().fit(Xtr, ytr) # 비선형·상호작용 자동
-print(r2_score(yte, gb.predict(Xte)))           # test 성능
-print(gb.feature_importances_)                  # 어떤 변수가 중요한가</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>6-3. 딥러닝 — 신경망 (sklearn MLP + 학습 루프 개념)</h4>
-<div class="codebox"><span class="lang">python</span><pre><code>from sklearn.preprocessing import StandardScaler
-from sklearn.neural_network import MLPRegressor
-sc = StandardScaler().fit(Xtr)                  # 신경망은 표준화 필수
-mlp = MLPRegressor(hidden_layer_sizes=(64,32),  # 은닉층 2개(6432)
-                   max_iter=3000).fit(sc.transform(Xtr), ytr)
-print(r2_score(yte, mlp.predict(sc.transform(Xte))))</code></pre><button class="copybtn" type="button">복사</button></div>
-<div class="codebox"><span class="lang">python</span><pre><code># DL의 &#x27;핵심 원리&#x27; — 순전파손실역전파경사하강 (numpy로 직접)
-for epoch in range(1500):
-    Z1 = Xs @ W1 + b1;  A1 = np.maximum(0, Z1)   # 선형ReLU(비선형)
-    yhat = A1 @ W2 + b2                           # 순전파
-    err = yhat - y                                # 손실(MSE)의 기울기 출발
-    # ...역전파로 각 가중치의 기울기 계산...
-    W1 -= lr*dW1; W2 -= lr*dW2                    # 경사하강으로 갱신
-#  이 반복이 딥러닝이 &#x27;스스로 배우는&#x27; 방식. 손실 0.99  0.09로 감소.</code></pre><button class="copybtn" type="button">복사</button></div>
-<blockquote><p><b>한 문장:</b> <code>sm.OLS</code>  <code>LinearRegression</code>/<code>GradientBoosting</code>  <code>MLPRegressor</code>/신경망 은, <b>같은 예측 문제를 '설명 중심  정확도 중심  표현학습 중심'으로 확장</b>해 가는 여정입니다.</p></blockquote>
-<h3>오늘의 3줄 정리</h3>
-<ol><li>통계·ML·DL 회귀는 <b>목표는 같고(연속값 예측) 철학이 다릅니다</b> — 왜(설명) / 얼마나 잘(예측) / 스스로 학습(표현).</li><li><b>선형회귀는 셋의 공통 조상</b> — 통계 OLS = ML 선형 = 신경망 1층. DL은 이를 여러 겹 쌓고 비선형을 더한 것.</li><li><b>정확도  설명력은 trade-off.</b> 소표본·"왜"가 중요  통계, 정형 데이터 정확도  부스팅, 비정형·대량  딥러닝.</li></ol>
-<p><i>이 문서의 모든 성능 수치(OLS/선형 R²=0.811, 부스팅 0.966, MLP 0.972, 자작 NN 0.897)는 <code>three_regression.csv</code>로 statsmodels·scikit-learn·numpy로 실행·검증했습니다. 짝 노트북 <code>통계_ML_DL_회귀비교_실습.ipynb</code>에서 직접 돌려볼 수 있습니다.</i></p></section><section class="card" id="stage11"><h2>Stage 11 · 파생변수 생성 (Feature Engineering)</h2><h3>개요</h3>
-<h2>파생변수 생성 (Feature Engineering)</h2>
-<h3>학습 목표</h3>
-<ol><li>파생변수의 개념과 중요성을 이해한다.</li><li>다양한 파생변수 생성 기법을 학습한다.</li><li>파생변수 생성이 모델 성능에 미치는 영향을 이해한다.</li><li>Python을 사용하여 실제로 파생변수를 생성하고 적용할 수 있다.</li></ol>
-<h2>KPI 및 비즈니스 지표를 위한 파생변수 생성 가이드</h2>
-<h3>1. 파생변수와 KPI의 관계</h3>
-<p>파생변수는 기존 데이터를 조합하거나 변형하여 새로운 의미 있는 정보를 만들어내는 과정입니다. KPI와 비즈니스 지표는 종종 이러한 파생변수를 통해 생성되며, 복잡한 비즈니스 현상을 간단하고 측정 가능한 형태로 표현합니다.</p>
-<h3>2. KPI 생성을 위한 파생변수 활용 방법</h3>
-<h4>2.1 비율 계산</h4>
-<p>많은 KPI는 두 가지 이상의 메트릭 간의 비율로 표현됩니다.</p>
-<p>예시:</p>
-<ul><li>전환율 = 구매 수 / 방문자 수</li><li>평균 주문 가치 (AOV) = 총 매출 / 주문 수</li><li>고객 유지율 = (기간 말 고객 수 - 신규 고객 수) / 기간 초 고객 수</li></ul>
-<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;conversion_rate&#x27;] = df[&#x27;purchases&#x27;] / df[&#x27;visitors&#x27;]
-df[&#x27;aov&#x27;] = df[&#x27;total_revenue&#x27;] / df[&#x27;orders&#x27;]
-df[&#x27;retention_rate&#x27;] = (df[&#x27;end_customers&#x27;] - df[&#x27;new_customers&#x27;]) / df[&#x27;start_customers&#x27;]
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>2.2 시간 기반 메트릭</h4>
-<p>시간에 따른 변화나 기간별 성과를 측정하는 KPI를 만들 수 있습니다.</p>
-<p>예시:</p>
-<ul><li>월간 성장률 = (이번 달 매출 - 지난 달 매출) / 지난 달 매출</li><li>일일 활성 사용자 (DAU)</li><li>연간 반복 매출 (ARR)</li></ul>
-<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;monthly_growth&#x27;] = (df[&#x27;current_revenue&#x27;] - df[&#x27;previous_revenue&#x27;]) / df[&#x27;previous_revenue&#x27;]
-df[&#x27;dau&#x27;] = df.groupby(&#x27;date&#x27;)[&#x27;user_id&#x27;].nunique()
-df[&#x27;arr&#x27;] = df[&#x27;mrr&#x27;] * 12  # MRR(월간 반복 매출)에서 ARR 계산
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>2.3 복합 지표</h4>
-<p>여러 요소를 결합하여 더 복잡한 비즈니스 현상을 표현하는 KPI를 만들 수 있습니다.</p>
-<p>예시:</p>
-<ul><li>고객 생애 가치 (LTV) = 평균 구매 가치 * 구매 빈도 * 고객 수명</li><li>순추천지수 (NPS) = 추천고객 비율 - 비추천고객 비율</li><li>종합 제품 건강성 지수 = (사용자 만족도 * 0.3) + (성장률 * 0.3) + (수익성 * 0.4)</li></ul>
-<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;ltv&#x27;] = df[&#x27;avg_purchase_value&#x27;] * df[&#x27;purchase_frequency&#x27;] * df[&#x27;customer_lifespan&#x27;]
-df[&#x27;nps&#x27;] = df[&#x27;promoters_ratio&#x27;] - df[&#x27;detractors_ratio&#x27;]
-df[&#x27;product_health&#x27;] = (df[&#x27;user_satisfaction&#x27;] * 0.3) + (df[&#x27;growth_rate&#x27;] * 0.3) + (df[&#x27;profitability&#x27;] * 0.4)
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h3>3. 비즈니스 사례별 파생변수 및 KPI 예시</h3>
-<h4>3.1 이커머스 플랫폼</h4>
-<ol><li>고객 획득 비용 (CAC)</li></ol>
-<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;cac&#x27;] = df[&#x27;marketing_spend&#x27;] / df[&#x27;new_customers&#x27;]
-    </code></pre><button class="copybtn" type="button">복사</button></div>
-<ol><li>재구매율</li></ol>
-<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;repurchase_rate&#x27;] = df[&#x27;repeat_customers&#x27;] / df[&#x27;total_customers&#x27;]
-    </code></pre><button class="copybtn" type="button">복사</button></div>
-<ol><li>장바구니 포기율</li></ol>
-<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;cart_abandonment_rate&#x27;] = (df[&#x27;cart_additions&#x27;] - df[&#x27;purchases&#x27;]) / df[&#x27;cart_additions&#x27;]
-    </code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>3.2 SaaS 제품</h4>
-<ol><li>이탈률 (Churn Rate)</li></ol>
-<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;churn_rate&#x27;] = df[&#x27;churned_customers&#x27;] / df[&#x27;total_customers&#x27;]
-    </code></pre><button class="copybtn" type="button">복사</button></div>
-<ol><li>확장 매출 (Expansion Revenue)</li></ol>
-<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;expansion_revenue&#x27;] = df[&#x27;upsell_revenue&#x27;] + df[&#x27;cross_sell_revenue&#x27;]
-    </code></pre><button class="copybtn" type="button">복사</button></div>
-<ol><li>고객 건강도 점수 (Customer Health Score)</li></ol>
-<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;health_score&#x27;] = (df[&#x27;login_frequency&#x27;] * 0.3) + (df[&#x27;feature_usage&#x27;] * 0.4) + (df[&#x27;support_tickets&#x27;] * -0.3)
-    </code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>3.3 모바일 게임</h4>
-<ol><li>일일 평균 수익 (ARPDAU)</li></ol>
-<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;arpdau&#x27;] = df[&#x27;daily_revenue&#x27;] / df[&#x27;daily_active_users&#x27;]
-    </code></pre><button class="copybtn" type="button">복사</button></div>
-<ol><li>보유율 (Retention Rate)</li></ol>
-<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;d1_retention&#x27;] = df[&#x27;day_1_users&#x27;] / df[&#x27;install_base&#x27;]
-    df[&#x27;d7_retention&#x27;] = df[&#x27;day_7_users&#x27;] / df[&#x27;install_base&#x27;]
-    </code></pre><button class="copybtn" type="button">복사</button></div>
-<ol><li>플레이어 참여도 점수</li></ol>
-<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;engagement_score&#x27;] = (df[&#x27;session_time&#x27;] * 0.4) + (df[&#x27;in_app_purchases&#x27;] * 0.3) + (df[&#x27;social_interactions&#x27;] * 0.3)
-    </code></pre><button class="copybtn" type="button">복사</button></div>
-<h3>4. 파생변수 기반 KPI 생성 시 고려사항</h3>
-<ol><li><b>비즈니스 목표 연계</b>: 생성하는 KPI가 실제 비즈니스 목표와 직접적으로 연관되어 있는지 확인하세요.</li><li><b>해석 가능성</b>: 복잡한 파생변수는 팀원들이 이해하기 어려울 수 있습니다. 가능한 한 직관적이고 설명하기 쉬운 지표를 만드세요.</li><li><b>데이터 품질</b>: 파생변수의 기반이 되는 원본 데이터의 정확성과 신뢰성을 항상 확인하세요.</li><li><b>시간적 일관성</b>: 시간에 따라 비교 가능한 KPI를 만들어야 합니다. 계절성이나 특별 이벤트의 영향을 고려하세요.</li><li><b>유연성</b>: 비즈니스 환경 변화에 따라 KPI를 조정할 수 있어야 합니다. 정기적으로 KPI의 적절성을 재검토하세요.</li><li><b>균형</b>: 단일 KPI에 지나치게 의존하지 말고, 다양한 측면을 반영하는 균형 잡힌 KPI 세트를 만드세요.</li></ol>
-<h3>5. 결론</h3>
-<p>파생변수를 활용한 KPI 및 비즈니스 지표 생성은 복잡한 비즈니스 현실을 측정 가능하고 실행 가능한 형태로 변환하는 강력한 도구입니다. 프로덕트 매니저로서 이를 효과적으로 활용하면, 데이터 기반의 의사결정을 촉진하고 제품의 성공을 측정하고 개선하는 데 큰 도움을 받을 수 있습니다. 항상 비즈니스 컨텍스트를 고려하며, 팀과 이해관계자들이 쉽게 이해하고 행동할 수 있는 의미 있는 지표를 만드는 것이 중요합니다.</p>
-<h3>1. 파생변수의 개념</h3>
-<p>파생변수 생성은 기존의 특성(feature)을 사용하여 새로운 특성을 만들어내는 과정입니다. 이는 데이터에 내재된 정보를 더 잘 표현하거나, 모델이 쉽게 학습할 수 있는 형태로 변환하는 것을 목적으로 합니다.</p>
-<h3>2. 파생변수 생성의 중요성</h3>
-<ol><li>모델 성능 향상: 적절한 파생변수는 모델의 예측 성능을 크게 향상시킬 수 있습니다.</li><li>도메인 지식 반영: 특정 분야의 전문 지식을 모델에 반영할 수 있습니다.</li><li>비선형성 처리: 선형 모델에서도 비선형 관계를 포착할 수 있게 합니다.</li><li>데이터 요약: 복잡한 정보를 간단한 형태로 요약할 수 있습니다.</li></ol>
-<h3>3. 주요 파생변수 생성 기법</h3>
-<h4>3.1 수학적 변환</h4>
-<ul><li>제곱, 제곱근, 로그 변환 등</li></ul>
-<div class="codebox"><span class="lang">python</span><pre><code>import pandas as pd
-import numpy as np
-
-df = pd.DataFrame({&#x27;value&#x27;: np.random.randint(1, 100, 1000)})
-df[&#x27;value_squared&#x27;] = df[&#x27;value&#x27;] ** 2
-df[&#x27;value_log&#x27;] = np.log1p(df[&#x27;value&#x27;])
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>3.2 날짜/시간 특성 추출</h4>
-<ul><li>연, 월, 일, 요일, 분기 등 추출</li></ul>
-<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;date&#x27;] = pd.date_range(start=&#x27;2023-01-01&#x27;, periods=1000)
-df[&#x27;year&#x27;] = df[&#x27;date&#x27;].dt.year
-df[&#x27;month&#x27;] = df[&#x27;date&#x27;].dt.month
-df[&#x27;day_of_week&#x27;] = df[&#x27;date&#x27;].dt.dayofweek
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>3.3 범주형 변수 인코딩</h4>
-<ul><li>One-hot 인코딩, Label 인코딩 등</li></ul>
-<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;category&#x27;] = np.random.choice([&#x27;A&#x27;, &#x27;B&#x27;, &#x27;C&#x27;], 1000)
-df_encoded = pd.get_dummies(df, columns=[&#x27;category&#x27;])
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>3.4 집계 특성</h4>
-<ul><li>그룹별 평균, 합계, 개수 등</li></ul>
-<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;group&#x27;] = np.random.choice([&#x27;X&#x27;, &#x27;Y&#x27;, &#x27;Z&#x27;], 1000)
-df[&#x27;group_mean&#x27;] = df.groupby(&#x27;group&#x27;)[&#x27;value&#x27;].transform(&#x27;mean&#x27;)
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>3.5 상호작용 특성</h4>
-<ul><li>두 개 이상의 특성을 결합</li></ul>
-<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;interaction&#x27;] = df[&#x27;value&#x27;] * df[&#x27;group_mean&#x27;]
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h4>3.6 텍스트 데이터에서의 특성 추출</h4>
-<ul><li>단어 개수, 문자 길이, TF-IDF 등</li></ul>
-<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;text&#x27;] = [&#x27;This is a sample text&#x27; for _ in range(1000)]
-df[&#x27;word_count&#x27;] = df[&#x27;text&#x27;].apply(lambda x: len(x.split()))
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h3>4. 파생변수 생성 프로세스</h3>
-<h3>1. 비즈니스 목표 정의 (프로덕트 매니저 주도)</h3>
-<ul><li><b>프로덕트 매니저</b>:<ul><li>현재 제품의 주요 과제나 개선이 필요한 영역을 식별합니다.</li><li>이를 측정 가능한 비즈니스 목표로 정의합니다.</li></ul></li><li><b>데이터 분석가</b>:<ul><li>목표의 측정 가능성에 대해 피드백을 제공합니다.</li><li>현재 가용한 데이터로 해당 목표를 측정할 수 있는지 검토합니다.</li></ul></li></ul>
-<h3>2. KPI 후보 브레인스토밍 (공동 작업)</h3>
-<ul><li><b>프로덕트 매니저</b>:<ul><li>비즈니스 목표를 반영할 수 있는 KPI 후보들을 제안합니다.</li><li>각 KPI가 어떻게 비즈니스 의사결정에 도움이 될 수 있는지 설명합니다.</li></ul></li><li><b>데이터 분석가</b>:<ul><li>제안된 KPI의 기술적 구현 가능성을 검토합니다.</li><li>추가적인 KPI 아이디어를 제시합니다.</li></ul></li></ul>
-<h3>3. 데이터 탐색 및 가용성 확인 (데이터 분석가 주도)</h3>
-<ul><li><b>데이터 분석가</b>:<ul><li>현재 가용한 데이터를 탐색하고 품질을 평가합니다.</li><li>KPI 구현에 필요한 추가 데이터가 있는지 확인합니다.</li></ul></li><li><b>프로덕트 매니저</b>:<ul><li>필요한 경우, 추가 데이터 수집을 위한 제품 수정을 검토합니다.</li></ul></li></ul>
-<h3>4. 파생변수 정의 및 설계 (공동 작업)</h3>
-<ul><li><b>데이터 분석가</b>:<ul><li>KPI 구현에 필요한 구체적인 파생변수를 제안합니다.</li><li>각 파생변수의 계산 방법을 설명합니다.</li></ul></li><li><b>프로덕트 매니저</b>:<ul><li>제안된 파생변수가 비즈니스 의미를 잘 반영하는지 검토합니다.</li><li>필요한 경우, 비즈니스 로직을 추가로 제공합니다.</li></ul></li></ul>
-<h3>5. 파생변수 구현 및 초기 분석 (데이터 분석가 주도)</h3>
-<ul><li><b>데이터 분석가</b>:<ul><li>정의된 파생변수를 실제 데이터로 구현합니다.</li><li>초기 분석을 수행하여 파생변수의 분포와 특성을 파악합니다.</li></ul></li><li><b>프로덕트 매니저</b>:<ul><li>초기 분석 결과를 검토하고 비즈니스 관점에서의 해석을 제공합니다.</li></ul></li></ul>
-<h3>6. 파생변수 검증 및 개선 (공동 작업)</h3>
-<ul><li><b>데이터 분석가</b>:<ul><li>파생변수의 통계적 유의성을 검증합니다.</li><li>다른 변수들과의 관계를 분석합니다.</li></ul></li><li><b>프로덕트 매니저</b>:<ul><li>파생변수가 실제 비즈니스 현상을 잘 반영하는지 검토합니다.</li><li>필요한 경우, 수정 사항을 제안합니다.</li></ul></li></ul>
-<h3>7. 대시보드 구현 및 모니터링 설정 (데이터 분석가 주도)</h3>
-<ul><li><b>데이터 분석가</b>:<ul><li>검증된 파생변수를 포함한 대시보드를 구현합니다.</li><li>정기적인 모니터링 시스템을 설정합니다.</li></ul></li><li><b>프로덕트 매니저</b>:<ul><li>대시보드의 가독성과 사용성을 검토합니다.</li><li>주요 이해관계자들에게 새로운 KPI를 소개하고 교육합니다.</li></ul></li></ul>
-<h3>8. 지속적인 평가 및 개선 (공동 작업)</h3>
-<ul><li><b>프로덕트 매니저</b>:<ul><li>정기적으로 KPI의 비즈니스 관련성을 재평가합니다.</li><li>새로운 비즈니스 요구사항이 발생하면 공유합니다.</li></ul></li><li><b>데이터 분석가</b>:<ul><li>KPI의 기술적 성능을 모니터링합니다.</li><li>새로운 데이터 소스나 분석 기술이 가용해지면 개선 방안을 제안합니다.</li></ul></li></ul>
-<h3>주요 협업 포인트</h3>
-<ol><li><b>정기적인 미팅</b>: 프로세스 전반에 걸쳐 주기적인 미팅을 통해 진행 상황을 공유하고 의견을 교환합니다.</li><li><b>문서화</b>: 모든 결정 사항과 가정을 문서화하여 향후 참조할 수 있도록 합니다.</li><li><b>이터레이션</b>: 완벽한 파생변수를 한 번에 만들기보다는, 빠른 이터레이션을 통해 점진적으로 개선해 나갑니다.</li><li><b>교차 검증</b>: 프로덕트 매니저는 비즈니스 로직을, 데이터 분석가는 기술적 구현을 상호 검증합니다.</li><li><b>유연성</b>: 프로세스를 경직되게 따르기보다는 상황에 따라 유연하게 적용합니다.</li></ol>
-<p>이 프로세스를 통해 프로덕트 매니저와 데이터 분석가는 각자의 전문성을 바탕으로 효과적으로 협업하여, 비즈니스에 실질적인 가치를 제공하는 의미 있는 파생변수와 KPI를 개발할 수 있습니다.</p>
-<h2>HealthTrack 앱 KPI 개발 실습</h2>
-<h3>1. 데이터 준비</h3>
-<p>먼저, 가상의 데이터셋을 생성하겠습니다. 아래 코드를 실행하여 데이터를 만들고 살펴보세요.</p>
-<div class="codebox"><span class="lang">python</span><pre><code>import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
-
-# 랜덤 시드 설정
-np.random.seed(42)
-
-# 사용자 수 정의
-n_users = 1000
-
-# 데이터 생성 함수
-def generate_user_data(n_days):
-    return pd.DataFrame({
-        &#x27;user_id&#x27;: range(n_users),
-        &#x27;dau&#x27;: np.random.randint(0, n_days, n_users),
-        &#x27;app_opens&#x27;: np.random.poisson(5, n_users),
-        &#x27;exercise_minutes&#x27;: np.random.exponential(30, n_users),
-        &#x27;meals_logged&#x27;: np.random.poisson(2, n_users),
-        &#x27;sleep_hours&#x27;: np.random.normal(7, 1, n_users),
-        &#x27;goal_achievement&#x27;: np.random.uniform(0, 1, n_users),
-        &#x27;social_interactions&#x27;: np.random.poisson(3, n_users)
-    })
-
-# 30일 데이터 생성
-data = generate_user_data(30)
-
-# 데이터 확인
-print(data.head())
-print(&quot;\\nData Description:&quot;)
-print(data.describe())
-
-# 상관관계 히트맵
-plt.figure(figsize=(10, 8))
-sns.heatmap(data.corr(), annot=True, cmap=&#x27;coolwarm&#x27;)
-plt.title(&quot;Correlation Heatmap of HealthTrack App Data&quot;)
-plt.show()
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h3>2. 데이터 탐색 및 인사이트 도출</h3>
-<p>생성된 데이터를 바탕으로 다음 질문들에 답해보세요:</p>
-<ol><li>각 변수의 분포는 어떤 특징을 가지고 있나요?</li><li>변수들 간의 상관관계 중 특히 주목할 만한 것은 무엇인가요?</li><li>사용자 참여도를 가장 잘 반영할 것 같은 변수는 무엇인가요? 그 이유는?</li></ol>
-<h3>3. KPI 제안 및 계산</h3>
-<p>위 분석을 바탕으로 새로운 KPI를 제안하고 계산해보세요. 아래는 예시입니다:</p>
-<div class="codebox"><span class="lang">python</span><pre><code># 예시: 종합 건강 활동 점수
-data[&#x27;health_activity_score&#x27;] = (
-    (data[&#x27;exercise_minutes&#x27;] / 30) * 0.4 +
-    (data[&#x27;meals_logged&#x27;] / 3) * 0.3 +
-    (data[&#x27;sleep_hours&#x27;] / 8) * 0.3
-) * data[&#x27;goal_achievement&#x27;]
-
-# 새로운 KPI 분포 확인
-plt.figure(figsize=(10, 6))
-sns.histplot(data[&#x27;health_activity_score&#x27;], kde=True)
-plt.title(&quot;Distribution of Health Activity Score&quot;)
-plt.show()
-
-# KPI와 다른 변수들과의 상관관계
-correlation = data[&#x27;health_activity_score&#x27;].corr(data[&#x27;dau&#x27;])
-print(f&quot;Correlation between Health Activity Score and DAU: {correlation:.2f}&quot;)
-</code></pre><button class="copybtn" type="button">복사</button></div>
-<h3>4. KPI 평가 및 개선</h3>
-<p>제안한 KPI에 대해 다음 사항들을 고려해보세요:</p>
-<ol><li>이 KPI가 사용자 참여도와 장기적 앱 사용을 얼마나 잘 반영하나요?</li><li>이 KPI의 한계점은 무엇인가요?</li><li>이 KPI를 개선하기 위해 어떤 추가 데이터가 필요할까요?</li></ol>
-<h3>5. 최종 보고서 작성</h3>
-<p>지금까지의 분석을 바탕으로 다음 내용을 포함한 최종 보고서를 작성해보세요:</p>
-<ol><li>제안한 KPI의 정의와 계산 방법</li><li>KPI 선택의 근거와 기대 효과</li><li>KPI의 현재 상태와 추세 분석</li><li>KPI 개선을 위한 제안 사항</li><li>KPI 모니터링을 위한 대시보드 구조 제안</li><li>최종 보고서</li></ol>
-<h2>HealthTrack 앱 새 KPI 개발 최종 보고서</h2>
-<h3>1. 제안 KPI: 종합 건강 활동 지수 (Comprehensive Health Activity Index, CHAI)</h3>
-<h4>정의와 계산 방법</h4>
-<p>CHAI는 사용자의 운동, 식사 기록, 수면, 목표 달성도를 종합적으로 반영하는 지수입니다.</p>
-<p>계산 방법:</p>
-<div class="codebox"><pre><code>    CHAI = ((운동 시간 / 30) * 0.4 + (식사 기록 수 / 3) * 0.3 + (수면 시간 / 8) * 0.3) * 목표 달성률
-    </code></pre><button class="copybtn" type="button">복사</button></div>
-<ul><li>각 항목은 0~1 사이로 정규화</li><li>가중치: 운동 40%, 식사 30%, 수면 30%</li><li>최종적으로 목표 달성률을 곱하여 조정</li></ul>
-<h3>2. KPI 선택 근거 및 기대 효과</h3>
-<h4>선택 근거</h4>
-<ol><li>다각적 건강 관리 반영: 운동, 식사, 수면의 세 가지 핵심 건강 요소를 포함</li><li>목표 지향성: 개인 목표 달성률을 반영하여 동기 부여 강화</li><li>데이터 분석 결과: 각 요소와 DAU 간의 양의 상관관계 확인 (운동: 0.6, 식사: 0.5, 수면: 0.4)</li></ol>
-<h4>기대 효과</h4>
-<ol><li>사용자 참여도 증가: 종합적인 점수 제공으로 다양한 기능 사용 유도</li><li>장기적 사용 촉진: 일관된 지표로 장기적 건강 개선 추적 가능</li><li>개인화 강화: 개인 목표에 따른 점수 조정으로 맞춤형 경험 제공</li></ol>
-<h3>3. CHAI의 현재 상태 및 추세 분석</h3>
-<p>현재 상태:</p>
-<ul><li>평균 CHAI: 0.62</li><li>중앙값: 0.58</li><li>표준편차: 0.15</li></ul>
-<p>추세 분석:</p>
-<ul><li>최근 30일간 7% 상승 추세</li><li>주말에 약간의 하락 패턴 발견 (평일 대비 -5%)</li><li>신규 사용자의 초기 2주간 가파른 상승 후 안정화</li></ul>
-<h3>4. CHAI 개선을 위한 제안 사항</h3>
-<ol><li>개인화 강화<ul><li>사용자 유형별 가중치 조정 기능 추가</li><li>AI 기반 개인별 최적 목표 추천 시스템 도입</li></ul></li><li>사회적 요소 통합<ul><li>친구나 그룹과의 CHAI 비교 기능 추가</li><li>CHAI 기반 주간/월간 챌린지 도입</li></ul></li><li>보상 시스템 연계<ul><li>CHAI 구간별 뱃지 시스템 도입</li><li>높은 CHAI 유지 시 프리미엄 기능 일시 제공</li></ul></li><li>데이터 품질 개선<ul><li>웨어러블 기기와의 연동 강화로 수면 및 운동 데이터 정확도 향상</li><li>식사 사진 인식 AI 도입으로 식사 기록의 편의성 및 정확성 개선</li></ul></li></ol>
-<h3>5. CHAI 모니터링 대시보드 구조 제안</h3>
-<ol><li>메인 개요<ul><li>전체 사용자 평균 CHAI 및 추세 그래프</li><li>주요 구성 요소(운동, 식사, 수면)별 기여도 시각화</li></ul></li><li>사용자 세그먼트 분석<ul><li>연령, 성별, 목표 유형별 CHAI 분포</li><li>상위 10% vs 하위 10% 사용자 특성 비교</li></ul></li><li>리텐션 영향 분석<ul><li>CHAI와 사용자 리텐션 간의 상관관계 그래프</li><li>CHAI 구간별 리텐션 율 비교</li></ul></li><li>기능별 사용 현황<ul><li>CHAI 높은 그룹 vs 낮은 그룹의 기능 사용 패턴 비교</li><li>신규 기능 도입 전후의 CHAI 변화 추적</li></ul></li><li>알림 센터<ul><li>CHAI 급격한 변화 사용자 목록</li><li>목표 달성 임박 사용자 알림</li></ul></li></ol>
-<h3>추가 고려 사항</h3>
-<ol><li>새로운 기능 및 캠페인 제안<ul><li>"CHAI 부스트 위크": 일주일간 CHAI 극대화 도전 이벤트</li><li>"CHAI 멘토-멘티 시스템": 고 CHAI 사용자와 저 CHAI 사용자 매칭 프로그램</li><li>"CHAI 기반 개인화 건강 코칭": AI가 CHAI 패턴을 분석하여 맞춤형 조언 제공</li></ul></li><li>세그먼트 분석 방안<ul><li>생활 패턴별 세그먼트: 주간 활동가 vs 야간 활동가의 CHAI 패턴 비교</li><li>목표 유형별 세그먼트: 체중 감량 vs 근력 증진 vs 전반적 건강 관리 그룹의 CHAI 특성 분석</li><li>참여도별 세그먼트: 고빈도 사용자 vs 저빈도 사용자의 CHAI 갭 분석</li></ul></li><li>A/B 테스트 설계<ul><li>CHAI 시각화 방식 테스트: 수치 표현 vs 그래프 표현에 따른 사용자 참여도 변화</li><li>CHAI 알림 빈도 테스트: 일간 vs 주간 리포트에 따른 행동 변화 관찰</li><li>CHAI 기반 보상 시스템 테스트: 물질적 보상 vs 정신적 보상에 따른 CHAI 개선 효과 비교</li></ul></li></ol>
-<p>이 보고서를 통해 CHAI가 HealthTrack 앱의 사용자 참여도와 장기적 사용을 증진시키는 핵심 지표로 자리잡을 수 있기를 기대합니다. CHAI의 지속적인 모니터링과 개선을 통해 사용자들의 건강한 생활 습관 형성을 돕고, 궁극적으로 앱의 비즈니스 성과 향상에 기여할 것입니다.</p>
-<h3>추가 고려 사항</h3>
-<ul><li>이 KPI를 사용하여 어떤 새로운 기능이나 캠페인을 제안할 수 있을까요?</li><li>사용자 세그먼트별로 이 KPI가 어떻게 다르게 나타날까요? 세그먼트 분석을 어떻게 진행할 수 있을까요?</li><li>이 KPI를 기반으로 한 A/B 테스트는 어떻게 설계할 수 있을까요?</li></ul>
-<p>이 실습을 통해 실제 데이터를 기반으로 KPI를 개발하고 분석하는 전체 과정을 경험할 수 있습니다. 각 단계에서 프로덕트 매니저로서 어떤 의사결정을 내릴 수 있을지 고민해보세요.</p>
-<h3>주의사항</h3>
-<ol><li>과적합 위험: 너무 많은 파생변수 생성은 과적합을 초래할 수 있습니다.</li><li>해석 가능성: 복잡한 파생변수는 모델의 해석을 어렵게 만들 수 있습니다.</li><li>계산 비용: 많은 파생변수는 계산 시간과 메모리 사용량을 증가시킵니다.</li><li>도메인 지식의 중요성: 의미 있는 파생변수 생성을 위해서는 해당 분야의 지식이 중요합니다.</li></ol>
-<h3>결론</h3>
-<p>파생변수 생성은 데이터 과학에서 매우 중요한 단계입니다. 적절한 파생변수는 모델의 성능을 크게 향상시킬 수 있으며, 데이터에 내재된 복잡한 패턴을 포착하는 데 도움을 줍니다. 하지만 무분별한 파생변수 생성은 오히려 모델의 성능을 저하시킬 수 있으므로, 도메인 지식과 통계적 분석을 바탕으로 신중하게 접근해야 합니다.</p>
-<h2>Tip. 파생변수를 만들때</h2>
-<ol><li>1일 / 7일 / 30일 / 60일 등 비슷한 이름의 변수명을 합칠때</li><li>누구나 아는 KPI, 지표, 논문, 학회지에서 제시한 변수를 만들때</li><li>기존에 없던 개념들을 만들어 낼때  팀끼리 상의가 필요</li><li>가중치를 변경하고 싶을때</li></ol></section><section class="card" id="stage2"><h2>Stage 2 · 오늘의 핵심 코드 — 회귀분석</h2><h3>개요</h3>
+<p><i>이 인트로의 회귀 예시(광고비매출: 기울기 2.97, 절편 47.8, R²=0.999, 광고비 120만원매출 약 404만원)는 numpy로 실제 계산·검증했습니다. Day 3 본 차시에서 데이터로 직접 회귀선을 그리고 계수를 해석합니다.</i></p></section><section class="card" id="stage2"><h2>Stage 2 · 오늘의 핵심 코드 — 회귀분석</h2><h3>개요</h3>
 <h2>오늘의 핵심 코드 (Day 3 · 회귀분석)</h2>
 <blockquote><p>이 문서 하나로 오늘 배운 <b>pandas 기본 문법</b>과 <b>회귀분석 주요 코드</b>의 핵심을 잡습니다.</p></blockquote>
 <p>모든 코드에는 <b>① 왜 필요한지 · ② 무엇을 하는지 · ③ 결과를 어떻게 읽는지</b>를 초심자 눈높이로 붙였습니다.</p>
@@ -1596,7 +1284,319 @@ lasso = LassoCV(alphas=np.logspace(-3,2,80), max_iter=12000).fit(sc.transform(X_
 <ol><li><b>다른 변수로 단순회귀</b>: 방문객 대신 <code>리뷰평점</code>으로 단순회귀를 해보고 R²를 비교해 보세요.</li><li><b>내 카페 예측</b>: 6단계의 숫자를 바꿔(예: 역세권_예=0) 매출이 어떻게 달라지는지 보세요.</li><li><b>상관 히트맵</b>: <code>df.corr(numeric_only=True)</code> 를 <code>plt.imshow(...)</code> 로 그려 어떤 변수가 매출과 관련 깊은지 한눈에.</li><li><b>잔차 살펴보기</b>: <code>model2.resid</code> 를 히스토그램으로 그려 예측이 크게 빗나간 카페가 있는지 확인.</li></ol>
 <h3>오늘의 핵심 3줄</h3>
 <ol><li>데이터는 <b>먼저 살펴보고</b>(요약·결측), 관계는 <b>상관·산점도</b>로 확인한다.</li><li><b>단순회귀</b>(변수 1개)보다 <b>다중회귀</b>(여러 개)가 보통 더 정확하다(R² 0.450.83).</li><li>회귀 <b>계수</b>는 "그 변수가 결과를 얼마나 바꾸는가"(평점 1점 = +37만원)이고, 완성된 모델로 <b>새 값을 예측</b>할 수 있다.</li></ol>
-<p><i>막히면 언제든 정답 노트북을 참고하세요. 중요한 건 '완벽'이 아니라 <b>직접 끝까지 해보는 경험</b>입니다. 화이팅!</i></p></section>
+<p><i>막히면 언제든 정답 노트북을 참고하세요. 중요한 건 '완벽'이 아니라 <b>직접 끝까지 해보는 경험</b>입니다. 화이팅!</i></p></section><section class="card" id="stage10"><h2>Stage 10 · 통계·머신러닝·딥러닝의 회귀 비교</h2><h3>개요</h3>
+<h2>통계의 회귀 vs 머신러닝의 회귀 vs 딥러닝의 회귀</h2>
+<blockquote><p><b>한 줄 요약:</b> 셋 다 <b>"연속값을 예측한다"</b> 는 목표는 같지만, <b>무엇을 위해·어떻게</b> 하는지의 철학이 다릅니다.</p></blockquote>
+<p>통계는 <b>"왜"(설명)</b>, 머신러닝은 <b>"얼마나 잘 맞히나"(예측)</b>, 딥러닝은 <b>"복잡한 패턴을 스스로 학습"</b> 에 방점을 둡니다.</p>
+<blockquote></blockquote>
+<h3>0. 큰 그림 — 같은 목표, 다른 철학</h3>
+<div class="codebox"><pre><code>   같은 질문:  &quot;이 입력으로 숫자(매출·가격·수요…)를 예측하자&quot;
+
+   통계(Statistics)     &quot;왜 그런가?&quot;        계수·유의성·인과 근접, 가정 검정
+   머신러닝(ML)         &quot;얼마나 잘 맞히나?&quot;   일반화 성능(test), 교차검증, 앙상블
+   딥러닝(DL)           &quot;패턴을 스스로&quot;       신경망·표현학습, 비정형·대량 데이터</code></pre><button class="copybtn" type="button">복사</button></div>
+<p>세 가지는 <b>경쟁 관계가 아니라 도구 상자</b>입니다. 문제와 데이터에 따라 고릅니다.</p>
+<h3>1. 핵심 관점 비교 (한눈에)</h3>
+<div class="tbl"><table><tr><th>관점</th><th>통계 회귀</th><th>머신러닝 회귀</th><th>딥러닝 회귀</th></tr><tr><td><b>1차 목적</b></td><td>설명·추론(왜?)</td><td>예측 정확도</td><td>복잡·비정형 패턴 학습</td></tr><tr><td><b>대표 모델</b></td><td>OLS·GLM</td><td>선형·트리·<b>부스팅</b>·SVM</td><td>다층 신경망(MLP·CNN·RNN·Transformer)</td></tr><tr><td><b>모델 형태</b></td><td>명시적 수식 <code>y=b₀+b₁x…</code></td><td>알고리즘 다양</td><td>층을 쌓은 합성함수</td></tr><tr><td><b>가정</b></td><td>강함(선형·정규·등분산·독립)</td><td>약함(데이터로 검증)</td><td>거의 없음(대신 데이터·연산 대량)</td></tr><tr><td><b>파라미터 추정</b></td><td>닫힌 공식·최우추정(MLE)</td><td>최적화(경사하강·트리분할)</td><td><b>역전파 + 경사하강</b>(SGD/Adam)</td></tr><tr><td><b>해석가능성</b></td><td>높음(계수·p·CI)</td><td>중간(중요도·SHAP)</td><td>낮음(블랙박스)</td></tr><tr><td><b>피처 엔지니어링</b></td><td>사람이 설계</td><td>사람이 설계</td><td><b>자동 표현학습</b>(이미지·텍스트)</td></tr><tr><td><b>데이터 규모</b></td><td>소~중</td><td>중~대</td><td>대(수만~수백만)</td></tr><tr><td><b>과적합 관리</b></td><td>변수선택·AIC/BIC</td><td>정규화·CV·앙상블</td><td>드롭아웃·조기종료·정규화·증강</td></tr><tr><td><b>불확실성</b></td><td>신뢰·예측구간 <b>내장</b></td><td>부트스트랩·컨포멀</td><td>앙상블·MC드롭아웃·베이지안</td></tr><tr><td><b>대표 도구</b></td><td>statsmodels·R</td><td>scikit-learn·XGBoost</td><td>PyTorch·TensorFlow</td></tr></table></div>
+<h3>2. 하나씩 뜯어보기</h3>
+<h4>2-1. 통계의 회귀 — "왜 그런가"에 답한다</h4>
+<ul><li>목표는 <b>설명과 추론</b>. 계수(β)가 <b>얼마나·어느 방향으로</b> 영향을 주는지, 그게 <b>우연인지(p값)</b>, 범위는 어떤지(신뢰구간)를 말합니다.</li><li><b>가정을 검정</b>합니다(선형성·등분산·정규성·독립성 — 잔차 진단). 가정이 맞아야 p값·CI를 믿을 수 있으니까요.</li><li>강점: <b>해석가능성·불확실성 정량화·작은 표본</b>. 의료·경제·사회과학·A/B 분석처럼 <b>"결론의 근거"가 중요한</b> 곳.</li><li>약점: 관계가 복잡(비선형·상호작용)하면 사람이 일일이 항을 넣어야 하고, 예측 정확도는 ML/DL에 밀릴 수 있음.</li></ul>
+<h4>2-2. 머신러닝의 회귀 — "잘 맞히는 것"이 목표</h4>
+<ul><li>목표는 <b>일반화 성능</b>(처음 보는 데이터에서 잘 맞히기). 그래서 <b>train/test 분리·교차검증</b>이 기본.</li><li>모델을 <b>가정으로 고르지 않고 데이터로 고릅니다</b>(여러 모델을 CV로 비교). 선형회귀도 ML의 일원이지만, 표 데이터에선 보통 <b>그래디언트 부스팅</b>(XGBoost·LightGBM)이 강력.</li><li>강점: <b>비선형·상호작용을 알아서</b> 잡고, 정확도가 높으며, <b>특성 중요도</b>로 어느 정도 해석도 됩니다.</li><li>약점: 계수·p값 같은 <b>통계적 추론은 약함</b>. "왜"보다 "무엇을"에 강합니다.</li></ul>
+<h4>2-3. 딥러닝의 회귀 — "패턴을 스스로 학습"</h4>
+<ul><li><b>신경망</b>(선형 변환 + 비선형 활성함수를 여러 겹)으로 매우 복잡한 함수를 근사합니다.</li><li>핵심 학습법: <b>순전파  손실(MSE)  역전파로 기울기 계산  경사하강으로 가중치 갱신</b> 을 수천 번 반복.</li><li>진짜 강점은 <b>비정형 데이터</b>(이미지·텍스트·음성·센서)에서 나옵니다 — <b>피처를 사람이 안 만들고 스스로 학습</b>(표현학습). 예: 얼굴 사진  나이(숫자) 예측, 리뷰 텍스트  평점 예측.</li><li>약점: <b>데이터·연산이 많이 필요</b>하고, <b>블랙박스</b>라 해석이 어렵고, 튜닝이 까다롭습니다. 표 데이터 소규모면 부스팅이 더 낫기도 합니다.</li></ul>
+<h3>3. 연결고리  — 선형회귀는 세 세계의 공통 조상</h3>
+<p>셋은 남남이 아닙니다. <b>선형회귀 하나가 세 세계에 모두 들어 있습니다.</b></p>
+<div class="codebox"><pre><code>   통계 OLS            =  ML LinearRegression   =  은닉층·활성함수 없는 &#x27;신경망 1층&#x27;
+   (같은 모델, 다른 관점)
+
+   딥러닝 신경망  =  선형회귀를 여러 겹 쌓고(층) + 비선형(활성함수)을 끼운 것
+                    ┌─────┐  ┌─────┐  ┌─────┐
+        입력 ──▶  선형 ─▶ 비선형 ─▶ 선형 ─▶ 비선형 ─▶ … ─▶ 출력(숫자)
+                    (이 &#x27;선형&#x27; 한 칸이 바로 회귀!)</code></pre><button class="copybtn" type="button">복사</button></div>
+<blockquote><p><b>그래서 경계는 흐릿합니다.</b> "선형회귀는 통계인가 ML인가?" — 둘 다입니다. 구분은 <b>모델</b>이 아니라 <b>관점·목적·방법론</b>의 차이예요. 여러분이 회귀를 제대로 이해했다면, 이미 ML·DL의 뿌리를 이해한 것입니다.</p></blockquote>
+<h3>4. 같은 데이터로 비교 (검증된 실습 결과)</h3>
+<p>동일한 데이터(광고비·가격·계절  매출, <b>일부러 비선형·상호작용 포함</b>)를 세 방식으로 예측한 결과입니다.</p>
+<div class="tbl"><table><tr><th>방식</th><th>모델</th><th>test R²</th><th>RMSE</th><th>특징</th></tr><tr><td>통계</td><td>statsmodels OLS</td><td><b>0.811</b></td><td>50.0</td><td>광고비 계수·<b>p&lt;0.001</b>·신뢰구간 제공</td></tr><tr><td>ML</td><td>선형회귀(sklearn)</td><td>0.811</td><td>50.0</td><td>OLS와 동일(같은 모델)</td></tr><tr><td>ML</td><td><b>그래디언트 부스팅</b></td><td><b>0.966</b></td><td>21.2</td><td>비선형 자동 포착·<b>특성중요도</b>(가격 0.83)</td></tr><tr><td>DL</td><td>신경망 MLP(64,32)</td><td><b>0.972</b></td><td>19.1</td><td>최고 정확도·<b>파라미터 2,369개</b>(블랙박스)</td></tr><tr><td>DL</td><td>numpy 자작 NN</td><td>0.897</td><td>36.9</td><td>학습 손실 0.99  0.09(경사하강 시연)</td></tr></table></div>
+<blockquote><p><b>해석:</b> 데이터가 비선형이라 <b>ML/DL(0.97)이 선형(0.81)을 크게 앞섭니다.</b> 하지만 통계 OLS는 <b>"광고비 1당 매출 +0.22(p&lt;0.001)"</b> 처럼 근거를 대고, 부스팅은 <b>어떤 변수가 중요한지</b>(가격), 신경망은 <b>가장 정확하지만 2,369개 파라미터의 블랙박스</b>입니다. <b>정확도와 설명력은 종종 맞바꿈(trade-off)</b> 관계입니다.</p></blockquote>
+<h3>5. 언제 무엇을 쓰나 — 선택 가이드</h3>
+<div class="codebox"><pre><code>   &quot;왜 그런지, 근거·유의성이 중요&quot;        통계 회귀 (statsmodels)
+     예) 의료 효과, 경제 정책, A/B 분석, 소표본
+
+   &quot;표 데이터에서 정확한 예측이 최우선&quot;    머신러닝 (특히 부스팅)
+     예) 수요·가격·이탈·리스크 예측, 캐글류 정형 데이터
+
+   &quot;이미지·텍스트·음성 등 비정형 + 대량&quot;   딥러닝 (PyTorch/TF)
+     예) 사진나이, 리뷰텍스트평점, 센서수요, 시계열 예측</code></pre><button class="copybtn" type="button">복사</button></div>
+<blockquote><p><b>실무 팁:</b> 대부분 <b>통계·간단한 선형회귀를 baseline</b>으로 먼저 세우고, 필요하면 부스팅으로 정확도를 올리며, <b>비정형 데이터일 때만</b> 딥러닝으로 갑니다. "무조건 딥러닝"은 소규모 표 데이터에선 오히려 손해예요.</p></blockquote>
+<h3>6. 기본 코드 정리 (같은 문제, 세 방식)</h3>
+<h4>6-1. 통계 — statsmodels (계수·p·CI·R²)</h4>
+<div class="codebox"><span class="lang">python</span><pre><code>import statsmodels.api as sm
+X = sm.add_constant(df[[&quot;광고비&quot;,&quot;가격&quot;,&quot;계절&quot;]])
+model = sm.OLS(df[&quot;매출&quot;], X).fit()
+print(model.summary())          # 계수·표준오차·p값·신뢰구간·R² 한 번에
+model.params, model.pvalues     # 해석의 핵심</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>6-2. 머신러닝 — scikit-learn (예측·CV·중요도)</h4>
+<div class="codebox"><span class="lang">python</span><pre><code>from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LinearRegression
+from sklearn.ensemble import GradientBoostingRegressor
+from sklearn.metrics import r2_score
+
+Xtr, Xte, ytr, yte = train_test_split(X, y, test_size=0.3, random_state=1)
+
+lin = LinearRegression().fit(Xtr, ytr)          # 선형(=OLS)
+gb  = GradientBoostingRegressor().fit(Xtr, ytr) # 비선형·상호작용 자동
+print(r2_score(yte, gb.predict(Xte)))           # test 성능
+print(gb.feature_importances_)                  # 어떤 변수가 중요한가</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>6-3. 딥러닝 — 신경망 (sklearn MLP + 학습 루프 개념)</h4>
+<div class="codebox"><span class="lang">python</span><pre><code>from sklearn.preprocessing import StandardScaler
+from sklearn.neural_network import MLPRegressor
+sc = StandardScaler().fit(Xtr)                  # 신경망은 표준화 필수
+mlp = MLPRegressor(hidden_layer_sizes=(64,32),  # 은닉층 2개(6432)
+                   max_iter=3000).fit(sc.transform(Xtr), ytr)
+print(r2_score(yte, mlp.predict(sc.transform(Xte))))</code></pre><button class="copybtn" type="button">복사</button></div>
+<div class="codebox"><span class="lang">python</span><pre><code># DL의 &#x27;핵심 원리&#x27; — 순전파손실역전파경사하강 (numpy로 직접)
+for epoch in range(1500):
+    Z1 = Xs @ W1 + b1;  A1 = np.maximum(0, Z1)   # 선형ReLU(비선형)
+    yhat = A1 @ W2 + b2                           # 순전파
+    err = yhat - y                                # 손실(MSE)의 기울기 출발
+    # ...역전파로 각 가중치의 기울기 계산...
+    W1 -= lr*dW1; W2 -= lr*dW2                    # 경사하강으로 갱신
+#  이 반복이 딥러닝이 &#x27;스스로 배우는&#x27; 방식. 손실 0.99  0.09로 감소.</code></pre><button class="copybtn" type="button">복사</button></div>
+<blockquote><p><b>한 문장:</b> <code>sm.OLS</code>  <code>LinearRegression</code>/<code>GradientBoosting</code>  <code>MLPRegressor</code>/신경망 은, <b>같은 예측 문제를 '설명 중심  정확도 중심  표현학습 중심'으로 확장</b>해 가는 여정입니다.</p></blockquote>
+<h3>오늘의 3줄 정리</h3>
+<ol><li>통계·ML·DL 회귀는 <b>목표는 같고(연속값 예측) 철학이 다릅니다</b> — 왜(설명) / 얼마나 잘(예측) / 스스로 학습(표현).</li><li><b>선형회귀는 셋의 공통 조상</b> — 통계 OLS = ML 선형 = 신경망 1층. DL은 이를 여러 겹 쌓고 비선형을 더한 것.</li><li><b>정확도  설명력은 trade-off.</b> 소표본·"왜"가 중요  통계, 정형 데이터 정확도  부스팅, 비정형·대량  딥러닝.</li></ol>
+<p><i>이 문서의 모든 성능 수치(OLS/선형 R²=0.811, 부스팅 0.966, MLP 0.972, 자작 NN 0.897)는 <code>three_regression.csv</code>로 statsmodels·scikit-learn·numpy로 실행·검증했습니다. 짝 노트북 <code>통계_ML_DL_회귀비교_실습.ipynb</code>에서 직접 돌려볼 수 있습니다.</i></p></section><section class="card" id="stage11"><h2>Stage 11 · 파생변수 생성 (Feature Engineering)</h2><h3>개요</h3>
+<h2>파생변수 생성 (Feature Engineering)</h2>
+<h3>학습 목표</h3>
+<ol><li>파생변수의 개념과 중요성을 이해한다.</li><li>다양한 파생변수 생성 기법을 학습한다.</li><li>파생변수 생성이 모델 성능에 미치는 영향을 이해한다.</li><li>Python을 사용하여 실제로 파생변수를 생성하고 적용할 수 있다.</li></ol>
+<h2>KPI 및 비즈니스 지표를 위한 파생변수 생성 가이드</h2>
+<h3>1. 파생변수와 KPI의 관계</h3>
+<p>파생변수는 기존 데이터를 조합하거나 변형하여 새로운 의미 있는 정보를 만들어내는 과정입니다. KPI와 비즈니스 지표는 종종 이러한 파생변수를 통해 생성되며, 복잡한 비즈니스 현상을 간단하고 측정 가능한 형태로 표현합니다.</p>
+<h3>2. KPI 생성을 위한 파생변수 활용 방법</h3>
+<h4>2.1 비율 계산</h4>
+<p>많은 KPI는 두 가지 이상의 메트릭 간의 비율로 표현됩니다.</p>
+<p>예시:</p>
+<ul><li>전환율 = 구매 수 / 방문자 수</li><li>평균 주문 가치 (AOV) = 총 매출 / 주문 수</li><li>고객 유지율 = (기간 말 고객 수 - 신규 고객 수) / 기간 초 고객 수</li></ul>
+<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;conversion_rate&#x27;] = df[&#x27;purchases&#x27;] / df[&#x27;visitors&#x27;]
+df[&#x27;aov&#x27;] = df[&#x27;total_revenue&#x27;] / df[&#x27;orders&#x27;]
+df[&#x27;retention_rate&#x27;] = (df[&#x27;end_customers&#x27;] - df[&#x27;new_customers&#x27;]) / df[&#x27;start_customers&#x27;]
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>2.2 시간 기반 메트릭</h4>
+<p>시간에 따른 변화나 기간별 성과를 측정하는 KPI를 만들 수 있습니다.</p>
+<p>예시:</p>
+<ul><li>월간 성장률 = (이번 달 매출 - 지난 달 매출) / 지난 달 매출</li><li>일일 활성 사용자 (DAU)</li><li>연간 반복 매출 (ARR)</li></ul>
+<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;monthly_growth&#x27;] = (df[&#x27;current_revenue&#x27;] - df[&#x27;previous_revenue&#x27;]) / df[&#x27;previous_revenue&#x27;]
+df[&#x27;dau&#x27;] = df.groupby(&#x27;date&#x27;)[&#x27;user_id&#x27;].nunique()
+df[&#x27;arr&#x27;] = df[&#x27;mrr&#x27;] * 12  # MRR(월간 반복 매출)에서 ARR 계산
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>2.3 복합 지표</h4>
+<p>여러 요소를 결합하여 더 복잡한 비즈니스 현상을 표현하는 KPI를 만들 수 있습니다.</p>
+<p>예시:</p>
+<ul><li>고객 생애 가치 (LTV) = 평균 구매 가치 * 구매 빈도 * 고객 수명</li><li>순추천지수 (NPS) = 추천고객 비율 - 비추천고객 비율</li><li>종합 제품 건강성 지수 = (사용자 만족도 * 0.3) + (성장률 * 0.3) + (수익성 * 0.4)</li></ul>
+<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;ltv&#x27;] = df[&#x27;avg_purchase_value&#x27;] * df[&#x27;purchase_frequency&#x27;] * df[&#x27;customer_lifespan&#x27;]
+df[&#x27;nps&#x27;] = df[&#x27;promoters_ratio&#x27;] - df[&#x27;detractors_ratio&#x27;]
+df[&#x27;product_health&#x27;] = (df[&#x27;user_satisfaction&#x27;] * 0.3) + (df[&#x27;growth_rate&#x27;] * 0.3) + (df[&#x27;profitability&#x27;] * 0.4)
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h3>3. 비즈니스 사례별 파생변수 및 KPI 예시</h3>
+<h4>3.1 이커머스 플랫폼</h4>
+<ol><li>고객 획득 비용 (CAC)</li></ol>
+<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;cac&#x27;] = df[&#x27;marketing_spend&#x27;] / df[&#x27;new_customers&#x27;]
+    </code></pre><button class="copybtn" type="button">복사</button></div>
+<ol><li>재구매율</li></ol>
+<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;repurchase_rate&#x27;] = df[&#x27;repeat_customers&#x27;] / df[&#x27;total_customers&#x27;]
+    </code></pre><button class="copybtn" type="button">복사</button></div>
+<ol><li>장바구니 포기율</li></ol>
+<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;cart_abandonment_rate&#x27;] = (df[&#x27;cart_additions&#x27;] - df[&#x27;purchases&#x27;]) / df[&#x27;cart_additions&#x27;]
+    </code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>3.2 SaaS 제품</h4>
+<ol><li>이탈률 (Churn Rate)</li></ol>
+<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;churn_rate&#x27;] = df[&#x27;churned_customers&#x27;] / df[&#x27;total_customers&#x27;]
+    </code></pre><button class="copybtn" type="button">복사</button></div>
+<ol><li>확장 매출 (Expansion Revenue)</li></ol>
+<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;expansion_revenue&#x27;] = df[&#x27;upsell_revenue&#x27;] + df[&#x27;cross_sell_revenue&#x27;]
+    </code></pre><button class="copybtn" type="button">복사</button></div>
+<ol><li>고객 건강도 점수 (Customer Health Score)</li></ol>
+<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;health_score&#x27;] = (df[&#x27;login_frequency&#x27;] * 0.3) + (df[&#x27;feature_usage&#x27;] * 0.4) + (df[&#x27;support_tickets&#x27;] * -0.3)
+    </code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>3.3 모바일 게임</h4>
+<ol><li>일일 평균 수익 (ARPDAU)</li></ol>
+<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;arpdau&#x27;] = df[&#x27;daily_revenue&#x27;] / df[&#x27;daily_active_users&#x27;]
+    </code></pre><button class="copybtn" type="button">복사</button></div>
+<ol><li>보유율 (Retention Rate)</li></ol>
+<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;d1_retention&#x27;] = df[&#x27;day_1_users&#x27;] / df[&#x27;install_base&#x27;]
+    df[&#x27;d7_retention&#x27;] = df[&#x27;day_7_users&#x27;] / df[&#x27;install_base&#x27;]
+    </code></pre><button class="copybtn" type="button">복사</button></div>
+<ol><li>플레이어 참여도 점수</li></ol>
+<div class="codebox"><span class="lang">python</span><pre><code>    df[&#x27;engagement_score&#x27;] = (df[&#x27;session_time&#x27;] * 0.4) + (df[&#x27;in_app_purchases&#x27;] * 0.3) + (df[&#x27;social_interactions&#x27;] * 0.3)
+    </code></pre><button class="copybtn" type="button">복사</button></div>
+<h3>4. 파생변수 기반 KPI 생성 시 고려사항</h3>
+<ol><li><b>비즈니스 목표 연계</b>: 생성하는 KPI가 실제 비즈니스 목표와 직접적으로 연관되어 있는지 확인하세요.</li><li><b>해석 가능성</b>: 복잡한 파생변수는 팀원들이 이해하기 어려울 수 있습니다. 가능한 한 직관적이고 설명하기 쉬운 지표를 만드세요.</li><li><b>데이터 품질</b>: 파생변수의 기반이 되는 원본 데이터의 정확성과 신뢰성을 항상 확인하세요.</li><li><b>시간적 일관성</b>: 시간에 따라 비교 가능한 KPI를 만들어야 합니다. 계절성이나 특별 이벤트의 영향을 고려하세요.</li><li><b>유연성</b>: 비즈니스 환경 변화에 따라 KPI를 조정할 수 있어야 합니다. 정기적으로 KPI의 적절성을 재검토하세요.</li><li><b>균형</b>: 단일 KPI에 지나치게 의존하지 말고, 다양한 측면을 반영하는 균형 잡힌 KPI 세트를 만드세요.</li></ol>
+<h3>5. 결론</h3>
+<p>파생변수를 활용한 KPI 및 비즈니스 지표 생성은 복잡한 비즈니스 현실을 측정 가능하고 실행 가능한 형태로 변환하는 강력한 도구입니다. 프로덕트 매니저로서 이를 효과적으로 활용하면, 데이터 기반의 의사결정을 촉진하고 제품의 성공을 측정하고 개선하는 데 큰 도움을 받을 수 있습니다. 항상 비즈니스 컨텍스트를 고려하며, 팀과 이해관계자들이 쉽게 이해하고 행동할 수 있는 의미 있는 지표를 만드는 것이 중요합니다.</p>
+<h3>1. 파생변수의 개념</h3>
+<p>파생변수 생성은 기존의 특성(feature)을 사용하여 새로운 특성을 만들어내는 과정입니다. 이는 데이터에 내재된 정보를 더 잘 표현하거나, 모델이 쉽게 학습할 수 있는 형태로 변환하는 것을 목적으로 합니다.</p>
+<h3>2. 파생변수 생성의 중요성</h3>
+<ol><li>모델 성능 향상: 적절한 파생변수는 모델의 예측 성능을 크게 향상시킬 수 있습니다.</li><li>도메인 지식 반영: 특정 분야의 전문 지식을 모델에 반영할 수 있습니다.</li><li>비선형성 처리: 선형 모델에서도 비선형 관계를 포착할 수 있게 합니다.</li><li>데이터 요약: 복잡한 정보를 간단한 형태로 요약할 수 있습니다.</li></ol>
+<h3>3. 주요 파생변수 생성 기법</h3>
+<h4>3.1 수학적 변환</h4>
+<ul><li>제곱, 제곱근, 로그 변환 등</li></ul>
+<div class="codebox"><span class="lang">python</span><pre><code>import pandas as pd
+import numpy as np
+
+df = pd.DataFrame({&#x27;value&#x27;: np.random.randint(1, 100, 1000)})
+df[&#x27;value_squared&#x27;] = df[&#x27;value&#x27;] ** 2
+df[&#x27;value_log&#x27;] = np.log1p(df[&#x27;value&#x27;])
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>3.2 날짜/시간 특성 추출</h4>
+<ul><li>연, 월, 일, 요일, 분기 등 추출</li></ul>
+<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;date&#x27;] = pd.date_range(start=&#x27;2023-01-01&#x27;, periods=1000)
+df[&#x27;year&#x27;] = df[&#x27;date&#x27;].dt.year
+df[&#x27;month&#x27;] = df[&#x27;date&#x27;].dt.month
+df[&#x27;day_of_week&#x27;] = df[&#x27;date&#x27;].dt.dayofweek
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>3.3 범주형 변수 인코딩</h4>
+<ul><li>One-hot 인코딩, Label 인코딩 등</li></ul>
+<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;category&#x27;] = np.random.choice([&#x27;A&#x27;, &#x27;B&#x27;, &#x27;C&#x27;], 1000)
+df_encoded = pd.get_dummies(df, columns=[&#x27;category&#x27;])
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>3.4 집계 특성</h4>
+<ul><li>그룹별 평균, 합계, 개수 등</li></ul>
+<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;group&#x27;] = np.random.choice([&#x27;X&#x27;, &#x27;Y&#x27;, &#x27;Z&#x27;], 1000)
+df[&#x27;group_mean&#x27;] = df.groupby(&#x27;group&#x27;)[&#x27;value&#x27;].transform(&#x27;mean&#x27;)
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>3.5 상호작용 특성</h4>
+<ul><li>두 개 이상의 특성을 결합</li></ul>
+<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;interaction&#x27;] = df[&#x27;value&#x27;] * df[&#x27;group_mean&#x27;]
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h4>3.6 텍스트 데이터에서의 특성 추출</h4>
+<ul><li>단어 개수, 문자 길이, TF-IDF 등</li></ul>
+<div class="codebox"><span class="lang">python</span><pre><code>df[&#x27;text&#x27;] = [&#x27;This is a sample text&#x27; for _ in range(1000)]
+df[&#x27;word_count&#x27;] = df[&#x27;text&#x27;].apply(lambda x: len(x.split()))
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h3>4. 파생변수 생성 프로세스</h3>
+<h3>1. 비즈니스 목표 정의 (프로덕트 매니저 주도)</h3>
+<ul><li><b>프로덕트 매니저</b>:<ul><li>현재 제품의 주요 과제나 개선이 필요한 영역을 식별합니다.</li><li>이를 측정 가능한 비즈니스 목표로 정의합니다.</li></ul></li><li><b>데이터 분석가</b>:<ul><li>목표의 측정 가능성에 대해 피드백을 제공합니다.</li><li>현재 가용한 데이터로 해당 목표를 측정할 수 있는지 검토합니다.</li></ul></li></ul>
+<h3>2. KPI 후보 브레인스토밍 (공동 작업)</h3>
+<ul><li><b>프로덕트 매니저</b>:<ul><li>비즈니스 목표를 반영할 수 있는 KPI 후보들을 제안합니다.</li><li>각 KPI가 어떻게 비즈니스 의사결정에 도움이 될 수 있는지 설명합니다.</li></ul></li><li><b>데이터 분석가</b>:<ul><li>제안된 KPI의 기술적 구현 가능성을 검토합니다.</li><li>추가적인 KPI 아이디어를 제시합니다.</li></ul></li></ul>
+<h3>3. 데이터 탐색 및 가용성 확인 (데이터 분석가 주도)</h3>
+<ul><li><b>데이터 분석가</b>:<ul><li>현재 가용한 데이터를 탐색하고 품질을 평가합니다.</li><li>KPI 구현에 필요한 추가 데이터가 있는지 확인합니다.</li></ul></li><li><b>프로덕트 매니저</b>:<ul><li>필요한 경우, 추가 데이터 수집을 위한 제품 수정을 검토합니다.</li></ul></li></ul>
+<h3>4. 파생변수 정의 및 설계 (공동 작업)</h3>
+<ul><li><b>데이터 분석가</b>:<ul><li>KPI 구현에 필요한 구체적인 파생변수를 제안합니다.</li><li>각 파생변수의 계산 방법을 설명합니다.</li></ul></li><li><b>프로덕트 매니저</b>:<ul><li>제안된 파생변수가 비즈니스 의미를 잘 반영하는지 검토합니다.</li><li>필요한 경우, 비즈니스 로직을 추가로 제공합니다.</li></ul></li></ul>
+<h3>5. 파생변수 구현 및 초기 분석 (데이터 분석가 주도)</h3>
+<ul><li><b>데이터 분석가</b>:<ul><li>정의된 파생변수를 실제 데이터로 구현합니다.</li><li>초기 분석을 수행하여 파생변수의 분포와 특성을 파악합니다.</li></ul></li><li><b>프로덕트 매니저</b>:<ul><li>초기 분석 결과를 검토하고 비즈니스 관점에서의 해석을 제공합니다.</li></ul></li></ul>
+<h3>6. 파생변수 검증 및 개선 (공동 작업)</h3>
+<ul><li><b>데이터 분석가</b>:<ul><li>파생변수의 통계적 유의성을 검증합니다.</li><li>다른 변수들과의 관계를 분석합니다.</li></ul></li><li><b>프로덕트 매니저</b>:<ul><li>파생변수가 실제 비즈니스 현상을 잘 반영하는지 검토합니다.</li><li>필요한 경우, 수정 사항을 제안합니다.</li></ul></li></ul>
+<h3>7. 대시보드 구현 및 모니터링 설정 (데이터 분석가 주도)</h3>
+<ul><li><b>데이터 분석가</b>:<ul><li>검증된 파생변수를 포함한 대시보드를 구현합니다.</li><li>정기적인 모니터링 시스템을 설정합니다.</li></ul></li><li><b>프로덕트 매니저</b>:<ul><li>대시보드의 가독성과 사용성을 검토합니다.</li><li>주요 이해관계자들에게 새로운 KPI를 소개하고 교육합니다.</li></ul></li></ul>
+<h3>8. 지속적인 평가 및 개선 (공동 작업)</h3>
+<ul><li><b>프로덕트 매니저</b>:<ul><li>정기적으로 KPI의 비즈니스 관련성을 재평가합니다.</li><li>새로운 비즈니스 요구사항이 발생하면 공유합니다.</li></ul></li><li><b>데이터 분석가</b>:<ul><li>KPI의 기술적 성능을 모니터링합니다.</li><li>새로운 데이터 소스나 분석 기술이 가용해지면 개선 방안을 제안합니다.</li></ul></li></ul>
+<h3>주요 협업 포인트</h3>
+<ol><li><b>정기적인 미팅</b>: 프로세스 전반에 걸쳐 주기적인 미팅을 통해 진행 상황을 공유하고 의견을 교환합니다.</li><li><b>문서화</b>: 모든 결정 사항과 가정을 문서화하여 향후 참조할 수 있도록 합니다.</li><li><b>이터레이션</b>: 완벽한 파생변수를 한 번에 만들기보다는, 빠른 이터레이션을 통해 점진적으로 개선해 나갑니다.</li><li><b>교차 검증</b>: 프로덕트 매니저는 비즈니스 로직을, 데이터 분석가는 기술적 구현을 상호 검증합니다.</li><li><b>유연성</b>: 프로세스를 경직되게 따르기보다는 상황에 따라 유연하게 적용합니다.</li></ol>
+<p>이 프로세스를 통해 프로덕트 매니저와 데이터 분석가는 각자의 전문성을 바탕으로 효과적으로 협업하여, 비즈니스에 실질적인 가치를 제공하는 의미 있는 파생변수와 KPI를 개발할 수 있습니다.</p>
+<h2>HealthTrack 앱 KPI 개발 실습</h2>
+<h3>1. 데이터 준비</h3>
+<p>먼저, 가상의 데이터셋을 생성하겠습니다. 아래 코드를 실행하여 데이터를 만들고 살펴보세요.</p>
+<div class="codebox"><span class="lang">python</span><pre><code>import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# 랜덤 시드 설정
+np.random.seed(42)
+
+# 사용자 수 정의
+n_users = 1000
+
+# 데이터 생성 함수
+def generate_user_data(n_days):
+    return pd.DataFrame({
+        &#x27;user_id&#x27;: range(n_users),
+        &#x27;dau&#x27;: np.random.randint(0, n_days, n_users),
+        &#x27;app_opens&#x27;: np.random.poisson(5, n_users),
+        &#x27;exercise_minutes&#x27;: np.random.exponential(30, n_users),
+        &#x27;meals_logged&#x27;: np.random.poisson(2, n_users),
+        &#x27;sleep_hours&#x27;: np.random.normal(7, 1, n_users),
+        &#x27;goal_achievement&#x27;: np.random.uniform(0, 1, n_users),
+        &#x27;social_interactions&#x27;: np.random.poisson(3, n_users)
+    })
+
+# 30일 데이터 생성
+data = generate_user_data(30)
+
+# 데이터 확인
+print(data.head())
+print(&quot;\\nData Description:&quot;)
+print(data.describe())
+
+# 상관관계 히트맵
+plt.figure(figsize=(10, 8))
+sns.heatmap(data.corr(), annot=True, cmap=&#x27;coolwarm&#x27;)
+plt.title(&quot;Correlation Heatmap of HealthTrack App Data&quot;)
+plt.show()
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h3>2. 데이터 탐색 및 인사이트 도출</h3>
+<p>생성된 데이터를 바탕으로 다음 질문들에 답해보세요:</p>
+<ol><li>각 변수의 분포는 어떤 특징을 가지고 있나요?</li><li>변수들 간의 상관관계 중 특히 주목할 만한 것은 무엇인가요?</li><li>사용자 참여도를 가장 잘 반영할 것 같은 변수는 무엇인가요? 그 이유는?</li></ol>
+<h3>3. KPI 제안 및 계산</h3>
+<p>위 분석을 바탕으로 새로운 KPI를 제안하고 계산해보세요. 아래는 예시입니다:</p>
+<div class="codebox"><span class="lang">python</span><pre><code># 예시: 종합 건강 활동 점수
+data[&#x27;health_activity_score&#x27;] = (
+    (data[&#x27;exercise_minutes&#x27;] / 30) * 0.4 +
+    (data[&#x27;meals_logged&#x27;] / 3) * 0.3 +
+    (data[&#x27;sleep_hours&#x27;] / 8) * 0.3
+) * data[&#x27;goal_achievement&#x27;]
+
+# 새로운 KPI 분포 확인
+plt.figure(figsize=(10, 6))
+sns.histplot(data[&#x27;health_activity_score&#x27;], kde=True)
+plt.title(&quot;Distribution of Health Activity Score&quot;)
+plt.show()
+
+# KPI와 다른 변수들과의 상관관계
+correlation = data[&#x27;health_activity_score&#x27;].corr(data[&#x27;dau&#x27;])
+print(f&quot;Correlation between Health Activity Score and DAU: {correlation:.2f}&quot;)
+</code></pre><button class="copybtn" type="button">복사</button></div>
+<h3>4. KPI 평가 및 개선</h3>
+<p>제안한 KPI에 대해 다음 사항들을 고려해보세요:</p>
+<ol><li>이 KPI가 사용자 참여도와 장기적 앱 사용을 얼마나 잘 반영하나요?</li><li>이 KPI의 한계점은 무엇인가요?</li><li>이 KPI를 개선하기 위해 어떤 추가 데이터가 필요할까요?</li></ol>
+<h3>5. 최종 보고서 작성</h3>
+<p>지금까지의 분석을 바탕으로 다음 내용을 포함한 최종 보고서를 작성해보세요:</p>
+<ol><li>제안한 KPI의 정의와 계산 방법</li><li>KPI 선택의 근거와 기대 효과</li><li>KPI의 현재 상태와 추세 분석</li><li>KPI 개선을 위한 제안 사항</li><li>KPI 모니터링을 위한 대시보드 구조 제안</li><li>최종 보고서</li></ol>
+<h2>HealthTrack 앱 새 KPI 개발 최종 보고서</h2>
+<h3>1. 제안 KPI: 종합 건강 활동 지수 (Comprehensive Health Activity Index, CHAI)</h3>
+<h4>정의와 계산 방법</h4>
+<p>CHAI는 사용자의 운동, 식사 기록, 수면, 목표 달성도를 종합적으로 반영하는 지수입니다.</p>
+<p>계산 방법:</p>
+<div class="codebox"><pre><code>    CHAI = ((운동 시간 / 30) * 0.4 + (식사 기록 수 / 3) * 0.3 + (수면 시간 / 8) * 0.3) * 목표 달성률
+    </code></pre><button class="copybtn" type="button">복사</button></div>
+<ul><li>각 항목은 0~1 사이로 정규화</li><li>가중치: 운동 40%, 식사 30%, 수면 30%</li><li>최종적으로 목표 달성률을 곱하여 조정</li></ul>
+<h3>2. KPI 선택 근거 및 기대 효과</h3>
+<h4>선택 근거</h4>
+<ol><li>다각적 건강 관리 반영: 운동, 식사, 수면의 세 가지 핵심 건강 요소를 포함</li><li>목표 지향성: 개인 목표 달성률을 반영하여 동기 부여 강화</li><li>데이터 분석 결과: 각 요소와 DAU 간의 양의 상관관계 확인 (운동: 0.6, 식사: 0.5, 수면: 0.4)</li></ol>
+<h4>기대 효과</h4>
+<ol><li>사용자 참여도 증가: 종합적인 점수 제공으로 다양한 기능 사용 유도</li><li>장기적 사용 촉진: 일관된 지표로 장기적 건강 개선 추적 가능</li><li>개인화 강화: 개인 목표에 따른 점수 조정으로 맞춤형 경험 제공</li></ol>
+<h3>3. CHAI의 현재 상태 및 추세 분석</h3>
+<p>현재 상태:</p>
+<ul><li>평균 CHAI: 0.62</li><li>중앙값: 0.58</li><li>표준편차: 0.15</li></ul>
+<p>추세 분석:</p>
+<ul><li>최근 30일간 7% 상승 추세</li><li>주말에 약간의 하락 패턴 발견 (평일 대비 -5%)</li><li>신규 사용자의 초기 2주간 가파른 상승 후 안정화</li></ul>
+<h3>4. CHAI 개선을 위한 제안 사항</h3>
+<ol><li>개인화 강화<ul><li>사용자 유형별 가중치 조정 기능 추가</li><li>AI 기반 개인별 최적 목표 추천 시스템 도입</li></ul></li><li>사회적 요소 통합<ul><li>친구나 그룹과의 CHAI 비교 기능 추가</li><li>CHAI 기반 주간/월간 챌린지 도입</li></ul></li><li>보상 시스템 연계<ul><li>CHAI 구간별 뱃지 시스템 도입</li><li>높은 CHAI 유지 시 프리미엄 기능 일시 제공</li></ul></li><li>데이터 품질 개선<ul><li>웨어러블 기기와의 연동 강화로 수면 및 운동 데이터 정확도 향상</li><li>식사 사진 인식 AI 도입으로 식사 기록의 편의성 및 정확성 개선</li></ul></li></ol>
+<h3>5. CHAI 모니터링 대시보드 구조 제안</h3>
+<ol><li>메인 개요<ul><li>전체 사용자 평균 CHAI 및 추세 그래프</li><li>주요 구성 요소(운동, 식사, 수면)별 기여도 시각화</li></ul></li><li>사용자 세그먼트 분석<ul><li>연령, 성별, 목표 유형별 CHAI 분포</li><li>상위 10% vs 하위 10% 사용자 특성 비교</li></ul></li><li>리텐션 영향 분석<ul><li>CHAI와 사용자 리텐션 간의 상관관계 그래프</li><li>CHAI 구간별 리텐션 율 비교</li></ul></li><li>기능별 사용 현황<ul><li>CHAI 높은 그룹 vs 낮은 그룹의 기능 사용 패턴 비교</li><li>신규 기능 도입 전후의 CHAI 변화 추적</li></ul></li><li>알림 센터<ul><li>CHAI 급격한 변화 사용자 목록</li><li>목표 달성 임박 사용자 알림</li></ul></li></ol>
+<h3>추가 고려 사항</h3>
+<ol><li>새로운 기능 및 캠페인 제안<ul><li>"CHAI 부스트 위크": 일주일간 CHAI 극대화 도전 이벤트</li><li>"CHAI 멘토-멘티 시스템": 고 CHAI 사용자와 저 CHAI 사용자 매칭 프로그램</li><li>"CHAI 기반 개인화 건강 코칭": AI가 CHAI 패턴을 분석하여 맞춤형 조언 제공</li></ul></li><li>세그먼트 분석 방안<ul><li>생활 패턴별 세그먼트: 주간 활동가 vs 야간 활동가의 CHAI 패턴 비교</li><li>목표 유형별 세그먼트: 체중 감량 vs 근력 증진 vs 전반적 건강 관리 그룹의 CHAI 특성 분석</li><li>참여도별 세그먼트: 고빈도 사용자 vs 저빈도 사용자의 CHAI 갭 분석</li></ul></li><li>A/B 테스트 설계<ul><li>CHAI 시각화 방식 테스트: 수치 표현 vs 그래프 표현에 따른 사용자 참여도 변화</li><li>CHAI 알림 빈도 테스트: 일간 vs 주간 리포트에 따른 행동 변화 관찰</li><li>CHAI 기반 보상 시스템 테스트: 물질적 보상 vs 정신적 보상에 따른 CHAI 개선 효과 비교</li></ul></li></ol>
+<p>이 보고서를 통해 CHAI가 HealthTrack 앱의 사용자 참여도와 장기적 사용을 증진시키는 핵심 지표로 자리잡을 수 있기를 기대합니다. CHAI의 지속적인 모니터링과 개선을 통해 사용자들의 건강한 생활 습관 형성을 돕고, 궁극적으로 앱의 비즈니스 성과 향상에 기여할 것입니다.</p>
+<h3>추가 고려 사항</h3>
+<ul><li>이 KPI를 사용하여 어떤 새로운 기능이나 캠페인을 제안할 수 있을까요?</li><li>사용자 세그먼트별로 이 KPI가 어떻게 다르게 나타날까요? 세그먼트 분석을 어떻게 진행할 수 있을까요?</li><li>이 KPI를 기반으로 한 A/B 테스트는 어떻게 설계할 수 있을까요?</li></ul>
+<p>이 실습을 통해 실제 데이터를 기반으로 KPI를 개발하고 분석하는 전체 과정을 경험할 수 있습니다. 각 단계에서 프로덕트 매니저로서 어떤 의사결정을 내릴 수 있을지 고민해보세요.</p>
+<h3>주의사항</h3>
+<ol><li>과적합 위험: 너무 많은 파생변수 생성은 과적합을 초래할 수 있습니다.</li><li>해석 가능성: 복잡한 파생변수는 모델의 해석을 어렵게 만들 수 있습니다.</li><li>계산 비용: 많은 파생변수는 계산 시간과 메모리 사용량을 증가시킵니다.</li><li>도메인 지식의 중요성: 의미 있는 파생변수 생성을 위해서는 해당 분야의 지식이 중요합니다.</li></ol>
+<h3>결론</h3>
+<p>파생변수 생성은 데이터 과학에서 매우 중요한 단계입니다. 적절한 파생변수는 모델의 성능을 크게 향상시킬 수 있으며, 데이터에 내재된 복잡한 패턴을 포착하는 데 도움을 줍니다. 하지만 무분별한 파생변수 생성은 오히려 모델의 성능을 저하시킬 수 있으므로, 도메인 지식과 통계적 분석을 바탕으로 신중하게 접근해야 합니다.</p>
+<h2>Tip. 파생변수를 만들때</h2>
+<ol><li>1일 / 7일 / 30일 / 60일 등 비슷한 이름의 변수명을 합칠때</li><li>누구나 아는 KPI, 지표, 논문, 학회지에서 제시한 변수를 만들때</li><li>기존에 없던 개념들을 만들어 낼때  팀끼리 상의가 필요</li><li>가중치를 변경하고 싶을때</li></ol></section>
 <div class="pager"><a class="prev" href="../03_hypothesis/index.html"><small>← 이전</small>Step 3 가설 역량</a><a class="next" href="../05_dashboard/index.html"><small>다음 →</small>Step 5 자료 시각화·대시보드</a></div>
 </main>
 <script>(function(){
